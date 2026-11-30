@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T08:00:50.260Z",
+ "updatedAt": "2026-11-30T10:00:50.394Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -943,6 +943,13 @@
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
+   "start": "2026-10-29T09:30",
+   "end": "2026-10-29T12:30",
+   "salle": "Grande salle",
+   "activity": "audition",
+   "liste": "Audition d'altistes supplémentaires"
+  },
+  {
    "start": "2026-10-29T14:00",
    "end": "2026-10-29T17:00",
    "salle": "Grande salle",
@@ -1579,6 +1586,13 @@
    "end": "2026-12-10T16:00",
    "salle": "Grande salle",
    "activity": "Réservation"
+  },
+  {
+   "start": "2026-12-11T14:30",
+   "end": "2026-12-11T17:00",
+   "salle": "Grande salle",
+   "activity": "Assemblée Générale",
+   "liste": "Assemblée Musicien·nes"
   },
   {
    "start": "2026-12-14T08:00",
@@ -2298,6 +2312,13 @@
    "activity": "Réservation"
   },
   {
+   "start": "2027-04-23T09:30",
+   "end": "2027-04-23T12:30",
+   "salle": "Tous les espaces",
+   "activity": "audition DAS",
+   "liste": "Auditions DAS"
+  },
+  {
    "start": "2027-04-23T16:00",
    "end": "2027-04-23T22:00",
    "salle": "Grande salle",
@@ -2424,6 +2445,13 @@
    "salle": "Grande salle",
    "activity": "ateliers (avec mus.OSR)",
    "liste": "Atelier Découverte 7"
+  },
+  {
+   "start": "2027-05-18T09:00",
+   "end": "2027-05-18T13:00",
+   "salle": "Grande salle",
+   "activity": "AG section GE",
+   "liste": "Assemblée Musicien·nes"
   },
   {
    "start": "2027-05-19T19:00",
