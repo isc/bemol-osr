@@ -1340,7 +1340,7 @@
    "osr206164": "service payé hors CCT : 1.1.1.1 / 1.1.1.0 / 1.0.1.0 // 1.1.1.1.1 hrp = coach Orch.du Collège pris en charge OSR",
    "osr163275": "service payé hors CCT : 1.1.1.1 / 1.1.1.1 / 1.0.1.0 // 1.1.1.1.1 hrp = coach OSR",
    "osr132933": "-générale raccourcie à 2h30 -avec 300 élèves/familles/prospects environ -verrée/prospects à la buvette : annulée -balance radio Espace 2",
-   "osr132934": "-prise de parole Présidente FOSR + Nathalie Leutwyler -captation Espace 2 (date différé à préciser) -démontage à l'issue -blocage loge 18 -ATTENTION : Courses de l'Escalade en ville"
+   "osr132934": "-prise de parole Directeur gal + Présidente FOSR + Nathalie Leutwyler -captation Espace 2 (date différé à préciser) -présence photographe -démontage à l'issue -blocage loge 18 -ATTENTION : Courses de l'Escalade en ville"
   }
  },
  "Musique De Chambre 2": {
@@ -1406,7 +1406,7 @@
     "percussions": "cowbells (percu1), GC (perc.2), cymb fr (perc.3), gong (perc.3 (ut3)), glock (perc.3), bsq\n(perc.1), woodblk (perc.2), whistle (perc.1), mach.à vent (perc.1), xyl (perc.2), bongos (perc.2), congas (perc.3),\nmarac (perc.1), szl cym (perc.2), TT (perc.1), tri (perc.1), vibra (perc.1), fouet (perc.2), cymb sus (perc.2), bsq\n(perc.3), cl.tub. (perc.1), drumset (perc.4), grelots, 2 timb.cub., ocean drum",
     "claviers": "piano+synthétiseur",
     "extra": "saxophone alto, saxophone baryton, saxophone ténor",
-    "detail": "Set list :\npour les concerts scolaires :\n-It's the most wonderful time of the year\n-Jingle bells\n-Let it snow\n-Mamacita donde esta santa claus\n-Sleigh ride\n-White Christmas\n-Winter wonderland\n-Bis : Santa claus is coming to town\n-Bis : medley trad. européen",
+    "detail": "Set list :\npour les concerts scolaires :\n-It's the most wonderful time of the year\n-Jingle bells\n-Let it snow\n-Mamacita donde esta santa claus\n-Sleigh ride\n-White Christmas\n-Winter wonderland\n-Bis : Santa claus is coming to town\n-Bis : Douce nuit",
     "duree": "≈ 1 h 15"
    }
   ],
@@ -1447,12 +1447,12 @@
   },
   "serviceNotes": {
    "osr162112": "-sans choristes ni soliste ni amplification -visite de classes",
-   "osr162113": "-sans choristes ni soliste ni amplification -visite de classes",
+   "osr162113": "-sans choristes ni soliste ni amplification",
    "osr128620": "-sans choristes ni soliste ni amplification -démontage express à l'issue",
    "osr162114": "1ère demi-heure pour la balance micros orchestre puis choristes puis soliste",
-   "osr162115": "fin 22h15 max. pour repos nocturne essai micro Foyer OSR-Bovy innaccessible pour la verrée offerte aux retraités à l'issue",
-   "osr128623": "-invitations des membres retraité·es sur le concert de 10h30 + visite des coulisses + déjeuner à La Cave Valaisanne",
-   "osr128624": "différé Espace 2 - date à annoncer ultérieurement"
+   "osr162115": "fin 22h15 max. pour repos nocturne essai micro",
+   "osr128623": "-invitations des membres retraité·es sur le concert de 10h30 + visite des coulisses après-concert + déjeuner à La Cave Valaisanne",
+   "osr128624": "-différé Espace 2 - date à annoncer ultérieurement -présence photographe Eugénie -décoration florale"
   }
  },
  "Liste C": {
@@ -1562,7 +1562,7 @@
   },
   "serviceNotes": {
    "osr132946": "-prise de secours caméras+son pour la captation (pour montage éventuel pour les rediffusions après le direct) : générale en tenue -balance de chaque pièce avant de la filer -accueil de 15-20 étudiants + 3-4 professeurs du CMG de Raphaël Abeille en première galerie même si la générale devait être fermée -suivi du pot de retraite B.Moreau et M.Westphal",
-   "osr132947": "-podium chœur finalement fermé au public -direct Espace 2 + Mezzo -derniers concerts avant départ en retraite :Bénédicte Moreau et Michel Westphal -studio Ozango au P1",
+   "osr132947": "-podium chœur finalement fermé au public -direct Espace 2 + Mezzo -interview loge 3 : chef + soliste + Steve -derniers concerts avant départ en retraite :Bénédicte Moreau et Michel Westphal -studio Ozango au P1",
    "osr132948": "-podium choeur finalement ouvert au public -réception après concert Fondation Arditi sur invit avec artistes. en construction. -derniers concerts avant départ en retraite :Bénédicte Moreau et Michel Westphal"
   }
  },
@@ -1659,7 +1659,7 @@
    {
     "oeuvre": "Franz LEHÁR — Giuditta, Air pour soprano \"Meine Lippen, sie küssen...\"",
     "instrumentation": "3*.2.3*.3* / 4.3.3.1 / 1.4.1.0 / 12.10.8.6.4",
-    "remarques": "1picc, 1cl.bs, 1kfgt",
+    "remarques": "fl3+picc, 1cl.bs, 1kfgt",
     "percussions": "GC, cymb fr, cast, tri, bsq",
     "duree": "≈ 5 min"
    },
