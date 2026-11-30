@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:51:05.132Z",
+ "updatedAt": "2026-11-30T16:00:53.109Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -2319,6 +2319,13 @@
    "activity": "Réservation"
   },
   {
+   "start": "2027-04-23T06:00",
+   "end": "2027-04-23T08:00",
+   "salle": "Grande salle",
+   "activity": "Accords PS",
+   "liste": "Auditions DAS"
+  },
+  {
    "start": "2027-04-23T09:30",
    "end": "2027-04-23T12:30",
    "salle": "Tous les espaces",
@@ -2330,6 +2337,13 @@
    "end": "2027-04-23T22:00",
    "salle": "Grande salle",
    "activity": "répétitions candidats",
+   "liste": "Concours Deuxième violon solo (coordonné)"
+  },
+  {
+   "start": "2027-04-24T06:00",
+   "end": "2027-04-24T08:00",
+   "salle": "Grande salle",
+   "activity": "Accords PS",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
