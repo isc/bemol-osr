@@ -1641,7 +1641,7 @@
    },
    {
     "oeuvre": "Nikolaï RIMSKI-KORSAKOV — La Fiancée du tsar, scène et air de Martha acte 4 \"Ach, schau doch da\"\"",
-    "instrumentation": "3*.2.2.2 / 4.0.0.0 / 0.0.1.0 / 12.10.8.6.4",
+    "instrumentation": "2*.2.2.2 / 4.0.0.0 / 0.0.1.0 / 12.10.8.6.4",
     "remarques": "1picc",
     "duree": "≈ 5 min"
    },
@@ -1673,7 +1673,7 @@
    {
     "oeuvre": "Pablo LUNA — El Niño Judio, air de Concha \"De España vengo\"",
     "instrumentation": "2.1.2.1 / 2.2.3.0 / 1.2.1.0 / 12.10.8.6.4",
-    "percussions": "cast, tri",
+    "percussions": "GC, cast, tri",
     "duree": "≈ 6 min"
    },
    {

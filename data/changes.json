@@ -1,6 +1,33 @@
 {
  "entries": [
   {
+   "at": "2026-12-01T23:12:04.114Z",
+   "type": "memo",
+   "programs": [
+    {
+     "liste": "Liste 21",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "Nikolaï RIMSKI-KORSAKOV — La Fiancée du tsar, scène et air de Martha acte 4 \"Ach, schau doch da\"\"",
+       "fields": [
+        "instrumentation"
+       ]
+      },
+      {
+       "oeuvre": "Pablo LUNA — El Niño Judio, air de Concha \"De España vengo\"",
+       "fields": [
+        "percussions"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": "2026-12-01T04:46:13.685Z",
    "type": "memo",
    "programs": [
