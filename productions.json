@@ -194,12 +194,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133255": [
-    1
-   ],
-   "osr133256": [
-    1
-   ],
    "osr133257": [
     1
    ],
@@ -256,8 +250,6 @@
    ]
   },
   "serviceNotes": {
-   "osr133255": "suivi de présentation à l'OSR de la saison GT par Alain Perroux sans orchestre de scène",
-   "osr133256": "sans orchestre de scène",
    "osr133257": "sans orchestre de scène",
    "osr133258": "sans orchestre de scène",
    "osr133259": "uniquement pour l'orchestre de scène",
