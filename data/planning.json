@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03T00:00:50.350Z",
- "count": 557,
+ "updatedAt": "2026-12-03T12:00:50.307Z",
+ "count": 556,
  "events": [
   {
    "uid": "osr133259",
@@ -5291,17 +5291,6 @@
    "category": "concert",
    "location": "Victoria Hall de Genève",
    "project": "aboO8",
-   "cancelled": false
-  },
-  {
-   "uid": "osr132643",
-   "start": "2027-05-27T10:00",
-   "end": "2027-05-27T12:30",
-   "liste": "Liste 36",
-   "activity": "session masterclass direction",
-   "category": "repetition",
-   "location": "ML - grande salle",
-   "project": "ACADchef",
    "cancelled": false
   },
   {
