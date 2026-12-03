@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-03T00:00:50.350Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr133257",
+     "start": "2026-09-03T10:00",
+     "end": "2026-09-03T12:30",
+     "liste": "Liste A",
+     "activity": "lecture",
+     "category": "repetition",
+     "location": "ML - grande salle",
+     "project": "La Tempête",
+     "cancelled": false
+    },
+    {
+     "uid": "osr133258",
+     "start": "2026-09-03T14:30",
+     "end": "2026-09-03T17:00",
+     "liste": "Liste A",
+     "activity": "lecture",
+     "category": "repetition",
+     "location": "ML - grande salle",
+     "project": "La Tempête",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-02T00:00:51.735Z",
    "added": [],
    "removed": [
