@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:00:50.307Z",
+ "updatedAt": "2026-12-03T18:00:49.660Z",
  "count": 556,
  "events": [
   {
@@ -4888,12 +4888,12 @@
   },
   {
    "uid": "osr133103",
-   "start": "2027-04-30T15:15",
-   "end": "2027-04-30T17:30",
+   "start": "2027-04-30T14:15",
+   "end": "2027-04-30T16:50",
    "liste": "Liste 31",
-   "activity": "bus",
+   "activity": "train",
    "category": "autre",
-   "location": "Place Neuve",
+   "location": "Gare Cornavin",
    "project": "DPL5",
    "cancelled": false
   },
@@ -4921,10 +4921,10 @@
   },
   {
    "uid": "osr259570",
-   "start": "2027-04-30T21:45",
-   "end": "2027-04-30T23:59",
+   "start": "2027-04-30T22:00",
+   "end": "2027-05-01T01:00",
    "liste": "Liste 31",
-   "activity": "bus",
+   "activity": "train",
    "category": "autre",
    "location": "retour Genève",
    "project": "DPL5",
