@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:00:54.447Z",
+ "updatedAt": "2026-12-04T14:00:52.353Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1781,20 +1781,14 @@
    "liste": "Liste 24"
   },
   {
-   "start": "2027-01-22T18:00",
-   "end": "2027-01-22T22:00",
+   "start": "2027-01-25T09:00",
+   "end": "2027-01-25T17:00",
    "salle": "Studio P",
    "activity": "Réservation"
   },
   {
-   "start": "2027-01-23T09:00",
-   "end": "2027-01-23T22:00",
-   "salle": "Studio P",
-   "activity": "Réservation"
-  },
-  {
-   "start": "2027-01-24T09:00",
-   "end": "2027-01-24T22:00",
+   "start": "2027-01-26T09:00",
+   "end": "2027-01-26T17:00",
    "salle": "Studio P",
    "activity": "Réservation"
   },
