@@ -194,9 +194,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133259": [
-    1
-   ],
    "osr133261": [
     1
    ],
@@ -244,7 +241,6 @@
    ]
   },
   "serviceNotes": {
-   "osr133259": "uniquement pour l'orchestre de scène",
    "osr133261": "2 orchestres",
    "osr133262": "uniquement petit orchestre test sonore amplification orchestre de coulisse (avec choeur et comédien).",
    "osr133268": "ATTENTION : 19h !! horaire particulier pour démontage BFM (garage)",
@@ -1917,9 +1913,8 @@
    },
    {
     "oeuvre": "Camille SAINT-SAËNS — Le Carnaval des animaux, grande fantaisie zoologique",
-    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.2.2.2",
+    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3.3.2.2.2",
     "remarques": "fl+picc",
-    "remarquesCordes": "3.3.2.2.2 ou 2.2.2.2.2 à confirmer avec la cheffe",
     "percussions": "glock (à défaut du glass harmonica), xyl",
     "claviers": "2 piano",
     "note": "texte original de Elisa Shua Dusapin, commande de l'OSR",
@@ -2113,7 +2108,7 @@
    "osr133017": "visite de classes",
    "osr133019": "visite de classes",
    "osr219512": "en coulisse",
-   "osr133022": "Prélude Amis 18h30 Salle des Fêtes du Sacré Cœur -Réception M. Eric Demole. en construction .",
+   "osr133022": "Prélude Amis 18h30 Salle des Fêtes du Sacré Cœur -Réception M. Eric Demole (Amis). foyer VH en construction",
    "osr133025": "Prélude Amis 19h Le Poulailler -réception Retraites Populaires (x30) sur invit. avant + entracte.",
    "osr251621": "retour prévu 23h30 - amplitude 5-9h - concert comptabilisé 2 services"
   }
@@ -2253,7 +2248,42 @@
  "Liste 27b": {
   "contraires": "contraire Liste27",
   "chef": "Daniele GATTI",
-  "works": [],
+  "effectif": "2.2.2.2 / 2.2.1.1 / 1.3.1.2 / 0.0.0.0.0 (21 musiciens)",
+  "duree": "≈ 47 min",
+  "works": [
+   {
+    "oeuvre": "Richard WAGNER — Siegfried-Idylle, pour orchestre",
+    "instrumentation": "1.1.2.1 / 2.1.0.0 / 0.0.0.0 / 0.0.0.0.0",
+    "remarquesCordes": "Sans cordes",
+    "duree": "≈ 18 min"
+   },
+   {
+    "oeuvre": "Maurice RAVEL — Ma mère l’Oye, cinq pièces enfantines pour orchestre",
+    "instrumentation": "2*.2*.2.2* / 2.0.0.0 / 1.2.1.2 / 0.0.0.0.0",
+    "remarques": "fl2+picc, ob2+ca, fgt2+kfgt",
+    "remarquesCordes": "Sans cordes",
+    "percussions": "GC, cymb fr, xyl, TT, tri",
+    "claviers": "célesta, Glockenspiel à clavier",
+    "duree": "≈ 16 min"
+   },
+   {
+    "oeuvre": "Igor STRAVINSKI — Suite n° 1 pour petit orchestre",
+    "instrumentation": "2*.1.2.2 / 1.1.1.1 / 0.1.0.0 / 0.0.0.0.0",
+    "remarques": "1.2/pic",
+    "remarquesCordes": "Sans cordes",
+    "percussions": "GC",
+    "duree": "≈ 6 min"
+   },
+   {
+    "oeuvre": "Igor STRAVINSKI — Suite n° 2 pour petit orchestre",
+    "instrumentation": "2*.1.2.2 / 1.2.1.1 / 0.3.0.1 / 0.0.0.0.0",
+    "remarques": "1.2/pic",
+    "remarquesCordes": "Sans cordes",
+    "percussions": "GC, cymb fr, c.cl.",
+    "claviers": "piano",
+    "duree": "≈ 7 min"
+   }
+  ],
   "serviceNotes": {
    "osr178808": "étudiants HEM"
   }
@@ -2641,10 +2671,10 @@
    "osr133100": "dans l'ordre impérativement",
    "osr133101": "-réception Fondation Francis & Marie-France Minkoff sur invit. en construction.",
    "osr133102": "-réception SIG sur invit. 18h30 / foyer VH -Cocktails après concert SIG sur invit. / Lyrique",
-   "osr133103": "163km - 2h15",
+   "osr133103": "163km - 2h30 par la route > train contractuel -train Genève-Berne : 14h35-16h27 (1h52) -gare-salle : 10 minutes à pied (600 m)",
    "osr133104": "confirmé avec Johannes Knapp le 3.04.25 puis le 27.01.26: -14h : accès plateau -dès 16h : accès plateau/piano pour le soliste -18h15-18h45 : raccord -18h45 : retouche accordage piano -19h : ouverture des portes -19h30 : concert",
    "osr133105": "-démontage à l'issue",
-   "osr259570": "-arrivée environ 23h55 -amplitude 5-9h = 2 services"
+   "osr259570": "-salle gare à pied (10 minutes - 600 mètres) -train Berne-Genève : 22h53-00h55 -rentrée tardive pour tutti -amplitude > 9h = 3 services"
   }
  },
  "Liste 32": {
@@ -2826,76 +2856,25 @@
    "osr259572": "-arrivée environ 23h45 -amplitude 5-9h = 2 services"
   }
  },
- "Liste 36": {
-  "info": "1 service de Masterclasse de direction pour étudiants Talent Norge",
-  "contraires": "contraire Liste 35",
-  "chef": "divers candidats",
-  "effectif": "3.3.3.3 / 4.3.3.1 / 1.3.1.2 / 7.6.5.3.2 (53 musiciens)",
-  "duree": "≈ 1 h 06",
-  "works": [
-   {
-    "oeuvre": "DIVERS COMPOSITEURS — Programme en construction (petit effectif contraire)",
-    "instrumentation": "3.3.3.3 / 4.3.3.1 / 1.3.1.0 / 7.6.5.3.2",
-    "claviers": "piano",
-    "detail": "en construction - contraire"
-   },
-   {
-    "oeuvre": "Richard WAGNER — Siegfried-Idylle, pour orchestre",
-    "instrumentation": "1.1.2.1 / 2.1.0.0 / 0.0.0.0 / 0.0.0.0.0",
-    "remarquesCordes": "Sans cordes",
-    "duree": "≈ 18 min"
-   },
-   {
-    "oeuvre": "Maurice RAVEL — Ma mère l’Oye, cinq pièces enfantines pour orchestre",
-    "instrumentation": "2*.2*.2.2* / 2.0.0.0 / 1.2.1.2 / 0.0.0.0.0",
-    "remarques": "fl2+picc, ob2+ca, fgt2+kfgt",
-    "remarquesCordes": "Sans cordes",
-    "percussions": "GC, cymb fr, xyl, TT, tri",
-    "claviers": "célesta, Glockenspiel à clavier",
-    "duree": "≈ 16 min"
-   },
-   {
-    "oeuvre": "Igor STRAVINSKI — Suite n° 1 pour petit orchestre",
-    "instrumentation": "2*.1.2.2 / 1.1.1.1 / 0.1.0.0 / 0.0.0.0.0",
-    "remarques": "1.2/pic",
-    "remarquesCordes": "Sans cordes",
-    "percussions": "GC",
-    "duree": "≈ 6 min"
-   },
-   {
-    "oeuvre": "Igor STRAVINSKI — Suite n° 2 pour petit orchestre",
-    "instrumentation": "2*.1.2.2 / 1.2.1.1 / 0.3.0.1 / 0.0.0.0.0",
-    "remarques": "1.2/pic",
-    "remarquesCordes": "Sans cordes",
-    "percussions": "GC, cymb fr, c.cl.",
-    "claviers": "piano",
-    "duree": "≈ 7 min"
-   },
-   {
-    "oeuvre": "Igor STRAVINSKI — Danses concertantes, pour orchestre de chambre",
-    "instrumentation": "1.1.1.1 / 2.1.1.0 / 1.0.0.0 / 6.0.4.3.2",
-    "duree": "≈ 19 min"
-   }
-  ]
- },
  "Liste 37": {
   "info": "-avec régie son en loge 18",
   "contraires": "contraire liste 35 - la Liste 37 est reprise de la Liste 24 avec le même effectif",
   "chef": "Martyna SZYMCZAK",
-  "effectif": "1.0.1.0 / 0.0.0.0 / 0.2.0.2 / 2.2.2.2.2 (16 musiciens)",
+  "effectif": "1.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3.3.2.2.2 (18 musiciens)",
   "duree": "≈ 36 min",
   "works": [
    {
     "oeuvre": "Anne-Claire REY-BELLET — Zélie-Chansons animalières",
-    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 2.2.2.2.2",
+    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.2.2.2",
     "remarques": "fl+picc",
+    "remarquesCordes": "confirmé le 11.06.26 avec le PP avec 3 V1 et 3 V2",
     "percussions": "glock, xyl",
     "claviers": "2 piano",
     "duree": "≈ 15 min"
    },
    {
     "oeuvre": "Camille SAINT-SAËNS — Le Carnaval des animaux, grande fantaisie zoologique",
-    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 2.2.2.2.2",
+    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3.3.2.2.2",
     "remarques": "fl+picc",
     "percussions": "glock (à défaut du glass harmonica), xyl",
     "claviers": "2 piano",
