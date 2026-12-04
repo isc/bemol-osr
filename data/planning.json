@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T00:00:50.881Z",
+ "updatedAt": "2026-12-04T12:00:53.119Z",
  "count": 554,
  "events": [
   {
@@ -2119,7 +2119,7 @@
    "start": "2026-12-04T14:30",
    "end": "2026-12-04T17:00",
    "liste": "Liste C",
-   "activity": "lecture",
+   "activity": "lecture (ANNULEE)",
    "category": "repetition",
    "location": "ML - grande salle",
    "project": "Les Noces",
