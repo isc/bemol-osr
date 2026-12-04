@@ -1,29 +1,7 @@
 {
- "updatedAt": "2026-12-03T18:00:49.660Z",
- "count": 556,
+ "updatedAt": "2026-12-04T00:00:50.881Z",
+ "count": 554,
  "events": [
-  {
-   "uid": "osr133259",
-   "start": "2026-09-04T10:00",
-   "end": "2026-09-04T12:30",
-   "liste": "Liste A",
-   "activity": "lecture",
-   "category": "repetition",
-   "location": "ML - grande salle",
-   "project": "La Tempête",
-   "cancelled": false
-  },
-  {
-   "uid": "osr133260",
-   "start": "2026-09-04T14:30",
-   "end": "2026-09-04T18:30",
-   "liste": "Liste A",
-   "activity": "générale piano",
-   "category": "generale",
-   "location": "Bâtiment des Forces Motrices",
-   "project": "La Tempête",
-   "cancelled": false
-  },
   {
    "uid": "osr133261",
    "start": "2026-09-05T14:00",
