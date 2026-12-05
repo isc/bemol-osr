@@ -1,39 +1,6 @@
 {
  "_parseur": "366a48a6adba",
  "_lisezmoi": "Ce fichier est GÉNÉRÉ par scripts/update-memo.mjs à partir du « Mémo de Production » du mini-site Dièse (ne pas éditer à la main). Il complète le planning avec les infos absentes de l'export ICS : chef, solistes, œuvres au programme et détail d'instrumentation (abréviations du mémo conservées telles quelles). Une entrée par programme ; la clé est le nom exact du champ « liste » du planning (ex. « Liste 01 », « Musique De Chambre 1 »). Champs, tous optionnels : « chef », « solistes » ([« Nom, rôle »]), « effectif », « duree », « contraires » (le champ « Services annuels & contraires » : ex. « contraire Liste 07 et Liste 09 »), « tenue » (le champ « Tenue » : une ligne « dates : tenue » par groupe de services, ex. « 16.09-19h30 + 18.09-19h30 : chemise noire »), « info » (le texte du champ « Information générale » du mémo, tel quel : séries identiques ou exclusives, etc.), « works » ([{ oeuvre : « Compositeur — Titre », instrumentation, remarques, remarquesCordes, percussions, claviers, extra, detail, note, duree }]), « serviceWorks » ({ uid : [n,...] }, n étant l'index 1-based d'une œuvre dans « works » — les œuvres travaillées à un service précis du planning, d'après le tableau des services du mémo ; absent si le mémo n'en dit rien pour ce service ou si le rapprochement avec le planning est ambigu) et « serviceNotes » ({ uid : texte }, la colonne NOTES du même tableau pour ce service — ex. « extraits », ou les rendez-vous des audiogrammes, un par ligne — quand le mémo en précise une, que le service cite des œuvres ou non). Les clés commençant par « _ » sont ignorées par l'app (« _parseur » : empreinte du script, cf. PARSER_HASH).",
- "Cérémonie d'Accueil des Nouveaux Habitants": {
-  "effectif": "0.0.0.0 / 1.0.0.0 / 0.0.0.1 / 1.0.0.0.0 (3 musiciens)",
-  "duree": "≈ 11 min",
-  "works": [
-   {
-    "oeuvre": "Johannes BRAHMS — Scherzo du trio pour violon, cor et piano en mi bémol majeur op. 40 - Scherzo. Allegro - Trio. Molto meno allegro",
-    "instrumentation": "0.0.0.0 / 1.0.0.0 / 0.0.0.1 / 1.0.0.0.0",
-    "claviers": "piano",
-    "duree": "≈ 6 min"
-   },
-   {
-    "oeuvre": "Edward ELGAR — Salut d'amour, op. 12 pour violon et piano",
-    "instrumentation": "0.0.0.0 / 0.0.0.0 / 0.0.0.1 / 1.0.0.0.0",
-    "claviers": "piano",
-    "duree": "≈ 3 min"
-   },
-   {
-    "oeuvre": "Franz SCHUBERT — La Truite, op. 32 D 550, arrangement pour cor et piano",
-    "instrumentation": "0.0.0.0 / 1.0.0.0 / 0.0.0.1 / 0.0.0.0.0",
-    "remarquesCordes": "Sans cordes",
-    "claviers": "piano",
-    "duree": "≈ 2 min"
-   }
-  ],
-  "solistes": [
-   "Elodie BERRY, violon",
-   "Jean-Pierre BERRY, cor",
-   "Deborah LEE, piano"
-  ],
-  "serviceNotes": {
-   "osr173515": "-15h30-16h : raccord -16h30-17h20 : cérémonie"
-  }
- },
  "Liste 05": {
   "info": "enregistrement vidéo des 4 didacticiels vidéo (bois, cuivres, cordes, tutti) pour l'OSR C'est Vous ! (Fête de la Musique) : L'Italie et la Dolce Vita",
   "contraires": "Les listes 05 et A ne sont pas contraires - 2 services max. par musicien·ne",
@@ -194,12 +161,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133261": [
-    1
-   ],
-   "osr133262": [
-    1
-   ],
    "osr133263": [
     1
    ],
@@ -241,8 +202,6 @@
    ]
   },
   "serviceNotes": {
-   "osr133261": "2 orchestres",
-   "osr133262": "uniquement petit orchestre test sonore amplification orchestre de coulisse (avec choeur et comédien).",
    "osr133268": "ATTENTION : 19h !! horaire particulier pour démontage BFM (garage)",
    "osr133269": "ATTENTION 19h !! horaire particulier pour démontage BFM (garage) essai micros Espace 2",
    "osr133273": "essai micros Espace 2 1ère prise captation TV (RTS)",
@@ -2847,7 +2806,7 @@
   },
   "serviceNotes": {
    "osr133147": "1 seul service 15h-19h si Représentants ok",
-   "osr133152": "-Prélude Amis 18h30 Salle des Fêtes du Sacré Cœur -ouverture au public du podium choeur en construction -réception Fondation Pictet sur invit.",
+   "osr133152": "-Prélude Amis 18h30 Salle des Fêtes du Sacré Cœur -podium chœur ouvert au public -réception Fondation Pictet sur invit.",
    "osr133155": "Prélude Amis 19h Le Poulailler",
    "osr251625": "retour prévu 23h - amplitude 5-9h - concert comptabilisé 2 services",
    "osr133156": "165 km / 2h15",
