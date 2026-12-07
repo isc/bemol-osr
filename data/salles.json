@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:00:53.846Z",
+ "updatedAt": "2026-12-07T14:00:49.310Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -14,14 +14,14 @@
    "start": "2026-08-10T13:30",
    "end": "2026-08-10T17:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 01"
   },
   {
    "start": "2026-08-11T07:00",
    "end": "2026-08-11T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 01"
   },
   {
@@ -35,7 +35,7 @@
    "start": "2026-08-11T12:30",
    "end": "2026-08-11T13:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 02"
   },
   {
@@ -49,7 +49,7 @@
    "start": "2026-08-11T17:00",
    "end": "2026-08-11T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 01"
   },
   {
@@ -70,14 +70,14 @@
    "start": "2026-08-12T12:30",
    "end": "2026-08-12T13:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 02"
   },
   {
    "start": "2026-08-12T15:00",
    "end": "2026-08-12T17:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 01"
   },
   {
@@ -91,7 +91,7 @@
    "start": "2026-08-13T08:00",
    "end": "2026-08-13T10:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 03"
   },
   {
@@ -112,35 +112,35 @@
    "start": "2026-08-13T14:30",
    "end": "2026-08-13T17:00",
    "salle": "Grande salle",
-   "activity": "répétition avec solistes",
+   "activity": "répétition avec solistes (voice+trio)",
    "liste": "Liste 03"
   },
   {
    "start": "2026-08-13T19:30",
    "end": "2026-08-13T22:00",
    "salle": "Grande salle",
-   "activity": "répétition avec soliste",
+   "activity": "répétition avec soliste (voice+trio)",
    "liste": "Liste 03"
   },
   {
    "start": "2026-08-14T10:30",
    "end": "2026-08-14T13:00",
    "salle": "Grande salle",
-   "activity": "répétition avec solistes",
+   "activity": "répétition avec solistes (voice+trio)",
    "liste": "Liste 03"
   },
   {
    "start": "2026-08-14T14:30",
    "end": "2026-08-14T17:30",
    "salle": "Grande salle",
-   "activity": "répétition avec solistes",
+   "activity": "répétition avec solistes (filage)",
    "liste": "Liste 03"
   },
   {
    "start": "2026-08-22T13:30",
    "end": "2026-08-22T17:00",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Simon"
   },
   {
    "start": "2026-08-26T16:15",
@@ -152,20 +152,20 @@
    "start": "2026-08-26T16:30",
    "end": "2026-08-26T18:30",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Clara & stagiaire HEM"
   },
   {
    "start": "2026-09-01T14:00",
    "end": "2026-09-01T17:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste A"
   },
   {
    "start": "2026-09-02T06:00",
    "end": "2026-09-02T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste A"
   },
   {
@@ -200,14 +200,14 @@
    "start": "2026-09-03T15:00",
    "end": "2026-09-03T17:00",
    "salle": "Studio P",
-   "activity": "Réservation",
+   "activity": "Réservation Marco (quintette)",
    "liste": "Liste A"
   },
   {
    "start": "2026-09-04T09:00",
    "end": "2026-09-04T10:00",
    "salle": "Grande salle",
-   "activity": "Accord autre",
+   "activity": "Accord autre Clavecin",
    "liste": "Liste A"
   },
   {
@@ -221,7 +221,7 @@
    "start": "2026-09-04T13:00",
    "end": "2026-09-04T15:00",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation Jean-Pierre"
   },
   {
    "start": "2026-09-04T13:30",
@@ -240,7 +240,7 @@
    "start": "2026-09-11T08:00",
    "end": "2026-09-11T10:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS accord pour piano d'orchestre",
    "liste": "Liste 05"
   },
   {
@@ -253,25 +253,25 @@
    "start": "2026-09-11T15:30",
    "end": "2026-09-11T17:30",
    "salle": "Grande salle",
-   "activity": "Technique"
+   "activity": "Technique OSR"
   },
   {
    "start": "2026-09-12T10:00",
    "end": "2026-09-12T19:00",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Clément"
   },
   {
    "start": "2026-09-13T10:00",
    "end": "2026-09-13T19:00",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Clément"
   },
   {
    "start": "2026-09-14T07:00",
    "end": "2026-09-14T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 05"
   },
   {
@@ -285,14 +285,14 @@
    "start": "2026-09-14T13:00",
    "end": "2026-09-14T13:30",
    "salle": "Grande salle",
-   "activity": "session enregistrement",
+   "activity": "session enregistrement piano",
    "liste": "Liste 05"
   },
   {
    "start": "2026-09-15T06:00",
    "end": "2026-09-15T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS accord pour piano d'orchestre",
    "liste": "Liste 05"
   },
   {
@@ -320,20 +320,20 @@
    "start": "2026-09-16T07:00",
    "end": "2026-09-16T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Concours à définir Période 02"
   },
   {
    "start": "2026-09-16T13:00",
    "end": "2026-09-16T16:30",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Eleonora"
   },
   {
    "start": "2026-09-16T15:00",
    "end": "2026-09-16T17:00",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation Julia"
   },
   {
    "start": "2026-09-17T14:30",
@@ -401,31 +401,31 @@
    "start": "2026-09-21T14:30",
    "end": "2026-09-21T17:30",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Ivy"
   },
   {
    "start": "2026-09-21T14:30",
    "end": "2026-09-21T17:30",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation Gabriel"
   },
   {
    "start": "2026-09-21T16:30",
    "end": "2026-09-21T19:00",
    "salle": "Studio B",
-   "activity": "Réservation"
+   "activity": "Réservation Jean-Pierre"
   },
   {
    "start": "2026-09-21T17:30",
    "end": "2026-09-21T20:30",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation Clara"
   },
   {
    "start": "2026-09-22T07:00",
    "end": "2026-09-22T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 06"
   },
   {
@@ -439,13 +439,13 @@
    "start": "2026-09-22T12:45",
    "end": "2026-09-22T14:00",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation groupe yoga"
   },
   {
    "start": "2026-09-22T13:00",
    "end": "2026-09-22T14:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique Skynight",
    "liste": "Liste 06"
   },
   {
@@ -459,28 +459,28 @@
    "start": "2026-09-22T17:00",
    "end": "2026-09-22T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 06"
   },
   {
    "start": "2026-09-22T17:00",
    "end": "2026-09-22T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique Skynight",
    "liste": "Liste 06"
   },
   {
    "start": "2026-09-22T17:00",
    "end": "2026-09-22T18:00",
    "salle": "Grande salle",
-   "activity": "séance titularisation",
+   "activity": "séance titularisation Nuno OSÓRIO",
    "liste": "Titularisation OSÓRIO"
   },
   {
    "start": "2026-09-23T08:00",
    "end": "2026-09-23T10:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Audition de cornistes supplémentaires"
   },
   {
@@ -542,7 +542,7 @@
    "start": "2026-10-02T13:00",
    "end": "2026-10-02T14:00",
    "salle": "Grande salle",
-   "activity": "Technique"
+   "activity": "Technique OSR"
   },
   {
    "start": "2026-10-02T14:30",
@@ -568,7 +568,7 @@
    "start": "2026-10-05T09:00",
    "end": "2026-10-05T12:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 09"
   },
   {
@@ -587,7 +587,7 @@
    "start": "2026-10-07T08:00",
    "end": "2026-10-07T16:00",
    "salle": "Tous les espaces",
-   "activity": "Technique"
+   "activity": "Technique OCBA"
   },
   {
    "start": "2026-10-07T13:00",
@@ -612,13 +612,13 @@
    "start": "2026-10-09T08:00",
    "end": "2026-10-09T10:00",
    "salle": "Grande salle",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord d'entretien mensuel"
   },
   {
    "start": "2026-10-09T10:00",
    "end": "2026-10-09T12:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord d'entretien mensuel"
   },
   {
    "start": "2026-10-09T14:30",
@@ -630,7 +630,7 @@
    "start": "2026-10-11T17:30",
    "end": "2026-10-11T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 07"
   },
   {
@@ -663,7 +663,7 @@
    "start": "2026-10-15T10:30",
    "end": "2026-10-15T12:30",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
@@ -676,7 +676,7 @@
    "start": "2026-10-15T12:00",
    "end": "2026-10-15T13:30",
    "salle": "Grande salle",
-   "activity": "Réservation"
+   "activity": "Réservation DAS violon"
   },
   {
    "start": "2026-10-15T14:30",
@@ -689,28 +689,28 @@
    "start": "2026-10-16T08:00",
    "end": "2026-10-16T09:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-16T10:00",
    "end": "2026-10-16T12:30",
    "salle": "Grande salle",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre violons 1",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-16T10:00",
    "end": "2026-10-16T12:30",
    "salle": "Studio B",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre hautbois",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-16T10:00",
    "end": "2026-10-16T12:30",
    "salle": "Studio P",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre flûtes",
    "liste": "Liste 10"
   },
   {
@@ -723,42 +723,42 @@
    "start": "2026-10-17T10:00",
    "end": "2026-10-17T12:30",
    "salle": "Grande salle",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre violons 2",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-17T10:00",
    "end": "2026-10-17T12:30",
    "salle": "Studio B",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre bassons",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-17T14:00",
    "end": "2026-10-17T16:30",
    "salle": "Grande salle",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre altos",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-17T14:00",
    "end": "2026-10-17T16:30",
    "salle": "Studio P",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre trompettes",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-17T18:30",
    "end": "2026-10-17T21:00",
    "salle": "Grande salle",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre contrebasses",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-17T18:30",
    "end": "2026-10-17T21:00",
    "salle": "Studio P",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre trimbales+percussions",
    "liste": "Liste 10"
   },
   {
@@ -771,14 +771,14 @@
    "start": "2026-10-19T07:00",
    "end": "2026-10-19T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
    "start": "2026-10-19T08:00",
    "end": "2026-10-19T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Audition de percussionistes supplémentaires"
   },
   {
@@ -799,62 +799,62 @@
    "start": "2026-10-19T17:00",
    "end": "2026-10-19T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T10:00",
    "end": "2026-10-20T12:30",
    "salle": "Grande salle",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre violoncelles",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T10:00",
    "end": "2026-10-20T12:30",
    "salle": "Studio P",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre cors",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T12:45",
    "end": "2026-10-20T14:00",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation groupe yoga"
   },
   {
    "start": "2026-10-20T14:30",
    "end": "2026-10-20T17:00",
    "salle": "Grande salle",
-   "activity": "partielle par registre",
+   "activity": "partielle par registre cordes",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T14:30",
    "end": "2026-10-20T17:00",
    "salle": "Studio P",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre trombones",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T15:00",
    "end": "2026-10-20T18:00",
    "salle": "Studio B",
-   "activity": "partielle par pupitre",
+   "activity": "partielle par pupitre clarinettes",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T19:30",
    "end": "2026-10-20T22:00",
    "salle": "Grande salle",
-   "activity": "partielle par registre",
+   "activity": "partielle par registre bois, cuivres, timbales, percussions",
    "liste": "Liste 10"
   },
   {
    "start": "2026-10-20T22:00",
    "end": "2026-10-20T23:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 10"
   },
   {
@@ -867,7 +867,7 @@
    "start": "2026-10-21T16:30",
    "end": "2026-10-21T18:30",
    "salle": "Grande salle",
-   "activity": "Technique"
+   "activity": "Technique OSR"
   },
   {
    "start": "2026-10-21T19:00",
@@ -898,7 +898,7 @@
    "start": "2026-10-26T16:00",
    "end": "2026-10-26T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
@@ -926,7 +926,7 @@
    "start": "2026-10-28T11:00",
    "end": "2026-10-28T13:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 11"
   },
   {
@@ -939,7 +939,7 @@
    "start": "2026-10-29T05:30",
    "end": "2026-10-29T07:30",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
@@ -966,14 +966,14 @@
    "start": "2026-10-31T10:00",
    "end": "2026-10-31T12:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Concours Violoncelle Tuttiste - 2 postes"
   },
   {
    "start": "2026-10-31T10:15",
    "end": "2026-10-31T11:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Concours Violoncelle Tuttiste - 2 postes"
   },
   {
@@ -993,15 +993,15 @@
    "start": "2026-11-01T07:00",
    "end": "2026-11-01T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Concours Violoncelle Tuttiste - 2 postes"
   },
   {
    "start": "2026-11-01T09:30",
    "end": "2026-11-01T14:30",
    "salle": "Grande salle",
-   "activity": "présélection",
-   "liste": "Concours Violoncelle Tuttiste - 2 postes"
+   "activity": "présélection Violoncelle tuttiste",
+   "liste": "2 postes - Concours Violoncelle Tuttiste - 2 postes"
   },
   {
    "start": "2026-11-01T11:00",
@@ -1138,7 +1138,7 @@
    "start": "2026-11-16T08:00",
    "end": "2026-11-16T10:00",
    "salle": "Grande salle",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel S&S B"
   },
   {
    "start": "2026-11-16T10:30",
@@ -1156,13 +1156,13 @@
    "start": "2026-11-17T07:00",
    "end": "2026-11-17T09:00",
    "salle": "Grande salle",
-   "activity": "Accord autre"
+   "activity": "Accord autre Accord pour piano d'orchestre"
   },
   {
    "start": "2026-11-17T07:00",
    "end": "2026-11-17T09:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel piano Kembel"
   },
   {
    "start": "2026-11-17T09:00",
@@ -1240,7 +1240,7 @@
    "start": "2026-11-20T07:00",
    "end": "2026-11-20T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord pour piano d'accompagnement",
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
@@ -1323,7 +1323,7 @@
    "start": "2026-11-26T07:00",
    "end": "2026-11-26T13:00",
    "salle": "Grande salle",
-   "activity": "Technique"
+   "activity": "Technique OCBA"
   },
   {
    "start": "2026-11-26T14:00",
@@ -1341,7 +1341,7 @@
    "start": "2026-11-27T17:30",
    "end": "2026-11-27T18:30",
    "salle": "Grande salle",
-   "activity": "Technique"
+   "activity": "Technique OSR"
   },
   {
    "start": "2026-11-29T14:30",
@@ -1353,7 +1353,7 @@
    "start": "2026-11-30T07:00",
    "end": "2026-11-30T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Concours à définir"
   },
   {
@@ -1366,7 +1366,7 @@
    "start": "2026-12-01T10:00",
    "end": "2026-12-01T12:30",
    "salle": "Grande salle",
-   "activity": "Réunion",
+   "activity": "Réunion plénière des membres",
    "liste": "Groupe de Prévention 2026"
   },
   {
@@ -1391,7 +1391,7 @@
    "start": "2026-12-02T08:00",
    "end": "2026-12-02T09:30",
    "salle": "Tous les espaces",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste C"
   },
   {
@@ -1411,7 +1411,7 @@
    "start": "2026-12-02T13:30",
    "end": "2026-12-02T15:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 18"
   },
   {
@@ -1424,7 +1424,7 @@
    "start": "2026-12-03T06:00",
    "end": "2026-12-03T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 18"
   },
   {
@@ -1451,7 +1451,7 @@
    "start": "2026-12-03T17:00",
    "end": "2026-12-03T18:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 18"
   },
   {
@@ -1465,7 +1465,7 @@
    "start": "2026-12-03T21:30",
    "end": "2026-12-03T22:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste C"
   },
   {
@@ -1479,21 +1479,21 @@
    "start": "2026-12-04T10:00",
    "end": "2026-12-04T12:00",
    "salle": "Studio P",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano Kembel d'accompagnement",
    "liste": "Concours Premier.ère soliste des clarinettes (coordonné)"
   },
   {
    "start": "2026-12-04T14:30",
    "end": "2026-12-04T17:00",
    "salle": "Grande salle",
-   "activity": "lecture",
+   "activity": "lecture ANNULEE",
    "liste": "Liste C"
   },
   {
    "start": "2026-12-04T17:00",
    "end": "2026-12-04T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste C"
   },
   {
@@ -1519,14 +1519,14 @@
    "start": "2026-12-06T05:30",
    "end": "2026-12-06T07:30",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Concours Premier.ère soliste des clarinettes (coordonné)"
   },
   {
    "start": "2026-12-06T09:30",
    "end": "2026-12-06T16:00",
    "salle": "Grande salle",
-   "activity": "présélection",
+   "activity": "présélection Premier.ère soliste des clarinettes (coordonné)",
    "liste": "Concours Premier.ère soliste des clarinettes (coordonné)"
   },
   {
@@ -1546,21 +1546,21 @@
    "start": "2026-12-07T06:00",
    "end": "2026-12-07T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-07T10:00",
    "end": "2026-12-07T12:00",
    "salle": "Grande salle",
-   "activity": "répétition chef+soliste(s)+piano",
+   "activity": "répétition chef+soliste(s)+piano (sextet vocal sans orch.)",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-07T12:45",
    "end": "2026-12-07T14:00",
    "salle": "Studio P",
-   "activity": "Réservation"
+   "activity": "Réservation groupe yoga"
   },
   {
    "start": "2026-12-07T13:30",
@@ -1609,21 +1609,21 @@
    "start": "2026-12-11T14:30",
    "end": "2026-12-11T17:00",
    "salle": "Grande salle",
-   "activity": "Assemblée Générale",
+   "activity": "Assemblée Générale (extraordinaire)",
    "liste": "Assemblée Musicien·nes"
   },
   {
    "start": "2026-12-14T08:00",
    "end": "2026-12-14T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-14T17:30",
    "end": "2026-12-14T20:30",
    "salle": "Grande salle",
-   "activity": "Réservation",
-   "liste": "Concerts pour Petites Oreilles 2"
+   "activity": "Réservation CPO2",
+   "liste": "\"Pilou le Plantigrade\" - Concerts pour Petites Oreilles 2"
   },
   {
    "start": "2026-12-16T19:00",
@@ -1635,73 +1635,73 @@
    "start": "2026-12-17T08:00",
    "end": "2026-12-17T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-17T17:00",
    "end": "2026-12-17T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-19T07:00",
    "end": "2026-12-19T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-19T14:00",
    "end": "2026-12-19T17:00",
    "salle": "Grande salle",
-   "activity": "répétition chef+soliste(s)+piano",
+   "activity": "répétition chef+soliste(s)+piano (sextet vocal sans orch.)",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-20T14:00",
    "end": "2026-12-20T16:00",
    "salle": "Grande salle",
-   "activity": "répétition chef+soliste(s)+piano",
+   "activity": "répétition chef+soliste(s)+piano (sextet sans orch.)",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-20T17:00",
    "end": "2026-12-20T20:00",
    "salle": "Grande salle",
-   "activity": "répétition chef+soliste(s)+piano",
+   "activity": "répétition chef+soliste(s)+piano (sol+sextet sans orch.)",
    "liste": "Liste 20"
   },
   {
    "start": "2026-12-21T08:00",
    "end": "2026-12-21T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-22T08:00",
    "end": "2026-12-22T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-23T08:00",
    "end": "2026-12-23T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-28T16:00",
    "end": "2026-12-28T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 21"
   },
   {
    "start": "2026-12-29T08:00",
    "end": "2026-12-29T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2026-12-29T13:00",
@@ -1713,7 +1713,7 @@
    "start": "2026-12-30T08:00",
    "end": "2026-12-30T09:00",
    "salle": "ML - ascenseur",
-   "activity": "Blocage"
+   "activity": "Blocage HEM"
   },
   {
    "start": "2027-01-02T11:00",
@@ -1731,14 +1731,14 @@
    "start": "2027-01-12T15:00",
    "end": "2027-01-12T17:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 22"
   },
   {
    "start": "2027-01-14T07:00",
    "end": "2027-01-14T09:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel Piano Kembel"
   },
   {
    "start": "2027-01-19T18:00",
@@ -1750,14 +1750,14 @@
    "start": "2027-01-21T14:00",
    "end": "2027-01-21T15:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 24"
   },
   {
    "start": "2027-01-21T14:00",
    "end": "2027-01-21T18:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord à l'unisson de 2 pianos d'orchestre",
    "liste": "Liste 24"
   },
   {
@@ -1777,7 +1777,7 @@
    "start": "2027-01-22T17:00",
    "end": "2027-01-22T19:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Retouche à l'unisson de 2 pianos d'orchestre",
    "liste": "Liste 24"
   },
   {
@@ -1796,13 +1796,13 @@
    "start": "2027-01-26T12:30",
    "end": "2027-01-26T14:30",
    "salle": "Grande salle",
-   "activity": "Assemblée Générale"
+   "activity": "Assemblée Générale personnel administratif"
   },
   {
    "start": "2027-01-26T14:30",
    "end": "2027-01-26T17:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste D"
   },
   {
@@ -1844,105 +1844,105 @@
    "start": "2027-01-29T17:00",
    "end": "2027-01-29T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste D"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle Fl",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio B",
-   "activity": "partielle",
+   "activity": "partielle Cl.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio C",
-   "activity": "partielle",
+   "activity": "partielle Fgt.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle Ob.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle trb.+tub",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Studio B",
-   "activity": "partielle",
+   "activity": "partielle trp.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Studio C",
-   "activity": "partielle",
+   "activity": "partielle sax.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle cr.",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-02T19:00",
    "end": "2027-02-02T21:30",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle V1",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-02T19:00",
    "end": "2027-02-02T21:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle Vc",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-03T19:00",
    "end": "2027-02-03T21:30",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle V2",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-03T19:00",
    "end": "2027-02-03T21:30",
    "salle": "Studio B",
-   "activity": "partielle",
+   "activity": "partielle contrebasses",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-03T19:00",
    "end": "2027-02-03T21:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle altos",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-04T16:00",
    "end": "2027-02-04T22:00",
    "salle": "Studio P",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats Premier soliste des seconds violons (coordonné)",
    "liste": "Concours Premier.ère Soliste des seconds violons"
   },
   {
@@ -1968,14 +1968,14 @@
    "start": "2027-02-14T16:00",
    "end": "2027-02-14T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
-   "liste": "Concours Violon tuttiste - registre des seconds violons"
+   "activity": "répétitions candidats Violon tuttiste",
+   "liste": "registre des seconds violons - Concours Violon tuttiste - registre des seconds violons"
   },
   {
    "start": "2027-02-15T09:00",
    "end": "2027-02-15T11:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste E"
   },
   {
@@ -1988,7 +1988,7 @@
    "start": "2027-02-15T16:00",
    "end": "2027-02-15T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats alto tuttiste",
    "liste": "Concours Alto tuttiste"
   },
   {
@@ -2042,21 +2042,21 @@
    "start": "2027-02-19T17:00",
    "end": "2027-02-19T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste E"
   },
   {
    "start": "2027-02-22T18:30",
    "end": "2027-02-22T21:00",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle registre cordes",
    "liste": "Liste 26"
   },
   {
    "start": "2027-02-23T18:30",
    "end": "2027-02-23T21:00",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle registre vents-percu",
    "liste": "Liste 26"
   },
   {
@@ -2070,19 +2070,19 @@
    "start": "2027-02-25T07:00",
    "end": "2027-02-25T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel S&S B"
   },
   {
    "start": "2027-02-25T09:00",
    "end": "2027-02-25T11:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel Piano Kembel"
   },
   {
    "start": "2027-02-26T15:00",
    "end": "2027-02-26T17:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 26"
   },
   {
@@ -2108,28 +2108,28 @@
    "start": "2027-03-05T09:00",
    "end": "2027-03-05T12:00",
    "salle": "Grande salle",
-   "activity": "ateliers (avec mus.OSR)",
+   "activity": "ateliers (avec mus.OSR) OPTION",
    "liste": "Atelier Découverte GT"
   },
   {
    "start": "2027-03-05T12:00",
    "end": "2027-03-05T14:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS accord pour piano d'orchestre",
    "liste": "Liste 26"
   },
   {
    "start": "2027-03-08T08:30",
    "end": "2027-03-08T10:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 27"
   },
   {
    "start": "2027-03-08T11:00",
    "end": "2027-03-08T13:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano solo (S&S B)",
    "liste": "Liste 27"
   },
   {
@@ -2157,7 +2157,7 @@
    "start": "2027-03-09T12:30",
    "end": "2027-03-09T13:15",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 27"
   },
   {
@@ -2177,7 +2177,7 @@
    "start": "2027-03-16T14:45",
    "end": "2027-03-16T16:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 27"
   },
   {
@@ -2210,28 +2210,28 @@
    "start": "2027-03-22T18:30",
    "end": "2027-03-22T20:30",
    "salle": "Studio B",
-   "activity": "partielle",
+   "activity": "partielle contrebasses",
    "liste": "Liste 28b"
   },
   {
    "start": "2027-03-22T18:30",
    "end": "2027-03-22T20:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle violoncelles",
    "liste": "Liste 28b"
   },
   {
    "start": "2027-03-22T20:45",
    "end": "2027-03-22T22:30",
    "salle": "Grande salle",
-   "activity": "partielle",
+   "activity": "partielle cuivres",
    "liste": "Liste 28b"
   },
   {
    "start": "2027-03-22T20:45",
    "end": "2027-03-22T22:30",
    "salle": "Studio P",
-   "activity": "partielle",
+   "activity": "partielle altos",
    "liste": "Liste 28b"
   },
   {
@@ -2257,13 +2257,13 @@
    "start": "2027-04-02T07:00",
    "end": "2027-04-02T09:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel Piano Kembel"
   },
   {
    "start": "2027-04-05T07:00",
    "end": "2027-04-05T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste F"
   },
   {
@@ -2284,7 +2284,7 @@
    "start": "2027-04-06T06:00",
    "end": "2027-04-06T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano solo",
    "liste": "Liste F"
   },
   {
@@ -2305,7 +2305,7 @@
    "start": "2027-04-06T17:00",
    "end": "2027-04-06T18:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste F"
   },
   {
@@ -2332,7 +2332,7 @@
    "start": "2027-04-09T17:00",
    "end": "2027-04-09T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 29"
   },
   {
@@ -2345,7 +2345,7 @@
    "start": "2027-04-19T17:00",
    "end": "2027-04-19T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 30"
   },
   {
@@ -2358,35 +2358,35 @@
    "start": "2027-04-23T06:00",
    "end": "2027-04-23T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Auditions DAS"
   },
   {
    "start": "2027-04-23T09:30",
    "end": "2027-04-23T12:30",
    "salle": "Tous les espaces",
-   "activity": "audition DAS",
+   "activity": "audition DAS percussion",
    "liste": "Auditions DAS"
   },
   {
    "start": "2027-04-23T16:00",
    "end": "2027-04-23T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats Deuxième violon solo (coordonné)",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
    "start": "2027-04-24T06:00",
    "end": "2027-04-24T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'accompagnement",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
    "start": "2027-04-24T09:30",
    "end": "2027-04-24T19:00",
    "salle": "Grande salle",
-   "activity": "concours",
+   "activity": "concours Deuxième violon solo (coordonné)",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
@@ -2406,14 +2406,14 @@
    "start": "2027-04-29T09:30",
    "end": "2027-04-29T12:30",
    "salle": "Tous les espaces",
-   "activity": "audition DAS",
+   "activity": "audition DAS violon",
    "liste": "Auditions DAS"
   },
   {
    "start": "2027-04-29T14:30",
    "end": "2027-04-29T17:30",
    "salle": "Tous les espaces",
-   "activity": "audition DAS",
+   "activity": "audition DAS cor",
    "liste": "Auditions DAS"
   },
   {
@@ -2474,14 +2474,14 @@
    "start": "2027-05-13T16:00",
    "end": "2027-05-13T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
-   "liste": "Concours Violon tuttiste - registre des premiers violons - 3 postes"
+   "activity": "répétitions candidats Violon tuttiste",
+   "liste": "registre des premiers violons - 3 postes - Concours Violon tuttiste - registre des premiers violons - 3 postes"
   },
   {
    "start": "2027-05-14T07:00",
    "end": "2027-05-14T09:00",
    "salle": "Grande salle",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel S&S B"
   },
   {
    "start": "2027-05-14T09:00",
@@ -2494,7 +2494,7 @@
    "start": "2027-05-14T09:00",
    "end": "2027-05-14T11:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel piano Kembel"
   },
   {
    "start": "2027-05-14T13:30",
@@ -2507,7 +2507,7 @@
    "start": "2027-05-18T09:00",
    "end": "2027-05-18T13:00",
    "salle": "Grande salle",
-   "activity": "AG section GE",
+   "activity": "AG section GE (ordinaire)",
    "liste": "Assemblée Musicien·nes"
   },
   {
@@ -2520,14 +2520,14 @@
    "start": "2027-05-26T16:00",
    "end": "2027-05-26T18:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 36"
   },
   {
    "start": "2027-05-27T06:00",
    "end": "2027-05-27T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 36"
   },
   {
@@ -2541,7 +2541,7 @@
    "start": "2027-05-27T12:30",
    "end": "2027-05-27T13:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 36"
   },
   {
@@ -2555,49 +2555,49 @@
    "start": "2027-05-29T15:00",
    "end": "2027-05-29T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-05-30T09:00",
    "end": "2027-05-30T18:00",
    "salle": "Grande salle",
-   "activity": "présélection",
+   "activity": "présélection poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-05-30T18:00",
    "end": "2027-05-30T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-05-31T08:00",
    "end": "2027-05-31T19:00",
    "salle": "Grande salle",
-   "activity": "concours",
+   "activity": "concours poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-05-31T16:00",
    "end": "2027-05-31T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-06-01T08:00",
    "end": "2027-06-01T19:00",
    "salle": "Grande salle",
-   "activity": "concours",
+   "activity": "concours poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-06-01T16:00",
    "end": "2027-06-01T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
@@ -2618,28 +2618,28 @@
    "start": "2027-06-06T16:00",
    "end": "2027-06-06T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-06-08T08:00",
    "end": "2027-06-08T16:00",
    "salle": "Grande salle",
-   "activity": "répétition",
+   "activity": "répétition sans OSR",
    "liste": "Liste 40"
   },
   {
    "start": "2027-06-09T06:00",
    "end": "2027-06-09T08:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano solo",
    "liste": "Liste 38"
   },
   {
    "start": "2027-06-09T07:00",
    "end": "2027-06-09T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 38"
   },
   {
@@ -2674,41 +2674,41 @@
    "start": "2027-06-10T17:00",
    "end": "2027-06-10T19:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 38"
   },
   {
    "start": "2027-06-11T22:30",
    "end": "2027-06-11T00:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 39"
   },
   {
    "start": "2027-06-13T16:00",
    "end": "2027-06-13T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-06-14T07:00",
    "end": "2027-06-14T09:00",
    "salle": "Studio P",
-   "activity": "Accords PS"
+   "activity": "Accords PS Accord mensuel Piano Kembel"
   },
   {
    "start": "2027-06-14T08:00",
    "end": "2027-06-14T19:00",
    "salle": "Grande salle",
-   "activity": "concours",
+   "activity": "concours poste à définir",
    "liste": "Concours à définir"
   },
   {
    "start": "2027-06-16T07:00",
    "end": "2027-06-16T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste G"
   },
   {
@@ -2729,7 +2729,7 @@
    "start": "2027-06-17T14:00",
    "end": "2027-06-17T16:00",
    "salle": "Grande salle",
-   "activity": "Réunion",
+   "activity": "Réunion plénière des membres",
    "liste": "Groupe de Prévention 2027"
   },
   {
@@ -2743,14 +2743,14 @@
    "start": "2027-06-18T13:00",
    "end": "2027-06-18T14:30",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste G"
   },
   {
    "start": "2027-06-24T05:00",
    "end": "2027-06-24T07:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 41"
   },
   {
@@ -2783,14 +2783,14 @@
    "start": "2027-06-28T05:00",
    "end": "2027-06-28T07:00",
    "salle": "Grande salle",
-   "activity": "Accords PS",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 42"
   },
   {
    "start": "2027-06-28T07:00",
    "end": "2027-06-28T09:00",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 41"
   },
   {
@@ -2818,14 +2818,14 @@
    "start": "2027-06-29T12:30",
    "end": "2027-06-29T13:15",
    "salle": "Grande salle",
-   "activity": "Technique",
+   "activity": "Technique OSR",
    "liste": "Liste 41"
   },
   {
    "start": "2027-06-29T14:00",
    "end": "2027-06-29T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
@@ -2839,7 +2839,7 @@
    "start": "2027-06-30T19:00",
    "end": "2027-06-30T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats",
+   "activity": "répétitions candidats poste à définir",
    "liste": "Concours à définir"
   },
   {
@@ -2853,7 +2853,7 @@
    "start": "2027-07-02T09:30",
    "end": "2027-07-02T19:00",
    "salle": "Grande salle",
-   "activity": "concours",
+   "activity": "concours poste à définir",
    "liste": "Concours à définir"
   },
   {
@@ -2874,7 +2874,7 @@
    "start": "2027-07-05T10:00",
    "end": "2027-07-05T12:30",
    "salle": "Grande salle",
-   "activity": "répétition",
+   "activity": "répétition matin à Genève ou soir à Montpellier",
    "liste": "Liste 42"
   }
  ]
