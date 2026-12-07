@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-07T00:00:46.540Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr133263",
+     "start": "2026-09-07T14:00",
+     "end": "2026-09-07T17:00",
+     "liste": "Liste A",
+     "activity": "italienne",
+     "category": "italienne",
+     "location": "Bâtiment des Forces Motrices",
+     "project": "La Tempête",
+     "cancelled": false
+    },
+    {
+     "uid": "osr133264",
+     "start": "2026-09-07T19:30",
+     "end": "2026-09-07T22:30",
+     "liste": "Liste A",
+     "activity": "scène et orchestre",
+     "category": "italienne",
+     "location": "Bâtiment des Forces Motrices",
+     "project": "La Tempête",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-05T04:46:22.927Z",
    "type": "memo",
    "programs": [
