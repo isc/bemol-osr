@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T00:00:46.540Z",
- "count": 549,
+ "updatedAt": "2026-12-07T18:00:46.618Z",
+ "count": 551,
  "events": [
   {
    "uid": "osr133265",
@@ -2159,6 +2159,17 @@
    "cancelled": false
   },
   {
+   "uid": "osr281842",
+   "start": "2026-12-08T12:00",
+   "end": "2026-12-08T14:00",
+   "liste": "Conseil de Fondation Décembre 1",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
+   "cancelled": false
+  },
+  {
    "uid": "osr133301",
    "start": "2026-12-08T14:00",
    "end": "2026-12-08T17:00",
@@ -2353,6 +2364,17 @@
    "activity": "audiogrammes",
    "category": "autre",
    "location": "HUG",
+   "project": "",
+   "cancelled": false
+  },
+  {
+   "uid": "osr281843",
+   "start": "2026-12-17T12:00",
+   "end": "2026-12-17T14:00",
+   "liste": "Conseil de Fondation Décembre 2",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
    "project": "",
    "cancelled": false
   },

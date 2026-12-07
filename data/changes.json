@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-07T18:00:46.618Z",
+   "added": [
+    {
+     "uid": "osr281842",
+     "start": "2026-12-08T12:00",
+     "end": "2026-12-08T14:00",
+     "liste": "Conseil de Fondation Décembre 1",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr281843",
+     "start": "2026-12-17T12:00",
+     "end": "2026-12-17T14:00",
+     "liste": "Conseil de Fondation Décembre 2",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    }
+   ],
+   "removed": [],
+   "modified": []
+  },
+  {
    "at": "2026-12-07T00:00:46.540Z",
    "added": [],
    "removed": [
