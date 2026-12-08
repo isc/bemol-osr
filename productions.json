@@ -3040,37 +3040,33 @@
  "Liste 42": {
   "info": "Festival Montpellier\nGale matin sur place confirmée le 27.08.26 au téléphone (SR)\nAttention :\n-effectif Carnaval romain + Lac des Cygnes strictement identique à la Liste 30\n-effectif concerto Rachmaninov le plus possible identique à la Liste 31",
   "chef": "Tugan SOKHIEV",
-  "effectif": "3.2.2.4 / 4.4.3.1 / 1.4.1.0 / 0.0.0.0.0 (29 musiciens)",
+  "effectif": "3.2.2.4 / 4.4.3.1 / 1.4.1.0 / 16.14.12.10.8 (89 musiciens)",
   "duree": "≈ 2 h 37",
   "works": [
    {
     "oeuvre": "Hector BERLIOZ — Carnaval romain, ouverture caractéristique op. 9",
-    "instrumentation": "2*.2*.2.4 / 4.4*.3.0 / 1.4.0.0 / 0.0.0.0.0",
+    "instrumentation": "2*.2*.2.4 / 4.4*.3.0 / 1.4.0.0 / 16.14.12.10.8",
     "remarques": "fl2+picc, ob2+ca, 2crt",
-    "remarquesCordes": "Sans cordes",
     "percussions": "cymb fr, 2 bsq, tri",
     "duree": "≈ 8 min"
    },
    {
     "oeuvre": "Ludwig van BEETHOVEN — Concerto pour piano et orchestre N° 5 en mi bémol majeur op. 73, dit \"L'Empereur\"",
-    "instrumentation": "2.2.2.2 / 2.2.0.0 / 1.0.0.0 / 0.0.0.0.0",
-    "remarquesCordes": "Sans cordes",
+    "instrumentation": "2.2.2.2 / 2.2.0.0 / 1.0.0.0 / 14.12.10.8.6",
     "claviers": "piano",
     "duree": "≈ 38 min"
    },
    {
     "oeuvre": "Sergeï RACHMANINOFF — Concerto pour piano et orchestre N° 3 en ré mineur op. 30",
-    "instrumentation": "2.2.2.2 / 4.2.3.1 / 1.2.0.0 / 0.0.0.0.0",
-    "remarquesCordes": "Sans cordes",
+    "instrumentation": "2.2.2.2 / 4.2.3.1 / 1.2.0.0 / 12.10.8.6.5",
     "percussions": "GC, cymb fr, c.cl.",
     "claviers": "piano",
     "duree": "≈ 39 min"
    },
    {
     "oeuvre": "Piotr Ilyitch TCHAÏKOVSKI — Le Lac des cygnes, suite (assemblée par Tugan Sokhiev)",
-    "instrumentation": "3*.2.2.2 / 4.4*.3.1 / 1.4.1.0 / 0.0.0.0.0",
+    "instrumentation": "3*.2.2.2 / 4.4*.3.1 / 1.4.1.0 / 16.14.12.10.8",
     "remarques": "1picc, 2cornets",
-    "remarquesCordes": "Sans cordes",
     "percussions": "GC, cymb fr, glock, tamb.mil, bsq, cast, TT, tri",
     "detail": "Suite assemblée par Tugan Sokhiev",
     "note": "sokhiev ok avec 15.13.11.9.7 le 11.08.26",
