@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T22:00:49.689Z",
+ "updatedAt": "2026-12-08T18:00:54.232Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -2875,6 +2875,13 @@
    "end": "2027-07-05T12:30",
    "salle": "Grande salle",
    "activity": "répétition matin à Genève ou soir à Montpellier",
+   "liste": "Liste 42"
+  },
+  {
+   "start": "2027-07-05T12:30",
+   "end": "2027-07-05T13:15",
+   "salle": "Grande salle",
+   "activity": "Technique OSR",
    "liste": "Liste 42"
   }
  ]
