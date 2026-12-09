@@ -1422,7 +1422,7 @@
   }
  },
  "Liste 19": {
-  "info": "Captation audiovisuelle confirmée RTS / Mezzo par Ozango, en direct Espace 2 et Mezzo",
+  "info": "-captation audiovisuelle confirmée RTS / Mezzo par Ozango, en direct Espace 2 et Mezzo\n-réal. : Colin LAURENT, régie : Lara PIRON\n-studio : foyer du haut en zone de stockage temporaire + table son pour interview au foyer du haut côté Bovy\n-studio interview : loge 3",
   "contraires": "contraire Liste C",
   "tenue": "16.12-10h00 + 17.12-19h30 : Tenue de concert (Hommes : costume OSR & chaussures vernies / Femmes : tenue de soirée noire & chaussures vernies)",
   "chef": "Pablo HERAS-CASADO",
@@ -1454,7 +1454,42 @@
   ],
   "solistes": [
    "Patricia KOPATCHINSKAJA, violon"
-  ]
+  ],
+  "serviceWorks": {
+   "osr132942": [
+    3
+   ],
+   "osr132943": [
+    3
+   ],
+   "osr132944": [
+    1
+   ],
+   "osr132945": [
+    2
+   ],
+   "osr132946": [
+    1,
+    2,
+    3
+   ],
+   "osr132947": [
+    1,
+    2,
+    3
+   ],
+   "osr132948": [
+    1,
+    2,
+    3
+   ]
+  },
+  "serviceNotes": {
+   "osr132945": "En salle : -réalisateur : Colin LAURENT -scripte : Virginie LEFEBVRE -chef opérateur",
+   "osr132946": "-check lumière avec délégués à 9h -prise de secours caméras+son pour la captation (pour montage éventuel pour les rediffusions après le direct) : générale en tenue -balance de chaque pièce avant de la filer (avec talkback) -accueil de 15-20 étudiants + 3-4 professeurs du CMG de Raphaël Abeille en première galerie même si la générale devait être fermée -suivi du pot de retraite B.Moreau et M.Westphal",
+   "osr132947": "-podium chœur finalement fermé au public -direct Espace 2 + Mezzo (présentation Antoine Pequeur) -interview loge 3 : Steve puis chef puis soliste -derniers concerts avant départ en retraite :Bénédicte Moreau et Michel Westphal -studio Ozango au P1",
+   "osr132948": "-podium choeur finalement ouvert au public -réception après concert Fondation Arditi sur invit avec artistes. en construction. -derniers concerts avant départ en retraite :Bénédicte Moreau et Michel Westphal"
+  }
  },
  "Liste 21": {
   "info": "Concert de l'An\n-avec décoration florale\n-avec discours en scène",
