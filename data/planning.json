@@ -1,18 +1,7 @@
 {
- "updatedAt": "2026-12-08T00:00:49.964Z",
- "count": 549,
+ "updatedAt": "2026-12-09T00:00:48.357Z",
+ "count": 548,
  "events": [
-  {
-   "uid": "osr133267",
-   "start": "2026-09-09T19:30",
-   "end": "2026-09-09T22:30",
-   "liste": "Liste A",
-   "activity": "scène et orchestre",
-   "category": "italienne",
-   "location": "Bâtiment des Forces Motrices",
-   "project": "La Tempête",
-   "cancelled": false
-  },
   {
    "uid": "osr133268",
    "start": "2026-09-11T19:00",
