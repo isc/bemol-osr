@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:00:54.232Z",
+ "updatedAt": "2026-12-09T10:00:51.005Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1626,6 +1626,12 @@
    "liste": "\"Pilou le Plantigrade\" - Concerts pour Petites Oreilles 2"
   },
   {
+   "start": "2026-12-15T14:00",
+   "end": "2026-12-15T16:00",
+   "salle": "Studio P",
+   "activity": "Réservation"
+  },
+  {
    "start": "2026-12-16T19:00",
    "end": "2026-12-16T22:30",
    "salle": "Grande salle",
@@ -1643,6 +1649,12 @@
    "salle": "Grande salle",
    "activity": "Technique OSR",
    "liste": "Liste 20"
+  },
+  {
+   "start": "2026-12-18T17:00",
+   "end": "2026-12-18T18:30",
+   "salle": "Grande salle",
+   "activity": "Réservation"
   },
   {
    "start": "2026-12-19T07:00",
