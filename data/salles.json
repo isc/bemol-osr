@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:00:50.901Z",
+ "updatedAt": "2026-12-10T18:01:01.809Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1891,8 +1891,8 @@
    "start": "2027-02-14T16:00",
    "end": "2027-02-14T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats Violon tuttiste",
-   "liste": "registre des seconds violons - Concours Violon tuttiste - registre des seconds violons"
+   "activity": "répétitions candidats",
+   "liste": "Concours Violon tuttiste - registre des seconds violons"
   },
   {
    "start": "2027-02-15T09:00",
@@ -1911,7 +1911,7 @@
    "start": "2027-02-15T16:00",
    "end": "2027-02-15T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats alto tuttiste",
+   "activity": "répétitions candidats",
    "liste": "Concours Alto tuttiste"
   },
   {
@@ -2277,7 +2277,7 @@
    "start": "2027-04-23T16:00",
    "end": "2027-04-23T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats Deuxième violon solo (coordonné)",
+   "activity": "répétitions candidats",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
@@ -2291,7 +2291,7 @@
    "start": "2027-04-24T09:30",
    "end": "2027-04-24T19:00",
    "salle": "Grande salle",
-   "activity": "concours Deuxième violon solo (coordonné)",
+   "activity": "concours",
    "liste": "Concours Deuxième violon solo (coordonné)"
   },
   {
@@ -2372,8 +2372,8 @@
    "start": "2027-05-13T16:00",
    "end": "2027-05-13T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats Violon tuttiste",
-   "liste": "registre des premiers violons - 3 postes - Concours Violon tuttiste - registre des premiers violons - 3 postes"
+   "activity": "répétitions candidats",
+   "liste": "Concours Violon tuttiste - registre des premiers violons - 3 postes"
   },
   {
    "start": "2027-05-14T07:00",
@@ -2441,34 +2441,6 @@
    "salle": "Grande salle",
    "activity": "répétition",
    "liste": "Liste 37"
-  },
-  {
-   "start": "2027-05-29T15:00",
-   "end": "2027-05-29T22:00",
-   "salle": "Grande salle",
-   "activity": "répétitions candidats poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-05-30T09:00",
-   "end": "2027-05-30T18:00",
-   "salle": "Grande salle",
-   "activity": "présélection poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-05-30T18:00",
-   "end": "2027-05-30T22:00",
-   "salle": "Grande salle",
-   "activity": "répétitions candidats poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-05-31T08:00",
-   "end": "2027-05-31T19:00",
-   "salle": "Grande salle",
-   "activity": "concours poste à définir",
-   "liste": "Concours à définir"
   },
   {
    "start": "2027-06-04T19:00",
@@ -2555,24 +2527,10 @@
    "liste": "Liste 39"
   },
   {
-   "start": "2027-06-13T16:00",
-   "end": "2027-06-13T22:00",
-   "salle": "Grande salle",
-   "activity": "répétitions candidats poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
    "start": "2027-06-14T07:00",
    "end": "2027-06-14T09:00",
    "salle": "Studio P",
    "activity": "Accords PS Accord mensuel Piano Kembel"
-  },
-  {
-   "start": "2027-06-14T08:00",
-   "end": "2027-06-14T19:00",
-   "salle": "Grande salle",
-   "activity": "concours poste à définir",
-   "liste": "Concours à définir"
   },
   {
    "start": "2027-06-16T07:00",
