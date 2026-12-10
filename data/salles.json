@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:29:00.645Z",
+ "updatedAt": "2026-12-10T12:00:51.669Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1823,13 +1823,6 @@
    "end": "2027-02-01T22:30",
    "salle": "Studio B",
    "activity": "partielle trp.",
-   "liste": "Liste 24b"
-  },
-  {
-   "start": "2027-02-01T20:45",
-   "end": "2027-02-01T22:30",
-   "salle": "Studio C",
-   "activity": "partielle sax.",
    "liste": "Liste 24b"
   },
   {
