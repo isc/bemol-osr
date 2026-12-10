@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T12:00:51.669Z",
+ "updatedAt": "2026-12-10T14:00:51.173Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1543,6 +1543,12 @@
    "activity": "Blocage HEM"
   },
   {
+   "start": "2026-12-14T12:45",
+   "end": "2026-12-14T13:45",
+   "salle": "Studio P",
+   "activity": "Réservation groupe yoga"
+  },
+  {
    "start": "2026-12-14T17:30",
    "end": "2026-12-14T20:30",
    "salle": "Grande salle",
@@ -1566,6 +1572,12 @@
    "end": "2026-12-17T09:00",
    "salle": "ML - ascenseur",
    "activity": "Blocage HEM"
+  },
+  {
+   "start": "2026-12-17T16:30",
+   "end": "2026-12-17T17:30",
+   "salle": "Studio P",
+   "activity": "Réservation groupe yoga"
   },
   {
    "start": "2026-12-17T17:00",
