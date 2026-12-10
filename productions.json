@@ -2181,6 +2181,7 @@
  },
  "Liste 27": {
   "info": "Dispositif spécial cordes Gatti pour Beethoven",
+  "contraires": "contraire Liste27b",
   "tenue": "10.03-19h30 + 12.03-19h30 + 15.03-19h30 : Tenue de concert (Hommes : costume OSR & chaussures vernies / Femmes : tenue de soirée noire & chaussures vernies)",
   "chef": "Daniele GATTI",
   "effectif": "3.2.2.2 / 2.2.2.0 / 1.0.0.0 / 12.10.8.7.5 (58 musiciens)",
@@ -2227,44 +2228,49 @@
   }
  },
  "Liste 27b": {
+  "info": "Masterclasse Gatti avec étudiants HEM",
   "contraires": "contraire Liste27",
   "chef": "Daniele GATTI",
-  "effectif": "2.2.2.2 / 2.2.1.1 / 1.3.1.2 / 0.0.0.0.0 (21 musiciens)",
+  "effectif": "2.2.2.2 / 2.2.1.1 / 1.3.1.2 / 7.6.5.4.3 (46 musiciens)",
   "duree": "≈ 47 min",
   "works": [
    {
     "oeuvre": "Richard WAGNER — Siegfried-Idylle, pour orchestre",
-    "instrumentation": "1.1.2.1 / 2.1.0.0 / 0.0.0.0 / 0.0.0.0.0",
-    "remarquesCordes": "Sans cordes",
+    "instrumentation": "1.1.2.1 / 2.1.0.0 / 0.0.0.0 / 7.6.5.4.3",
     "duree": "≈ 18 min"
    },
    {
     "oeuvre": "Maurice RAVEL — Ma mère l’Oye, cinq pièces enfantines pour orchestre",
-    "instrumentation": "2*.2*.2.2* / 2.0.0.0 / 1.2.1.2 / 0.0.0.0.0",
+    "instrumentation": "2*.2*.2.2* / 2.0.0.0 / 1.2.1.2 / 7.6.5.4.3",
     "remarques": "fl2+picc, ob2+ca, fgt2+kfgt",
-    "remarquesCordes": "Sans cordes",
     "percussions": "GC, cymb fr, xyl, TT, tri",
     "claviers": "célesta, Glockenspiel à clavier",
     "duree": "≈ 16 min"
    },
    {
     "oeuvre": "Igor STRAVINSKI — Suite n° 1 pour petit orchestre",
-    "instrumentation": "2*.1.2.2 / 1.1.1.1 / 0.1.0.0 / 0.0.0.0.0",
+    "instrumentation": "2*.1.2.2 / 1.1.1.1 / 0.1.0.0 / 7.6.5.4.3",
     "remarques": "1.2/pic",
-    "remarquesCordes": "Sans cordes",
     "percussions": "GC",
     "duree": "≈ 6 min"
    },
    {
     "oeuvre": "Igor STRAVINSKI — Suite n° 2 pour petit orchestre",
-    "instrumentation": "2*.1.2.2 / 1.2.1.1 / 0.3.0.1 / 0.0.0.0.0",
+    "instrumentation": "2*.1.2.2 / 1.2.1.1 / 0.3.0.1 / 7.6.5.4.3",
     "remarques": "1.2/pic",
-    "remarquesCordes": "Sans cordes",
     "percussions": "GC, cymb fr, c.cl.",
     "claviers": "piano",
     "duree": "≈ 7 min"
    }
   ],
+  "serviceWorks": {
+   "osr178808": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
   "serviceNotes": {
    "osr178808": "étudiants HEM"
   }
