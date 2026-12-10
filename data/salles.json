@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T14:00:51.173Z",
+ "updatedAt": "2026-12-10T16:00:50.901Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1543,12 +1543,6 @@
    "activity": "Blocage HEM"
   },
   {
-   "start": "2026-12-14T12:45",
-   "end": "2026-12-14T13:45",
-   "salle": "Studio P",
-   "activity": "Réservation groupe yoga"
-  },
-  {
    "start": "2026-12-14T17:30",
    "end": "2026-12-14T20:30",
    "salle": "Grande salle",
@@ -1799,70 +1793,70 @@
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Grande salle",
-   "activity": "partielle Fl",
+   "activity": "partielle flûtes",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio B",
-   "activity": "partielle Cl.",
+   "activity": "partielle clarinettes",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio C",
-   "activity": "partielle Fgt.",
+   "activity": "partielle bassons",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T18:30",
    "end": "2027-02-01T20:30",
    "salle": "Studio P",
-   "activity": "partielle Ob.",
+   "activity": "partielle hautbois",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Grande salle",
-   "activity": "partielle trb.+tub",
+   "activity": "partielle trombones & tuba",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Studio B",
-   "activity": "partielle trp.",
+   "activity": "partielle trompettes",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-01T20:45",
    "end": "2027-02-01T22:30",
    "salle": "Studio P",
-   "activity": "partielle cr.",
+   "activity": "partielle cors",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-02T19:00",
    "end": "2027-02-02T21:30",
    "salle": "Grande salle",
-   "activity": "partielle V1",
+   "activity": "partielle 1ers violons",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-02T19:00",
    "end": "2027-02-02T21:30",
    "salle": "Studio P",
-   "activity": "partielle Vc",
+   "activity": "partielle violoncelles",
    "liste": "Liste 24b"
   },
   {
    "start": "2027-02-03T19:00",
    "end": "2027-02-03T21:30",
    "salle": "Grande salle",
-   "activity": "partielle V2",
+   "activity": "partielle 2nds violons",
    "liste": "Liste 24b"
   },
   {

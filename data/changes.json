@@ -1,6 +1,328 @@
 {
  "entries": [
   {
+   "at": "2026-12-10T16:00:48.857Z",
+   "added": [
+    {
+     "uid": "osr282662",
+     "start": "2027-01-28T17:00",
+     "end": "2027-01-28T19:00",
+     "liste": "Assemblée Générale du Personnel 26/27",
+     "activity": "Assemblée Générale",
+     "category": "autre",
+     "location": "ML - grande salle",
+     "project": "",
+     "cancelled": false
+    }
+   ],
+   "removed": [
+    {
+     "uid": "osr225156",
+     "start": "2027-01-18T19:00",
+     "end": "2027-01-18T23:00",
+     "liste": "Liste 23",
+     "activity": "dîner (sur invitation)",
+     "category": "autre",
+     "location": "Genève (Mme Lescure)",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr225160",
+     "start": "2027-01-19T19:00",
+     "end": "2027-01-19T23:00",
+     "liste": "Liste 23",
+     "activity": "dîner (sur invitation)",
+     "category": "autre",
+     "location": "Genève (Mme Lescure)",
+     "project": "",
+     "cancelled": false
+    }
+   ],
+   "modified": [
+    {
+     "uid": "osr176088",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176088",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (Fl)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176088",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (flûtes)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176089",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176089",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (Ob.)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176089",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (hautbois)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176090",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176090",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (Cl.)",
+      "category": "repetition",
+      "location": "ML - Studio B",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176090",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (clarinettes)",
+      "category": "repetition",
+      "location": "ML - Studio B",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176091",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176091",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (Fgt.)",
+      "category": "repetition",
+      "location": "ML - Studio C",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176091",
+      "start": "2027-02-01T18:30",
+      "end": "2027-02-01T20:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (bassons)",
+      "category": "repetition",
+      "location": "ML - Studio C",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176092",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176092",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (trb.+tub)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176092",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (trombones & tuba)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176093",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176093",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (trp.)",
+      "category": "repetition",
+      "location": "ML - Studio B",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176093",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (trompettes)",
+      "category": "repetition",
+      "location": "ML - Studio B",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176094",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176094",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (cr.)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176094",
+      "start": "2027-02-01T20:45",
+      "end": "2027-02-01T22:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (cors)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176095",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176095",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (V1)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176095",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (1ers violons)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176096",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176096",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (Vc)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176096",
+      "start": "2027-02-02T19:00",
+      "end": "2027-02-02T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (violoncelles)",
+      "category": "repetition",
+      "location": "ML - Studio P",
+      "project": "OCV",
+      "cancelled": false
+     }
+    },
+    {
+     "uid": "osr176097",
+     "fields": [
+      "activity"
+     ],
+     "before": {
+      "uid": "osr176097",
+      "start": "2027-02-03T19:00",
+      "end": "2027-02-03T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (V2)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr176097",
+      "start": "2027-02-03T19:00",
+      "end": "2027-02-03T21:30",
+      "liste": "Liste 24b",
+      "activity": "partielle (2nds violons)",
+      "category": "repetition",
+      "location": "ML - grande salle",
+      "project": "OCV",
+      "cancelled": false
+     }
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T12:00:49.482Z",
    "added": [],
    "removed": [],
