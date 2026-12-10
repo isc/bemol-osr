@@ -1,6 +1,188 @@
 {
  "entries": [
   {
+   "at": "2026-12-10T20:15:36.175Z",
+   "type": "memo",
+   "programs": [
+    {
+     "liste": "Concours Deuxième violon solo (coordonné)",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "chef",
+       "before": "Tugan SOKHIEV",
+       "after": ""
+      }
+     ],
+     "worksAdded": [
+      "Tugan SOKHIEV, président du jury"
+     ],
+     "worksRemoved": [],
+     "worksModified": []
+    },
+    {
+     "liste": "Concours Premier.ère Soliste des seconds violons",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "chef",
+       "before": "Tugan SOKHIEV",
+       "after": ""
+      }
+     ],
+     "worksAdded": [
+      "Tugan SOKHIEV, président du jury"
+     ],
+     "worksRemoved": [],
+     "worksModified": []
+    },
+    {
+     "liste": "Doudou Concert 2.5",
+     "status": "added"
+    },
+    {
+     "liste": "Doudou Concert 4",
+     "status": "removed"
+    },
+    {
+     "liste": "Liste 23",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "effectif",
+       "before": "5.4.5.4 / 4.3.4.1 / 1.5.2.1 / 15.13.11.9.7 (94 musiciens)",
+       "after": "5.4.5.4 / 5.3.4.1 / 1.5.2.1 / 15.13.11.9.7 (95 musiciens)"
+      }
+     ],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "Richard DUBUGNON — Sonnenring, concerto pour violon et orchestre, inspiré par des tableaux d'Adolf Wölfli",
+       "fields": [
+        "percussions"
+       ]
+      },
+      {
+       "oeuvre": "Gustav MAHLER — Symphonie N° 7 en mi mineur, dite 'Chant de la nuit'",
+       "fields": [
+        "instrumentation",
+        "remarques",
+        "percussions"
+       ]
+      }
+     ]
+    },
+    {
+     "liste": "Liste 24",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "tenue",
+       "before": "",
+       "after": "25.01-14h15 + 26.01-09h15 + 27.01-09h15 + 28.01-09h15 : chemise noire"
+      }
+     ],
+     "worksAdded": [
+      "Anne-Claire REY-BELLET — glassharmonica = glockenspiel Zélie-Chansons animalières"
+     ],
+     "worksRemoved": [
+      "Anne-Claire REY-BELLET — Zélie-Chansons animalières"
+     ],
+     "worksModified": [
+      {
+       "oeuvre": "Camille SAINT-SAËNS — Le Carnaval des animaux, grande fantaisie zoologique",
+       "fields": [
+        "note"
+       ]
+      }
+     ]
+    },
+    {
+     "liste": "Liste 24b",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "info",
+       "before": "Coaching OSR c'est vous avec OSR = 1111 / 1110 / 1000 / 1.1.1.1.1",
+       "after": "1ère session de coaching OSR c'est vous\nOSR = 1111 / 1110 / 1000 / 1.1.1.1.1\nAMATEURS = 4.3.5.3 / 5.4.3.1 / 0.6.2.1 // 11.11.6.8.5 + 2 sax\nChaque pupitre est coaché par un musicien titulaire (soliste ou soliste remplaçant ou tuttiste sans supplément de fonction) : AUCUN musicien supplémentaire hors raison de service\nimpérieuse. Les coaches peuvent être différents sur chaque liste de L'OSR c'est vous (5 - 24b - 26 - 28b - 39). Les pupitres de la série du concert (liste 39) sont conduits par les solistes ou\nsolistes remplaçants."
+      }
+     ],
+     "worksAdded": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]"
+     ],
+     "worksRemoved": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]"
+     ],
+     "worksModified": []
+    },
+    {
+     "liste": "Liste 26",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]"
+     ],
+     "worksRemoved": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]"
+     ],
+     "worksModified": []
+    },
+    {
+     "liste": "Liste 28b",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]"
+     ],
+     "worksRemoved": [
+      "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]"
+     ],
+     "worksModified": []
+    },
+    {
+     "liste": "Liste 37",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "Anne-Claire REY-BELLET — Zélie-Chansons animalières",
+       "fields": [
+        "instrumentation",
+        "remarques"
+       ]
+      }
+     ]
+    },
+    {
+     "liste": "Liste D",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "info",
+       "before": "PRODUCTION AU VH EN SEMI-STAGE\néventuellement en 4 lectures au lieu de 5 (en attente GT le 28.05.26)\n-attention solo harpe\nATTENTION : l'OSR n'a pas accès au foyer du bas sur cette production (uniquement foyer OSR-Bovy et foyer du haut). Aucune caisse collective d'instruments (violons, altos, trompettes,\ntrombones etc...) n'est prévue au VH en dehors des violoncelles et contrebasses. Tous les instruments peuvent par contre rester au VH entre le 1er et le dernier service, même si il faut\nnoter qu'il y aura beaucoup de personnel étranger sur place pendant cette période.",
+       "after": "ATTENTION : PRODUCTION AU VH EN SEMI-STAGE : l'OSR n'a pas accès au foyer du bas sur cette production (uniquement foyer OSR-Bovy et foyer du haut).\nAucune caisse collective d'instruments (violons, altos, trompettes, trombones etc...) n'est prévue au VH en dehors des violoncelles et contrebasses. Tous les instruments peuvent par\ncontre rester au VH entre le 1er et le dernier service, même si il faut noter qu'il y aura beaucoup de personnel extérieur sur place pendant cette période."
+      }
+     ],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "Gioacchino ROSSINI — Il Viaggio a Reims, opéra en un acte",
+       "fields": [
+        "remarques",
+        "percussions",
+        "detail",
+        "note"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T18:00:59.192Z",
    "added": [
     {

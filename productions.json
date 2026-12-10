@@ -1731,7 +1731,7 @@
    "osr132969": "-uniquement les airs avec soliste (sans fgt4, trp4, hrp2)",
    "osr132970": "-uniquement les airs avec soliste (sans fgt4, trp4, hrp2)",
    "osr132971": "-tutti, sans les airs avec soliste",
-   "osr132972": "-Prélude Amis 18h30 -réception après concert Fondation Francis & Marie-France Minkoff sur invit. / Mandarin Oriental",
+   "osr132972": "-ANNULE : Prélude Amis 18h30 -réception après concert Fondation Francis & Marie-France Minkoff sur invit. / Mandarin Oriental",
    "osr132974": "-tutti",
    "osr132975": "-Prélude Amis 19h Le Poulailler",
    "osr251619": "-retour prévu 23h30 - amplitude 5-9h - concert comptabilisé 2 services"
@@ -1823,14 +1823,14 @@
  "Liste 23": {
   "tenue": "20.01-19h30 + 21.01-19h30 : Tenue de concert (Hommes : costume OSR & chaussures vernies / Femmes : tenue de soirée noire & chaussures vernies)",
   "chef": "Jonathan NOTT",
-  "effectif": "5.4.5.4 / 4.3.4.1 / 1.5.2.1 / 15.13.11.9.7 (94 musiciens)",
+  "effectif": "5.4.5.4 / 5.3.4.1 / 1.5.2.1 / 15.13.11.9.7 (95 musiciens)",
   "duree": "≈ 2 h 07",
   "works": [
    {
     "oeuvre": "Richard DUBUGNON — Sonnenring, concerto pour violon et orchestre, inspiré par des tableaux d'Adolf Wölfli",
     "instrumentation": "2*.2.2.2 / 4.2*.2.1 / 1.5.1.1 / 15.13.11.9.7",
     "remarques": "fl1&2+picc, trp1+trp.picc",
-    "percussions": "GC, glock, TT, tri",
+    "percussions": "cowbells, GC, finger cym, glock, c.cl., tomtom, xyl, cast, TT, tmplblk, tri, vibra, fouet, cymb,\nsplash",
     "claviers": "piano+célésta",
     "detail": "Mention obligatoire : Sonnenring est une comnmande de l'Orchestre de la Suisse Romande et du",
     "note": "Première suisse OSR le 20 janvier 2027",
@@ -1838,9 +1838,9 @@
    },
    {
     "oeuvre": "Gustav MAHLER — Symphonie N° 7 en mi mineur, dite 'Chant de la nuit'",
-    "instrumentation": "5*.4*.5*.4* / 4.3*.4*.1 / 1.5.2.0 / 15.13.11.9.7",
-    "remarques": "fl4+picc, 1picc, 1ca, 1cl.mib, 1cl.bs, 1kfgt, tp1+tp.pic.ad.lib, tb1+tb.alto ad.lib., 1tenorhorn\n(trombone)",
-    "percussions": "GC, cymb fr, glock, rute, bsq, GC+cym, c.cl., TT, tri, 2 herdbells, deepbells",
+    "instrumentation": "5*.4*.5*.4* / 5*.3*.4*.1 / 1.5.2.0 / 15.13.11.9.7",
+    "remarques": "fl4+picc, 1picc, 1ca, 1cl.mib, 1cl.bs, 1kfgt, doublure cor, tp1+tp.pic.ad.lib, tb1+tb.alto ad.lib.,\n1tenorhorn (trombone)",
+    "percussions": "cowbells, GC, cymb fr, glock, rute, bsq, c.cl., TT, tri, cymb sus, cl.tub.",
     "extra": "guitare, mandoline",
     "detail": "-ténor horn seulement dans le 1er mouvement\n-guitare et mandoline uniquement dans le 4ème mouvement",
     "duree": "≈ 1 h 17"
@@ -1850,6 +1850,23 @@
    "Janine JANSEN, violon"
   ],
   "serviceWorks": {
+   "osr132987": [
+    2
+   ],
+   "osr132988": [
+    2
+   ],
+   "osr132989": [
+    2,
+    1
+   ],
+   "osr132990": [
+    1
+   ],
+   "osr132993": [
+    2,
+    1
+   ],
    "osr132991": [
     1,
     2
@@ -1860,7 +1877,7 @@
    ]
   },
   "serviceNotes": {
-   "osr132987": "début 10h30 pour montage le matin",
+   "osr132987": "début 10h30 pour montage le matin plan de travail par oeuvre à confirmer",
    "osr132989": "visite de classes",
    "osr132993": "-balance Espace 2",
    "osr132991": "-direct Espace 2 -réception sur invitations 19h/ Mme Lescure / Stand des Amis VH -réception sur invitation Mme Lescure avec artistes / Lyrique",
@@ -1878,27 +1895,28 @@
  "Liste 24": {
   "info": "ATTENTION : au BFM dans la production GT de Theodora avec la fosse baissée (ok pour passer et stocker 2 pianos)",
   "contraires": "contraire Liste D - La Liste 24 est reprise Liste 37 avec le même effectif",
+  "tenue": "25.01-14h15 + 26.01-09h15 + 27.01-09h15 + 28.01-09h15 : chemise noire",
   "chef": "Martyna SZYMCZAK",
   "effectif": "1.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3.3.2.2.2 (18 musiciens)",
   "duree": "≈ 36 min",
   "works": [
-   {
-    "oeuvre": "Anne-Claire REY-BELLET — Zélie-Chansons animalières",
-    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.2.2.2",
-    "remarques": "fl+picc",
-    "remarquesCordes": "confirmé le 11.06.26 avec le PP avec 3 V1 et 3 V2",
-    "percussions": "glock, xyl",
-    "claviers": "2 piano",
-    "duree": "≈ 15 min"
-   },
    {
     "oeuvre": "Camille SAINT-SAËNS — Le Carnaval des animaux, grande fantaisie zoologique",
     "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3.3.2.2.2",
     "remarques": "fl+picc",
     "percussions": "glock (à défaut du glass harmonica), xyl",
     "claviers": "2 piano",
-    "note": "texte original de Elisa Shua Dusapin, commande de l'OSR",
+    "note": "texte original du département Jeunesse",
     "duree": "≈ 21 min"
+   },
+   {
+    "oeuvre": "Anne-Claire REY-BELLET — glassharmonica = glockenspiel Zélie-Chansons animalières",
+    "instrumentation": "1.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.0.0.0",
+    "remarquesCordes": "confirmé le 11.06.26 avec le PP avec 3 V1 et 3 V2",
+    "percussions": "glock, xyl, batterie, cymb sus",
+    "claviers": "2 piano",
+    "note": "coupure : Le Petit Singe",
+    "duree": "≈ 15 min"
    }
   ],
   "solistes": [
@@ -1906,20 +1924,20 @@
   ],
   "serviceWorks": {
    "osr133004": [
-    1,
-    2
+    2,
+    1
    ],
    "osr133005": [
-    1,
-    2
+    2,
+    1
    ],
    "osr133006": [
-    1,
-    2
+    2,
+    1
    ],
    "osr133007": [
-    1,
-    2
+    2,
+    1
    ]
   },
   "serviceNotes": {
@@ -1929,40 +1947,49 @@
   }
  },
  "Liste 24b": {
-  "info": "Coaching OSR c'est vous avec OSR = 1111 / 1110 / 1000 / 1.1.1.1.1",
+  "info": "1ère session de coaching OSR c'est vous\nOSR = 1111 / 1110 / 1000 / 1.1.1.1.1\nAMATEURS = 4.3.5.3 / 5.4.3.1 / 0.6.2.1 // 11.11.6.8.5 + 2 sax\nChaque pupitre est coaché par un musicien titulaire (soliste ou soliste remplaçant ou tuttiste sans supplément de fonction) : AUCUN musicien supplémentaire hors raison de service\nimpérieuse. Les coaches peuvent être différents sur chaque liste de L'OSR c'est vous (5 - 24b - 26 - 28b - 39). Les pupitres de la série du concert (liste 39) sont conduits par les solistes ou\nsolistes remplaçants.",
   "contraires": "contraire liste D - 2 services max. par musicien·ne",
   "chef": "Philippe BÉRAN",
   "effectif": "1.1.1.1 / 1.1.1.0 / 1.0.0.0 / 1.1.1.1.1 (13 musiciens)",
   "duree": "≈ 1 h 00",
   "works": [
    {
-    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]",
+    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]",
     "instrumentation": "1.1.1.1 / 1.1.1.0 / 1.0.0.0 / 1.1.1.1.1",
-    "note": "L'Italie et la Dolce Vita : oeuvres de Respighi, Verdi, Morricone, Rota et Zimmer",
+    "percussions": "GC, belltree, claves, cymb fr, glock, c.cl., woodblk, xyl, bongos, congas, cast, marac, TT, tri,\nvibra, cymb sus, agogo bells, bsq, drumset",
+    "claviers": "piano+célésta",
+    "note": "EFFECTIF AMATEURS : 4.3.5.3 / 5.4.3.1 / 0.6.2.1 // 11.11.6.8.5 + 2 sax\n-sax, timp., percu, piano+cél et harpes (2) uniquement au service tutti\n-la guitare ne participe pas à cette session\n-1 percu joue aussi l'accordéon (dans le set de percu)\n-1 percu joue aussi le celesta (il se déplace au poste pno+cél)\n-2 harpistes jouent 2 instruments\n-1 pianiste joue piano + cél\n-5 contrebassistes jouent leur instrument",
     "duree": "≈ 1 h 00"
    }
   ],
   "serviceNotes": {
-   "osr176100": "verre d'accueil servi au foyer à la pause"
+   "osr176100": "-seul service dirigé par Philippe Béran -verre d'accueil servi au foyer à la pause"
   }
  },
- "Doudou Concert 4": {
-  "info": "4ème série ajoutée en cours de saison",
+ "Doudou Concert 2.5": {
+  "info": "4ème série ajoutée en cours de saison\nBibliothèque de la Cité : place des trois perdrix 5\nBilletterie : les bibliothèques municipales",
   "works": [],
+  "solistes": [
+   "Yumiko AWANO, violon",
+   "David VALLEZ, violon"
+  ],
   "serviceNotes": {
    "osr252409": "pour les crèches",
    "osr252411": "tout public"
   }
  },
  "Concours Premier.ère Soliste des seconds violons": {
-  "chef": "Tugan SOKHIEV",
-  "works": [],
+  "works": [
+   {
+    "oeuvre": "Tugan SOKHIEV, président du jury"
+   }
+  ],
   "serviceNotes": {
    "osr236289": "avec Tugan Sokhiev clôture des inscriptions le 25 novembre"
   }
  },
  "Liste D": {
-  "info": "PRODUCTION AU VH EN SEMI-STAGE\néventuellement en 4 lectures au lieu de 5 (en attente GT le 28.05.26)\n-attention solo harpe\nATTENTION : l'OSR n'a pas accès au foyer du bas sur cette production (uniquement foyer OSR-Bovy et foyer du haut). Aucune caisse collective d'instruments (violons, altos, trompettes,\ntrombones etc...) n'est prévue au VH en dehors des violoncelles et contrebasses. Tous les instruments peuvent par contre rester au VH entre le 1er et le dernier service, même si il faut\nnoter qu'il y aura beaucoup de personnel étranger sur place pendant cette période.",
+  "info": "ATTENTION : PRODUCTION AU VH EN SEMI-STAGE : l'OSR n'a pas accès au foyer du bas sur cette production (uniquement foyer OSR-Bovy et foyer du haut).\nAucune caisse collective d'instruments (violons, altos, trompettes, trombones etc...) n'est prévue au VH en dehors des violoncelles et contrebasses. Tous les instruments peuvent par\ncontre rester au VH entre le 1er et le dernier service, même si il faut noter qu'il y aura beaucoup de personnel extérieur sur place pendant cette période.",
   "contraires": "contraire Listes 24 et 24b",
   "tenue": "06.02-19h30 + 08.02-19h30 + 10.02-19h30 + 12.02-19h30 + 14.02-15h00 : Tenue de concert (Hommes : costume OSR & chaussures vernies / Femmes : tenue de soirée noire & chaussures\nvernies)",
   "chef": "Jader BIGNAMINI",
@@ -1972,11 +1999,11 @@
    {
     "oeuvre": "Gioacchino ROSSINI — Il Viaggio a Reims, opéra en un acte",
     "instrumentation": "3*.2.2.2 / 4.2.3.1* / 1.4.1.1 / 11*.9.7.5.4",
-    "remarques": "1picc, serpente à préciser avec le chef : tuba, petit tuba ou cimbasso...?",
+    "remarques": "1picc, cimbasso",
     "remarquesCordes": "10.8.6.4.3 en fosse + tournus",
-    "percussions": "campanelli, GC, tri, cymb",
+    "percussions": "GC, tri, cymb, glock.bgt",
     "claviers": "piano-forte",
-    "detail": "fl3, percu4 et tuba uniquement dans le n° 9",
+    "note": "-percu4 et cimbasso uniquement dans le n° 9 (finale)\n-1 harpe en coulisse (préludes) pour PG, G et spectacles",
     "duree": "≈ 2 h 15"
    }
   ],
@@ -2102,7 +2129,7 @@
   "duree": "≈ 1 h 00",
   "works": [
    {
-    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]",
+    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]",
     "instrumentation": "1.1.1.1 / 1.1.1.0 / 1.0.0.0 / 1.1.1.1.1",
     "note": "L'Italie et la Dolce Vita : oeuvres de Respighi, Verdi, Morricone, Rota et Zimmer",
     "duree": "≈ 1 h 00"
@@ -2390,7 +2417,7 @@
   "effectif": "1.1.1.1 / 1.0.1.0 / 1.0.0.0 / 4.3.2.2.2 (20 musiciens)",
   "works": [
    {
-    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [effectif OSR type]",
+    "oeuvre": "DIVERS COMPOSITEURS — L'OSR c'est Vous [OSR + amateurs]",
     "instrumentation": "1.1.1.1 / 1.0.1.0 / 1.0.0.0 / 4.3.2.2.2",
     "note": "L'Italie et la Dolce Vita : oeuvres de Respighi, Verdi, Morricone, Rota et Zimmer"
    }
@@ -2601,8 +2628,11 @@
   }
  },
  "Concours Deuxième violon solo (coordonné)": {
-  "chef": "Tugan SOKHIEV",
-  "works": [],
+  "works": [
+   {
+    "oeuvre": "Tugan SOKHIEV, président du jury"
+   }
+  ],
   "serviceNotes": {
    "osr239392": "avec Tugan Sokhiev"
   }
@@ -2854,8 +2884,7 @@
   "works": [
    {
     "oeuvre": "Anne-Claire REY-BELLET — Zélie-Chansons animalières",
-    "instrumentation": "1*.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.2.2.2",
-    "remarques": "fl+picc",
+    "instrumentation": "1.0.1.0 / 0.0.0.0 / 0.2.0.2 / 3*.3.0.0.0",
     "remarquesCordes": "confirmé le 11.06.26 avec le PP avec 3 V1 et 3 V2",
     "percussions": "glock, xyl",
     "claviers": "2 piano",
