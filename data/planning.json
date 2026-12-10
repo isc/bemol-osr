@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09T00:00:48.357Z",
- "count": 548,
+ "updatedAt": "2026-12-10T10:00:52.887Z",
+ "count": 556,
  "events": [
   {
    "uid": "osr133268",
@@ -2962,6 +2962,17 @@
    "cancelled": false
   },
   {
+   "uid": "osr282458",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T14:00",
+   "liste": "Conseil de Fondation Janvier",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
+   "cancelled": false
+  },
+  {
    "uid": "osr133006",
    "start": "2027-01-27T09:15",
    "end": "2027-01-27T10:15",
@@ -3578,6 +3589,17 @@
    "cancelled": false
   },
   {
+   "uid": "osr282460",
+   "start": "2027-02-25T12:00",
+   "end": "2027-02-25T14:00",
+   "liste": "Conseil de Fondation Février",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
+   "cancelled": false
+  },
+  {
    "uid": "osr133023",
    "start": "2027-02-25T17:15",
    "end": "2027-02-25T18:30",
@@ -3993,6 +4015,17 @@
    "category": "autre",
    "location": "lieu à définir",
    "project": "DPL4",
+   "cancelled": false
+  },
+  {
+   "uid": "osr282462",
+   "start": "2027-03-17T12:00",
+   "end": "2027-03-17T14:00",
+   "liste": "Conseil de Fondation Mars",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
    "cancelled": false
   },
   {
@@ -4455,6 +4488,17 @@
    "category": "representation",
    "location": "Bâtiment des Forces Motrices",
    "project": "Dimmokratîa",
+   "cancelled": false
+  },
+  {
+   "uid": "osr282464",
+   "start": "2027-04-14T12:00",
+   "end": "2027-04-14T14:00",
+   "liste": "Conseil de Fondation Avril",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
    "cancelled": false
   },
   {
@@ -5019,6 +5063,17 @@
    "cancelled": false
   },
   {
+   "uid": "osr282466",
+   "start": "2027-05-14T12:00",
+   "end": "2027-05-14T14:00",
+   "liste": "Conseil de Fondation Mai",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
+   "cancelled": false
+  },
+  {
    "uid": "osr196359",
    "start": "2027-05-14T13:30",
    "end": "2027-05-14T15:30",
@@ -5357,6 +5412,17 @@
    "category": "concours",
    "location": "à définir Genève",
    "project": "",
+   "cancelled": true
+  },
+  {
+   "uid": "osr282473",
+   "start": "2027-06-01T09:30",
+   "end": "2027-06-01T17:30",
+   "liste": "Symposium en construction",
+   "activity": "symposium",
+   "category": "autre",
+   "location": "ML - grande salle",
+   "project": "",
    "cancelled": false
   },
   {
@@ -5522,6 +5588,17 @@
    "category": "repetition",
    "location": "ML - grande salle",
    "project": "FMUS2",
+   "cancelled": false
+  },
+  {
+   "uid": "osr282469",
+   "start": "2027-06-08T12:00",
+   "end": "2027-06-08T14:00",
+   "liste": "Conseil de Fondation Juin",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
    "cancelled": false
   },
   {
@@ -5874,6 +5951,17 @@
    "category": "concert",
    "location": "Scène Ella Fitzgerald",
    "project": "ETE",
+   "cancelled": false
+  },
+  {
+   "uid": "osr282471",
+   "start": "2027-07-01T12:00",
+   "end": "2027-07-01T14:00",
+   "liste": "Conseil de Fondation Juillet",
+   "activity": "Séance CF",
+   "category": "autre",
+   "location": "Administration - Salle du Conseil",
+   "project": "",
    "cancelled": false
   },
   {

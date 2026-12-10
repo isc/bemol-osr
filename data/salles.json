@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:00:52.495Z",
+ "updatedAt": "2026-12-10T10:00:56.909Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1889,18 +1889,6 @@
    "liste": "Liste 24b"
   },
   {
-   "start": "2027-02-09T09:30",
-   "end": "2027-02-09T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
-  },
-  {
-   "start": "2027-02-11T09:30",
-   "end": "2027-02-11T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
-  },
-  {
    "start": "2027-02-14T16:00",
    "end": "2027-02-14T22:00",
    "salle": "Grande salle",
@@ -2022,12 +2010,6 @@
    "liste": "Liste 26"
   },
   {
-   "start": "2027-03-01T09:30",
-   "end": "2027-03-01T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
-  },
-  {
    "start": "2027-03-03T19:00",
    "end": "2027-03-03T22:30",
    "salle": "Grande salle",
@@ -2123,12 +2105,6 @@
    "activity": "Réservation"
   },
   {
-   "start": "2027-03-18T09:30",
-   "end": "2027-03-18T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
-  },
-  {
    "start": "2027-03-18T16:00",
    "end": "2027-03-18T19:30",
    "salle": "Grande salle",
@@ -2182,12 +2158,6 @@
    "end": "2027-03-24T22:30",
    "salle": "Grande salle",
    "activity": "Réservation"
-  },
-  {
-   "start": "2027-03-25T09:30",
-   "end": "2027-03-25T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
   },
   {
    "start": "2027-04-02T07:00",
@@ -2509,20 +2479,6 @@
    "liste": "Concours à définir"
   },
   {
-   "start": "2027-06-01T08:00",
-   "end": "2027-06-01T19:00",
-   "salle": "Grande salle",
-   "activity": "concours poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-06-01T16:00",
-   "end": "2027-06-01T22:00",
-   "salle": "Grande salle",
-   "activity": "répétitions candidats poste à définir",
-   "liste": "Concours à définir"
-  },
-  {
    "start": "2027-06-04T19:00",
    "end": "2027-06-04T21:30",
    "salle": "Grande salle",
@@ -2676,23 +2632,11 @@
    "liste": "Liste 41"
   },
   {
-   "start": "2027-06-24T09:30",
-   "end": "2027-06-24T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
-  },
-  {
    "start": "2027-06-24T10:00",
    "end": "2027-06-24T18:00",
    "salle": "Grande salle",
    "activity": "auditions mus. supplémentaires",
    "liste": "Auditions de musicien·nes supplémentaires à définir"
-  },
-  {
-   "start": "2027-06-25T09:30",
-   "end": "2027-06-25T17:30",
-   "salle": "Grande salle",
-   "activity": "symposium"
   },
   {
    "start": "2027-06-25T10:00",

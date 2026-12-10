@@ -1,6 +1,130 @@
 {
  "entries": [
   {
+   "at": "2026-12-10T10:00:52.887Z",
+   "added": [
+    {
+     "uid": "osr282458",
+     "start": "2027-01-26T12:00",
+     "end": "2027-01-26T14:00",
+     "liste": "Conseil de Fondation Janvier",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282460",
+     "start": "2027-02-25T12:00",
+     "end": "2027-02-25T14:00",
+     "liste": "Conseil de Fondation Février",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282462",
+     "start": "2027-03-17T12:00",
+     "end": "2027-03-17T14:00",
+     "liste": "Conseil de Fondation Mars",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282464",
+     "start": "2027-04-14T12:00",
+     "end": "2027-04-14T14:00",
+     "liste": "Conseil de Fondation Avril",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282466",
+     "start": "2027-05-14T12:00",
+     "end": "2027-05-14T14:00",
+     "liste": "Conseil de Fondation Mai",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282473",
+     "start": "2027-06-01T09:30",
+     "end": "2027-06-01T17:30",
+     "liste": "Symposium en construction",
+     "activity": "symposium",
+     "category": "autre",
+     "location": "ML - grande salle",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282469",
+     "start": "2027-06-08T12:00",
+     "end": "2027-06-08T14:00",
+     "liste": "Conseil de Fondation Juin",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr282471",
+     "start": "2027-07-01T12:00",
+     "end": "2027-07-01T14:00",
+     "liste": "Conseil de Fondation Juillet",
+     "activity": "Séance CF",
+     "category": "autre",
+     "location": "Administration - Salle du Conseil",
+     "project": "",
+     "cancelled": false
+    }
+   ],
+   "removed": [],
+   "modified": [
+    {
+     "uid": "osr178701",
+     "fields": [
+      "cancelled"
+     ],
+     "before": {
+      "uid": "osr178701",
+      "start": "2027-06-01T09:30",
+      "end": "2027-06-01T19:00",
+      "liste": "Concours à définir",
+      "activity": "concours (poste à définir)",
+      "category": "concours",
+      "location": "à définir Genève",
+      "project": "",
+      "cancelled": false
+     },
+     "after": {
+      "uid": "osr178701",
+      "start": "2027-06-01T09:30",
+      "end": "2027-06-01T19:00",
+      "liste": "Concours à définir",
+      "activity": "concours (poste à définir)",
+      "category": "concours",
+      "location": "à définir Genève",
+      "project": "",
+      "cancelled": true
+     }
+    }
+   ]
+  },
+  {
    "at": "2026-12-10T04:46:09.987Z",
    "type": "memo",
    "programs": [
