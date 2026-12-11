@@ -1,18 +1,7 @@
 {
- "updatedAt": "2026-12-10T18:00:59.192Z",
- "count": 553,
+ "updatedAt": "2026-12-11T00:00:50.843Z",
+ "count": 552,
  "events": [
-  {
-   "uid": "osr133268",
-   "start": "2026-09-11T19:00",
-   "end": "2026-09-11T23:00",
-   "liste": "Liste A",
-   "activity": "prégénérale GT",
-   "category": "generale",
-   "location": "Bâtiment des Forces Motrices",
-   "project": "La Tempête",
-   "cancelled": false
-  },
   {
    "uid": "osr132704",
    "start": "2026-09-14T10:00",
