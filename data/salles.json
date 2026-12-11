@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:01:01.809Z",
+ "updatedAt": "2026-12-11T14:00:48.177Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1681,6 +1681,18 @@
    "end": "2027-01-14T09:00",
    "salle": "Studio P",
    "activity": "Accords PS Accord mensuel Piano Kembel"
+  },
+  {
+   "start": "2027-01-16T08:00",
+   "end": "2027-01-16T23:59",
+   "salle": "Studio P",
+   "activity": "Entretien matériel harpes L&H (3)"
+  },
+  {
+   "start": "2027-01-17T00:00",
+   "end": "2027-01-17T18:00",
+   "salle": "Studio P",
+   "activity": "Entretien matériel harpes L&H (3)"
   },
   {
    "start": "2027-01-19T18:00",
