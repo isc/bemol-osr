@@ -161,9 +161,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133268": [
-    1
-   ],
    "osr133269": [
     1
    ],
@@ -187,7 +184,6 @@
    ]
   },
   "serviceNotes": {
-   "osr133268": "ATTENTION : 19h !! horaire particulier pour démontage BFM (garage)",
    "osr133269": "ATTENTION 19h !! horaire particulier pour démontage BFM (garage) essai micros Espace 2",
    "osr133273": "essai micros Espace 2 1ère prise captation TV (RTS)",
    "osr133274": "captation Espace 2 2ème prise captation TV (RTS)"
