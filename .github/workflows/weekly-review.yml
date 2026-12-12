@@ -66,7 +66,7 @@ jobs:
                  (`ci-fix:`), durées anormales, crons de données ;
                - la ou les issues « Revue hebdomadaire » précédentes : points
                  restés sans suite ;
-               - CLAUDE.md et .github/workflows/ : affirmations devenues
+               - CLAUDE.md, docs/consignes/ et .github/workflows/ : affirmations devenues
                  fausses par rapport au code, consignes manquantes qui auraient
                  évité une friction observée cette semaine.
 
@@ -87,7 +87,8 @@ jobs:
                  simple commentaire « @claude vas-y pour le point N » —
                  sois précis sur le quoi et le comment.
                - Pour les ajustements purement documentaires et sans risque
-                 (CLAUDE.md, prompts des workflows Claude — PAS la logique des
+                 (CLAUDE.md et docs/consignes/, en suivant « Écrire une consigne » de
+                 CLAUDE.md ; prompts des workflows Claude — PAS la logique des
                  workflows de données ni de déploiement), tu peux directement
                  ouvrir une PR (une seule, petite, bien justifiée) et la
                  référencer dans l'issue.
