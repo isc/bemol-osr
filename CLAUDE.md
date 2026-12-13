@@ -51,6 +51,10 @@ court.
 - **Mobile-friendly** : l'app est consultée surtout sur téléphone. Grandes
   cibles tactiles, onglets dans une barre en bas d'écran, les effets de survol
   restent dans `@media (hover: hover) { … }`.
+- **Hauteur d'écran : jamais `100vh`, `100dvh`, `svh` ni `lvh`** pour la page
+  ou un conteneur plein écran : dans l'appli installée sur Android, Chrome y
+  compte la barre d'état, et la page défile pour rien. La hauteur vient des
+  pourcentages (cf. « Pied de page toujours en bas » dans `style.css`).
 - **Nommer les écrans comme l'app les affiche** : « **Mon agenda** » (vue
   `grille` dans le code, filtrée par les Réglages, onglet par défaut),
   « **Bible** » (vue `document`, saison complète), « **Modifs** »,
