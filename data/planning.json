@@ -1,29 +1,7 @@
 {
- "updatedAt": "2026-12-11T00:00:50.843Z",
- "count": 552,
+ "updatedAt": "2026-12-13T23:53:49.590Z",
+ "count": 550,
  "events": [
-  {
-   "uid": "osr132704",
-   "start": "2026-09-14T10:00",
-   "end": "2026-09-14T13:00",
-   "liste": "Liste 05",
-   "activity": "session enregistrement cordes",
-   "category": "enregistrement",
-   "location": "ML - grande salle",
-   "project": "OCV",
-   "cancelled": false
-  },
-  {
-   "uid": "osr133269",
-   "start": "2026-09-14T19:00",
-   "end": "2026-09-14T22:30",
-   "liste": "Liste A",
-   "activity": "générale GT",
-   "category": "generale",
-   "location": "Bâtiment des Forces Motrices",
-   "project": "La Tempête",
-   "cancelled": false
-  },
   {
    "uid": "osr132706",
    "start": "2026-09-15T10:30",
