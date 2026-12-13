@@ -2748,12 +2748,22 @@ input.switch:checked::after {
 
 /* Pied de page toujours en bas de l'écran, même quand la vue est courte
    (résultats de recherche, Modifs filtrées…) : sinon il remontait en plein
-   milieu. Écran seulement, pour ne rien changer à la pagination imprimée. */
+   milieu. Écran seulement, pour ne rien changer à la pagination imprimée.
+   La hauteur vient des pourcentages (html couvre au moins l'écran, le body
+   s'y étire), jamais de 100vh, 100dvh, svh ni lvh : dans l'appli installée
+   sur Android, Chrome y compte la barre d'état, que la page n'occupe pas :
+   une page taillée ainsi défile de cette hauteur pour rien. */
 @media screen {
-  body {
+  html {
+    min-height: 100%;
     display: flex;
     flex-direction: column;
-    min-height: 100dvh;
+  }
+
+  body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
   }
 
   main {
