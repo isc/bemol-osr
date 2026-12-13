@@ -11,6 +11,17 @@ seul : dans un workflow, l'outil Edit est refusé sous `.claude/` (fichiers
 sensibles, vérifié le 12/12/2026), alors que la revue hebdomadaire corrige
 souvent ces consignes.
 
+## Architecture
+
+- **Hauteur d'écran** : le pied de page collé en bas (#243) tenait par
+  `min-height: 100dvh` sur le `body`. Dans l'appli installée sur Android,
+  Chrome compte la barre d'état dans `100vh`, `100dvh`, `svh` et `lvh`, alors
+  que la page ne l'occupe pas : une page taillée ainsi dépasse de 58 à 72 px,
+  défile pour rien et passe sous la barre du bas. Vécu sur le Pixel d'Ivan dans
+  trois autres de ses applis (octobre à décembre 2026), corrigé ici le
+  13/12/2026 sans attendre un signalement. L'émulateur Android ne reproduit pas
+  l'écart : seul un vrai téléphone le montre.
+
 ## Face à un signalement de bug
 
 - **404 d'une preview** : sur la PR #65, l'URL répondait 404 alors que le code
