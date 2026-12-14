@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:00:49.801Z",
+ "updatedAt": "2026-12-14T10:01:04.017Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1907,23 +1907,11 @@
    "liste": "Liste E"
   },
   {
-   "start": "2027-02-15T09:00",
-   "end": "2027-02-15T22:00",
-   "salle": "Studio P",
-   "activity": "Réservation"
-  },
-  {
    "start": "2027-02-15T16:00",
    "end": "2027-02-15T22:00",
    "salle": "Grande salle",
    "activity": "répétitions candidats",
    "liste": "Concours Alto tuttiste"
-  },
-  {
-   "start": "2027-02-16T09:00",
-   "end": "2027-02-16T22:00",
-   "salle": "Studio P",
-   "activity": "Réservation"
   },
   {
    "start": "2027-02-17T10:00",
