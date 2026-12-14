@@ -1425,8 +1425,8 @@
    },
    {
     "oeuvre": "Johannes BRAHMS — Symphonie N° 4 en mi mineur op. 98",
-    "instrumentation": "2*.2.2.3* / 4.2.3.0 / 1.1.0.0 / 10*.8.7.6.4",
-    "remarques": "fl2+picc, 1kfgt",
+    "instrumentation": "2*.2.2.3* / 4.2.3*.0 / 1.1.0.0 / 10*.8.7.6.4",
+    "remarques": "fl2+picc, 1kfgt, 1trb.alto",
     "remarquesCordes": "effectif validé avec 2.1.1.0.0 Hors Effectif (<> liste C)",
     "percussions": "tri",
     "duree": "≈ 39 min"
