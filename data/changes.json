@@ -1,6 +1,46 @@
 {
  "entries": [
   {
+   "at": "2026-12-15T00:00:45.667Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr132706",
+     "start": "2026-09-15T10:30",
+     "end": "2026-09-15T13:00",
+     "liste": "Liste 05",
+     "activity": "session enregistrement cuivres",
+     "category": "enregistrement",
+     "location": "ML - grande salle",
+     "project": "OCV",
+     "cancelled": false
+    },
+    {
+     "uid": "osr132705",
+     "start": "2026-09-15T14:30",
+     "end": "2026-09-15T17:00",
+     "liste": "Liste 05",
+     "activity": "session enregistrement bois",
+     "category": "enregistrement",
+     "location": "ML - grande salle",
+     "project": "OCV",
+     "cancelled": false
+    },
+    {
+     "uid": "osr132707",
+     "start": "2026-09-15T19:30",
+     "end": "2026-09-15T22:30",
+     "liste": "Liste 05",
+     "activity": "session enregistrement tutti",
+     "category": "enregistrement",
+     "location": "ML - grande salle",
+     "project": "OCV",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-14T21:40:36.830Z",
    "type": "memo",
    "programs": [

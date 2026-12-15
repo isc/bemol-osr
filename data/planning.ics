@@ -26,282 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:osr132706@bemol-osr
-DTSTAMP:20261213T235349Z
-DTSTART;TZID=Europe/Zurich:20260915T103000
-DTEND;TZID=Europe/Zurich:20260915T130000
-SUMMARY:Liste 05 — session enregistrement cuivres
-LOCATION:ML - grande salle\, Uni Mail\, Boulevard Carl-Vogt 102\, 1205 Gen
- ève
-GEO:46.19538;6.14031
-URL:https://isc.github.io/bemol-osr/#liste-05
-DESCRIPTION:Programme : OCV\n\nŒuvres travaillées pendant ce service :\n
- • Giuseppe VERDI — Nabucco\, Ouverture (≈ 4 min)\n• Ottorino RESPI
- GHI — La Boutique Fantasque (d'après Rossini)\, Tarentelle (≈ 2 min)\
- n• Ennio MORRICONE — Cinema Paradiso\, pour cordes\, piano et percussi
- ons (≈ 3 min)\n• Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des
-  sorcières) (≈ 4 min)\n• Nicola PIOVANI — La vita è bella\, suite 
- pour orchestre (≈ 5 min)\n• Nino ROTA — Amarcord\, Suite (Mandozzi) 
- (≈ 6 min)\n• Nikolaï RIMSKI-KORSAKOV — Chanson napolitaine op. 63 (
- arrangement pour orchestre de Funiculi\, Funicula) (≈ 3 min)\n• Eduard
- o\, di CAPUA — "O\, sole mio" pour baryton et orchestre (arrangement How
- ard Lorriman) (≈ 3 min)\n• Nino ROTA — Otto e mezzo\, N° 6 'Passere
- lla d'addio' (≈ 4 min)\n\nŒuvres au programme :\n• Giuseppe VERDI —
-  Nabucco\, Ouverture (≈ 4 min)\n• Ottorino RESPIGHI — La Boutique Fa
- ntasque (d'après Rossini)\, Tarentelle (≈ 2 min)\n• Ennio MORRICONE 
- — Cinema Paradiso\, pour cordes\, piano et percussions (≈ 3 min)\n• 
- Domenico MODUGNO — Volare\, pour orchestre d'harmonie (≈ 4 min)\n• G
- iacomo PUCCINI — Le Villi\, La Tregenda (Danse des sorcières) (≈ 4 mi
- n)\n• Nicola PIOVANI — La vita è bella\, suite pour orchestre (≈ 5 
- min)\n• Nino ROTA — Amarcord\, Suite (Mandozzi) (≈ 6 min)\n• Nikol
- aï RIMSKI-KORSAKOV — Chanson napolitaine op. 63 (arrangement pour orche
- stre de Funiculi\, Funicula) (≈ 3 min)\n• Eduardo\, di CAPUA — "O\, 
- sole mio" pour baryton et orchestre (arrangement Howard Lorriman) (≈ 3 m
- in)\n• Nino ROTA — Otto e mezzo\, N° 6 'Passerella d'addio' (≈ 4 mi
- n)\n\n— Mémo de production —\nDirection musicale : Philippe BÉRAN\nI
- nstrumentation par œuvre :\n• Giuseppe VERDI — Nabucco\, Ouverture\n 
-    Instrumentation : 2*.2.2.2 / 4.2.3.1 / 1.3.0.0 / 10.8.6.4.3\n    Remarq
- ues : fl2+picc\n    Percussions : GC\, cymb fr\, c․cl.\n    Note : coupu
- re de la mesure 24 jusqu'à la mesure 108\n• Ottorino RESPIGHI — La Bo
- utique Fantasque (d'après Rossini)\, Tarentelle\n    Instrumentation : 3*
- .3*.2.2 / 4.3.3.1 / 1.4*.0.0 / 10.8.6.4.3\n    Remarques : 1picc\, 1ca\, p
- ercu 5 coupé pour le didacticiel (partie à définir)\n    Percussions : 
- cymb fr\, bsq\, cast\, c․cl.\, tri\n• Ennio MORRICONE — Cinema Parad
- iso\, pour cordes\, piano et percussions\n    Instrumentation : 0.0.0.0 / 
- 0.0.0.0 / 1.1.0.1 / 10.8.6.4.3\n    Percussions : belltree\, cymb sus\n•
-  Domenico MODUGNO — Volare\, pour orchestre d'harmonie\n    Remarques co
- rdes : Sans cordes\n    Percussions : 0 bongos (coupé pour le didacticiel
- )\, 0 cast (coupé pour le didacticiel)\n    Extra : 0 saxophone alto (cou
- pé pour le didacticiel)\, 0 saxophone baryton (coupé pour le didacticiel
- )\, 0 / saxophone ténor (coupé pour le didacticiel)\, 0 guitare basse (c
- oupé pour le didacticiel)\n    Note : -COUPÉ POUR LE DIDACTICIEL / -arra
- ngement original : 1.1.5*.1 / 3.4.3.3* / 0.3.0.0 / 3 sax / guitare basse /
- / sans cordes\n• Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des s
- orcières)\n    Instrumentation : 3*.2.2.2* / 4.4*.3.1 / 1.3.1.0 / 10.8.6.
- 4.3\n    Remarques : 1picc\, fgt3+kfgt coupé pour le didacticiel\, 2corne
- ts\n    Percussions : GC\, cymb fr\, TT\, tri\n• Nicola PIOVANI — La v
- ita è bella\, suite pour orchestre\n    Instrumentation : 2.2.2.2 / 4.2.2
- .1 / 1.3.1.1* / 10.8.6.4.3\n    Remarques : clavier2 coupé pour le didact
- iciel\n    Percussions : batterie\, marac\, vibra\, cymb sus\n    Claviers
-  : piano\n    Extra : 0 guitare (coupé pour le didacticiel)\, 0 saxophone
-  soprano (coupé pour le didacticiel)\n    Note : 1ère moitié de la suit
- e\n• Nino ROTA — Amarcord\, Suite (Mandozzi)\n    Instrumentation : 3*
- .2*.3*.2 / 4.3.3.1 / 1.4.1.1* / 10.8.6.4.3\n    Remarques : 1picc\, ob1+ca
- \, 1cl․bs\, 1 seul clavier pour le didacticiel\n    Percussions : tamb
- ․mil\, xyl\, bongos\, batterie\, tri\, vibra\, bsq\n    Claviers : 0 cé
- lesta (coupé pour le didacticiel)\, piano\, 0 Glockenspiel à clavier (co
- upé pour le didacticiel)\n    Extra : 0 saxophone alto (coupé pour le di
- dacticiel)\, 0 accordéon (coupé pour le didacticiel)\, 0 guitare électr
- . / (coupé pour le didacticiel)\n• Nikolaï RIMSKI-KORSAKOV — Chanson
-  napolitaine op. 63 (arrangement pour orchestre de Funiculi\, Funicula)\n 
-    Instrumentation : 3*.2.2.2 / 4.2.3.1 / 1.4.0.0 / 10.8.6.4.3\n    Remarq
- ues : 1picc\n    Percussions : GC\, cymb fr\, bsq\, tri\n• Eduardo\, di 
- CAPUA — "O\, sole mio" pour baryton et orchestre (arrangement Howard Lor
- riman)\n    Instrumentation : 2*.2.2.2 / 4.4.3.1 / 1.2.1.0 / 10.8.6.4.3\n 
-    Remarques : 1picc\n    Percussions : cymb\, cymb sus\, bsq\n    Note : 
- chanté par le public\n• Nino ROTA — Otto e mezzo\, N° 6 'Passerella 
- d'addio'\n    Instrumentation : 2*.1.3*.1 / 2.3.3.1 / 0.3.0.1 / 10.8.6.4.3
- \n    Remarques : 1picc\, 1cl․bs\n    Percussions : GC\, cymb fr\, c․c
- l.\n    Claviers : orgue électrique\n    Extra : 0 saxophone alto (coupé
-  pour le didacticiel)\, 0 saxophone ténor (coupé pour le didacticiel)\nE
- ffectif orchestral (max) : 3.3.3.2 / 4.4.3.1 / 1.4.1.1 / 10.8.6.4.3 (61 mu
- siciens)\nDurée totale approximative : ≈ 38 min\n\n— Liens utiles —
- \n🎼 Portail partitions (Dièse) : https://osr.opas-online.com/documents
- .php\n📋 Série complète de Liste 05 (Bémol) : https://isc.github.io/b
- emol-osr/#liste-05\n\nCalendrier Bémol · mis à jour automatiquement
-CATEGORIES:Enregistrement
-X-BEMOL-LISTE:Liste 05
-X-BEMOL-CAT:enregistrement
-X-BEMOL-ACTIVITY:session enregistrement cuivres
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:osr132705@bemol-osr
-DTSTAMP:20261213T235349Z
-DTSTART;TZID=Europe/Zurich:20260915T143000
-DTEND;TZID=Europe/Zurich:20260915T170000
-SUMMARY:Liste 05 — session enregistrement bois
-LOCATION:ML - grande salle\, Uni Mail\, Boulevard Carl-Vogt 102\, 1205 Gen
- ève
-GEO:46.19538;6.14031
-URL:https://isc.github.io/bemol-osr/#liste-05
-DESCRIPTION:Programme : OCV\n\nŒuvres travaillées pendant ce service :\n
- • Giuseppe VERDI — Nabucco\, Ouverture (≈ 4 min)\n• Ottorino RESPI
- GHI — La Boutique Fantasque (d'après Rossini)\, Tarentelle (≈ 2 min)\
- n• Ennio MORRICONE — Cinema Paradiso\, pour cordes\, piano et percussi
- ons (≈ 3 min)\n• Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des
-  sorcières) (≈ 4 min)\n• Nicola PIOVANI — La vita è bella\, suite 
- pour orchestre (≈ 5 min)\n• Nino ROTA — Amarcord\, Suite (Mandozzi) 
- (≈ 6 min)\n• Nikolaï RIMSKI-KORSAKOV — Chanson napolitaine op. 63 (
- arrangement pour orchestre de Funiculi\, Funicula) (≈ 3 min)\n• Eduard
- o\, di CAPUA — "O\, sole mio" pour baryton et orchestre (arrangement How
- ard Lorriman) (≈ 3 min)\n• Nino ROTA — Otto e mezzo\, N° 6 'Passere
- lla d'addio' (≈ 4 min)\n\nŒuvres au programme :\n• Giuseppe VERDI —
-  Nabucco\, Ouverture (≈ 4 min)\n• Ottorino RESPIGHI — La Boutique Fa
- ntasque (d'après Rossini)\, Tarentelle (≈ 2 min)\n• Ennio MORRICONE 
- — Cinema Paradiso\, pour cordes\, piano et percussions (≈ 3 min)\n• 
- Domenico MODUGNO — Volare\, pour orchestre d'harmonie (≈ 4 min)\n• G
- iacomo PUCCINI — Le Villi\, La Tregenda (Danse des sorcières) (≈ 4 mi
- n)\n• Nicola PIOVANI — La vita è bella\, suite pour orchestre (≈ 5 
- min)\n• Nino ROTA — Amarcord\, Suite (Mandozzi) (≈ 6 min)\n• Nikol
- aï RIMSKI-KORSAKOV — Chanson napolitaine op. 63 (arrangement pour orche
- stre de Funiculi\, Funicula) (≈ 3 min)\n• Eduardo\, di CAPUA — "O\, 
- sole mio" pour baryton et orchestre (arrangement Howard Lorriman) (≈ 3 m
- in)\n• Nino ROTA — Otto e mezzo\, N° 6 'Passerella d'addio' (≈ 4 mi
- n)\n\n— Mémo de production —\nDirection musicale : Philippe BÉRAN\nI
- nstrumentation par œuvre :\n• Giuseppe VERDI — Nabucco\, Ouverture\n 
-    Instrumentation : 2*.2.2.2 / 4.2.3.1 / 1.3.0.0 / 10.8.6.4.3\n    Remarq
- ues : fl2+picc\n    Percussions : GC\, cymb fr\, c․cl.\n    Note : coupu
- re de la mesure 24 jusqu'à la mesure 108\n• Ottorino RESPIGHI — La Bo
- utique Fantasque (d'après Rossini)\, Tarentelle\n    Instrumentation : 3*
- .3*.2.2 / 4.3.3.1 / 1.4*.0.0 / 10.8.6.4.3\n    Remarques : 1picc\, 1ca\, p
- ercu 5 coupé pour le didacticiel (partie à définir)\n    Percussions : 
- cymb fr\, bsq\, cast\, c․cl.\, tri\n• Ennio MORRICONE — Cinema Parad
- iso\, pour cordes\, piano et percussions\n    Instrumentation : 0.0.0.0 / 
- 0.0.0.0 / 1.1.0.1 / 10.8.6.4.3\n    Percussions : belltree\, cymb sus\n•
-  Domenico MODUGNO — Volare\, pour orchestre d'harmonie\n    Remarques co
- rdes : Sans cordes\n    Percussions : 0 bongos (coupé pour le didacticiel
- )\, 0 cast (coupé pour le didacticiel)\n    Extra : 0 saxophone alto (cou
- pé pour le didacticiel)\, 0 saxophone baryton (coupé pour le didacticiel
- )\, 0 / saxophone ténor (coupé pour le didacticiel)\, 0 guitare basse (c
- oupé pour le didacticiel)\n    Note : -COUPÉ POUR LE DIDACTICIEL / -arra
- ngement original : 1.1.5*.1 / 3.4.3.3* / 0.3.0.0 / 3 sax / guitare basse /
- / sans cordes\n• Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des s
- orcières)\n    Instrumentation : 3*.2.2.2* / 4.4*.3.1 / 1.3.1.0 / 10.8.6.
- 4.3\n    Remarques : 1picc\, fgt3+kfgt coupé pour le didacticiel\, 2corne
- ts\n    Percussions : GC\, cymb fr\, TT\, tri\n• Nicola PIOVANI — La v
- ita è bella\, suite pour orchestre\n    Instrumentation : 2.2.2.2 / 4.2.2
- .1 / 1.3.1.1* / 10.8.6.4.3\n    Remarques : clavier2 coupé pour le didact
- iciel\n    Percussions : batterie\, marac\, vibra\, cymb sus\n    Claviers
-  : piano\n    Extra : 0 guitare (coupé pour le didacticiel)\, 0 saxophone
-  soprano (coupé pour le didacticiel)\n    Note : 1ère moitié de la suit
- e\n• Nino ROTA — Amarcord\, Suite (Mandozzi)\n    Instrumentation : 3*
- .2*.3*.2 / 4.3.3.1 / 1.4.1.1* / 10.8.6.4.3\n    Remarques : 1picc\, ob1+ca
- \, 1cl․bs\, 1 seul clavier pour le didacticiel\n    Percussions : tamb
- ․mil\, xyl\, bongos\, batterie\, tri\, vibra\, bsq\n    Claviers : 0 cé
- lesta (coupé pour le didacticiel)\, piano\, 0 Glockenspiel à clavier (co
- upé pour le didacticiel)\n    Extra : 0 saxophone alto (coupé pour le di
- dacticiel)\, 0 accordéon (coupé pour le didacticiel)\, 0 guitare électr
- . / (coupé pour le didacticiel)\n• Nikolaï RIMSKI-KORSAKOV — Chanson
-  napolitaine op. 63 (arrangement pour orchestre de Funiculi\, Funicula)\n 
-    Instrumentation : 3*.2.2.2 / 4.2.3.1 / 1.4.0.0 / 10.8.6.4.3\n    Remarq
- ues : 1picc\n    Percussions : GC\, cymb fr\, bsq\, tri\n• Eduardo\, di 
- CAPUA — "O\, sole mio" pour baryton et orchestre (arrangement Howard Lor
- riman)\n    Instrumentation : 2*.2.2.2 / 4.4.3.1 / 1.2.1.0 / 10.8.6.4.3\n 
-    Remarques : 1picc\n    Percussions : cymb\, cymb sus\, bsq\n    Note : 
- chanté par le public\n• Nino ROTA — Otto e mezzo\, N° 6 'Passerella 
- d'addio'\n    Instrumentation : 2*.1.3*.1 / 2.3.3.1 / 0.3.0.1 / 10.8.6.4.3
- \n    Remarques : 1picc\, 1cl․bs\n    Percussions : GC\, cymb fr\, c․c
- l.\n    Claviers : orgue électrique\n    Extra : 0 saxophone alto (coupé
-  pour le didacticiel)\, 0 saxophone ténor (coupé pour le didacticiel)\nE
- ffectif orchestral (max) : 3.3.3.2 / 4.4.3.1 / 1.4.1.1 / 10.8.6.4.3 (61 mu
- siciens)\nDurée totale approximative : ≈ 38 min\n\n— Liens utiles —
- \n🎼 Portail partitions (Dièse) : https://osr.opas-online.com/documents
- .php\n📋 Série complète de Liste 05 (Bémol) : https://isc.github.io/b
- emol-osr/#liste-05\n\nCalendrier Bémol · mis à jour automatiquement
-CATEGORIES:Enregistrement
-X-BEMOL-LISTE:Liste 05
-X-BEMOL-CAT:enregistrement
-X-BEMOL-ACTIVITY:session enregistrement bois
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:osr132707@bemol-osr
-DTSTAMP:20261213T235349Z
-DTSTART;TZID=Europe/Zurich:20260915T193000
-DTEND;TZID=Europe/Zurich:20260915T223000
-SUMMARY:Liste 05 — session enregistrement tutti
-LOCATION:ML - grande salle\, Uni Mail\, Boulevard Carl-Vogt 102\, 1205 Gen
- ève
-GEO:46.19538;6.14031
-URL:https://isc.github.io/bemol-osr/#liste-05
-DESCRIPTION:Programme : OCV\n\nŒuvres travaillées pendant ce service :\n
- • Giuseppe VERDI — Nabucco\, Ouverture (≈ 4 min)\n• Ottorino RESPI
- GHI — La Boutique Fantasque (d'après Rossini)\, Tarentelle (≈ 2 min)\
- n• Ennio MORRICONE — Cinema Paradiso\, pour cordes\, piano et percussi
- ons (≈ 3 min)\n• Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des
-  sorcières) (≈ 4 min)\n• Nicola PIOVANI — La vita è bella\, suite 
- pour orchestre (≈ 5 min)\n• Nino ROTA — Amarcord\, Suite (Mandozzi) 
- (≈ 6 min)\n• Nikolaï RIMSKI-KORSAKOV — Chanson napolitaine op. 63 (
- arrangement pour orchestre de Funiculi\, Funicula) (≈ 3 min)\n• Eduard
- o\, di CAPUA — "O\, sole mio" pour baryton et orchestre (arrangement How
- ard Lorriman) (≈ 3 min)\n• Nino ROTA — Otto e mezzo\, N° 6 'Passere
- lla d'addio' (≈ 4 min)\nRemarque : démontage dispositif captation à l'
- issue\n\nŒuvres au programme :\n• Giuseppe VERDI — Nabucco\, Ouvertur
- e (≈ 4 min)\n• Ottorino RESPIGHI — La Boutique Fantasque (d'après R
- ossini)\, Tarentelle (≈ 2 min)\n• Ennio MORRICONE — Cinema Paradiso\
- , pour cordes\, piano et percussions (≈ 3 min)\n• Domenico MODUGNO —
-  Volare\, pour orchestre d'harmonie (≈ 4 min)\n• Giacomo PUCCINI — L
- e Villi\, La Tregenda (Danse des sorcières) (≈ 4 min)\n• Nicola PIOVA
- NI — La vita è bella\, suite pour orchestre (≈ 5 min)\n• Nino ROTA 
- — Amarcord\, Suite (Mandozzi) (≈ 6 min)\n• Nikolaï RIMSKI-KORSAKOV 
- — Chanson napolitaine op. 63 (arrangement pour orchestre de Funiculi\, F
- unicula) (≈ 3 min)\n• Eduardo\, di CAPUA — "O\, sole mio" pour baryt
- on et orchestre (arrangement Howard Lorriman) (≈ 3 min)\n• Nino ROTA 
- — Otto e mezzo\, N° 6 'Passerella d'addio' (≈ 4 min)\n\n— Mémo de 
- production —\nDirection musicale : Philippe BÉRAN\nInstrumentation par 
- œuvre :\n• Giuseppe VERDI — Nabucco\, Ouverture\n    Instrumentation 
- : 2*.2.2.2 / 4.2.3.1 / 1.3.0.0 / 10.8.6.4.3\n    Remarques : fl2+picc\n   
-  Percussions : GC\, cymb fr\, c․cl.\n    Note : coupure de la mesure 24 
- jusqu'à la mesure 108\n• Ottorino RESPIGHI — La Boutique Fantasque (d
- 'après Rossini)\, Tarentelle\n    Instrumentation : 3*.3*.2.2 / 4.3.3.1 /
-  1.4*.0.0 / 10.8.6.4.3\n    Remarques : 1picc\, 1ca\, percu 5 coupé pour 
- le didacticiel (partie à définir)\n    Percussions : cymb fr\, bsq\, cas
- t\, c․cl.\, tri\n• Ennio MORRICONE — Cinema Paradiso\, pour cordes\,
-  piano et percussions\n    Instrumentation : 0.0.0.0 / 0.0.0.0 / 1.1.0.1 /
-  10.8.6.4.3\n    Percussions : belltree\, cymb sus\n• Domenico MODUGNO 
- — Volare\, pour orchestre d'harmonie\n    Remarques cordes : Sans cordes
- \n    Percussions : 0 bongos (coupé pour le didacticiel)\, 0 cast (coupé
-  pour le didacticiel)\n    Extra : 0 saxophone alto (coupé pour le didact
- iciel)\, 0 saxophone baryton (coupé pour le didacticiel)\, 0 / saxophone 
- ténor (coupé pour le didacticiel)\, 0 guitare basse (coupé pour le dida
- cticiel)\n    Note : -COUPÉ POUR LE DIDACTICIEL / -arrangement original :
-  1.1.5*.1 / 3.4.3.3* / 0.3.0.0 / 3 sax / guitare basse // sans cordes\n•
-  Giacomo PUCCINI — Le Villi\, La Tregenda (Danse des sorcières)\n    In
- strumentation : 3*.2.2.2* / 4.4*.3.1 / 1.3.1.0 / 10.8.6.4.3\n    Remarques
-  : 1picc\, fgt3+kfgt coupé pour le didacticiel\, 2cornets\n    Percussion
- s : GC\, cymb fr\, TT\, tri\n• Nicola PIOVANI — La vita è bella\, sui
- te pour orchestre\n    Instrumentation : 2.2.2.2 / 4.2.2.1 / 1.3.1.1* / 10
- .8.6.4.3\n    Remarques : clavier2 coupé pour le didacticiel\n    Percuss
- ions : batterie\, marac\, vibra\, cymb sus\n    Claviers : piano\n    Extr
- a : 0 guitare (coupé pour le didacticiel)\, 0 saxophone soprano (coupé p
- our le didacticiel)\n    Note : 1ère moitié de la suite\n• Nino ROTA 
- — Amarcord\, Suite (Mandozzi)\n    Instrumentation : 3*.2*.3*.2 / 4.3.3.
- 1 / 1.4.1.1* / 10.8.6.4.3\n    Remarques : 1picc\, ob1+ca\, 1cl․bs\, 1 s
- eul clavier pour le didacticiel\n    Percussions : tamb․mil\, xyl\, bong
- os\, batterie\, tri\, vibra\, bsq\n    Claviers : 0 célesta (coupé pour 
- le didacticiel)\, piano\, 0 Glockenspiel à clavier (coupé pour le didact
- iciel)\n    Extra : 0 saxophone alto (coupé pour le didacticiel)\, 0 acco
- rdéon (coupé pour le didacticiel)\, 0 guitare électr. / (coupé pour le
-  didacticiel)\n• Nikolaï RIMSKI-KORSAKOV — Chanson napolitaine op. 63
-  (arrangement pour orchestre de Funiculi\, Funicula)\n    Instrumentation 
- : 3*.2.2.2 / 4.2.3.1 / 1.4.0.0 / 10.8.6.4.3\n    Remarques : 1picc\n    Pe
- rcussions : GC\, cymb fr\, bsq\, tri\n• Eduardo\, di CAPUA — "O\, sole
-  mio" pour baryton et orchestre (arrangement Howard Lorriman)\n    Instrum
- entation : 2*.2.2.2 / 4.4.3.1 / 1.2.1.0 / 10.8.6.4.3\n    Remarques : 1pic
- c\n    Percussions : cymb\, cymb sus\, bsq\n    Note : chanté par le publ
- ic\n• Nino ROTA — Otto e mezzo\, N° 6 'Passerella d'addio'\n    Instr
- umentation : 2*.1.3*.1 / 2.3.3.1 / 0.3.0.1 / 10.8.6.4.3\n    Remarques : 1
- picc\, 1cl․bs\n    Percussions : GC\, cymb fr\, c․cl.\n    Claviers : 
- orgue électrique\n    Extra : 0 saxophone alto (coupé pour le didacticie
- l)\, 0 saxophone ténor (coupé pour le didacticiel)\nEffectif orchestral 
- (max) : 3.3.3.2 / 4.4.3.1 / 1.4.1.1 / 10.8.6.4.3 (61 musiciens)\nDurée to
- tale approximative : ≈ 38 min\n\n— Liens utiles —\n🎼 Portail part
- itions (Dièse) : https://osr.opas-online.com/documents.php\n📋 Série c
- omplète de Liste 05 (Bémol) : https://isc.github.io/bemol-osr/#liste-05\
- n\nCalendrier Bémol · mis à jour automatiquement
-CATEGORIES:Enregistrement
-X-BEMOL-LISTE:Liste 05
-X-BEMOL-CAT:enregistrement
-X-BEMOL-ACTIVITY:session enregistrement tutti
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:osr239151@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260916T101500
 DTEND;TZID=Europe/Zurich:20260916T123000
 SUMMARY:Réunion d'accueil et d'information des Etudiants DAS — Réunion 
@@ -323,7 +49,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr193687@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260916T120000
 DTEND;TZID=Europe/Zurich:20260916T140000
 SUMMARY:Conseil de Fondation Septembre — Séance CF
@@ -345,7 +71,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133270@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260916T193000
 DTEND;TZID=Europe/Zurich:20260916T230000
 SUMMARY:Liste A — première
@@ -392,7 +118,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245658@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260917T093000
 DTEND;TZID=Europe/Zurich:20260917T153000
 SUMMARY:audiogrammes période 2 — audiogrammes
@@ -418,7 +144,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176101@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260918T090000
 DTEND;TZID=Europe/Zurich:20260918T110000
 SUMMARY:Atelier Découverte 1 — ateliers (avec mus.OSR)
@@ -440,7 +166,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176102@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260918T134500
 DTEND;TZID=Europe/Zurich:20260918T154500
 SUMMARY:Atelier Découverte 1 — ateliers (avec mus.OSR)
@@ -462,7 +188,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133271@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260918T193000
 DTEND;TZID=Europe/Zurich:20260918T230000
 SUMMARY:Liste A — deuxième
@@ -509,7 +235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133272@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260920T150000
 DTEND;TZID=Europe/Zurich:20260920T183000
 SUMMARY:Liste A — troisième
@@ -556,7 +282,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132714@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260922T100000
 DTEND;TZID=Europe/Zurich:20260922T123000
 SUMMARY:Liste 06 — répétition
@@ -590,7 +316,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132715@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260922T143000
 DTEND;TZID=Europe/Zurich:20260922T170000
 SUMMARY:Liste 06 — répétition
@@ -626,7 +352,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr226832@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260922T170000
 DTEND;TZID=Europe/Zurich:20260922T180000
 SUMMARY:Titularisation OSÓRIO — séance titularisation (Nuno OSÓRIO)
@@ -647,7 +373,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133273@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260922T193000
 DTEND;TZID=Europe/Zurich:20260922T230000
 SUMMARY:Liste A — quatrième
@@ -695,7 +421,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132716@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260923T100000
 DTEND;TZID=Europe/Zurich:20260923T123000
 SUMMARY:Liste 06 — répétition
@@ -730,7 +456,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232645@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260923T180000
 DTEND;TZID=Europe/Zurich:20260923T210000
 SUMMARY:Audition de cornistes supplémentaires — audition
@@ -753,7 +479,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132718@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260924T100000
 DTEND;TZID=Europe/Zurich:20260924T130000
 SUMMARY:Liste 06 — générale non publique
@@ -788,7 +514,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr226835@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260924T170000
 DTEND;TZID=Europe/Zurich:20260924T180000
 SUMMARY:Titularisation MARQUEZ TERUEL — séance titularisation (Luis MARQ
@@ -811,7 +537,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132719@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260924T193000
 DTEND;TZID=Europe/Zurich:20260924T213000
 SUMMARY:Liste 06 — cinéconcert
@@ -849,7 +575,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133274@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260924T193000
 DTEND;TZID=Europe/Zurich:20260924T230000
 SUMMARY:Liste A — cinquième
@@ -897,7 +623,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132731@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260925T143000
 DTEND;TZID=Europe/Zurich:20260925T173000
 SUMMARY:Liste 07 — répétition
@@ -944,7 +670,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132732@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260925T193000
 DTEND;TZID=Europe/Zurich:20260925T223000
 SUMMARY:Liste 07 — générale non publique
@@ -992,7 +718,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132733@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260926T110000
 DTEND;TZID=Europe/Zurich:20260926T123000
 SUMMARY:Liste 07 — concert
@@ -1040,7 +766,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133275@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260926T193000
 DTEND;TZID=Europe/Zurich:20260926T230000
 SUMMARY:Liste A — sixième
@@ -1087,7 +813,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132182@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260927T090000
 DTEND;TZID=Europe/Zurich:20260927T103000
 SUMMARY:Musique De Chambre 1 — raccord hors contrat
@@ -1125,7 +851,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132183@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260927T110000
 DTEND;TZID=Europe/Zurich:20260927T120000
 SUMMARY:Musique De Chambre 1 — concert hors contrat
@@ -1166,7 +892,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132751@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260928T100000
 DTEND;TZID=Europe/Zurich:20260928T123000
 SUMMARY:Liste 08 — répétition
@@ -1206,7 +932,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132752@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260928T143000
 DTEND;TZID=Europe/Zurich:20260928T170000
 SUMMARY:Liste 08 — répétition
@@ -1246,7 +972,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132753@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260929T100000
 DTEND;TZID=Europe/Zurich:20260929T123000
 SUMMARY:Liste 08 — répétition
@@ -1287,7 +1013,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132754@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260929T143000
 DTEND;TZID=Europe/Zurich:20260929T170000
 SUMMARY:Liste 08 — répétition avec soliste
@@ -1327,7 +1053,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132755@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260930T100000
 DTEND;TZID=Europe/Zurich:20260930T130000
 SUMMARY:Liste 08 — générale publique
@@ -1370,7 +1096,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr241270@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260930T130000
 DTEND;TZID=Europe/Zurich:20260930T140000
 SUMMARY:Pot de départ Yan Wei Wang — pot de départ
@@ -1391,7 +1117,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132756@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20260930T193000
 DTEND;TZID=Europe/Zurich:20260930T213000
 SUMMARY:Liste 08 — concert
@@ -1436,7 +1162,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245661@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261001T093000
 DTEND;TZID=Europe/Zurich:20261001T153000
 SUMMARY:audiogrammes période 3 — audiogrammes
@@ -1462,7 +1188,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132757@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261001T171500
 DTEND;TZID=Europe/Zurich:20261001T183000
 SUMMARY:Liste 08 — bus
@@ -1499,7 +1225,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132758@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261001T191500
 DTEND;TZID=Europe/Zurich:20261001T194500
 SUMMARY:Liste 08 — raccord
@@ -1541,7 +1267,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132759@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261001T201500
 DTEND;TZID=Europe/Zurich:20261001T221500
 SUMMARY:Liste 08 — concert
@@ -1584,7 +1310,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251540@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261001T221500
 DTEND;TZID=Europe/Zurich:20261001T233000
 SUMMARY:Liste 08 — bus
@@ -1621,7 +1347,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133277@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261002T143000
 DTEND;TZID=Europe/Zurich:20261002T173000
 SUMMARY:Liste B — lecture
@@ -1659,7 +1385,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133278@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261002T193000
 DTEND;TZID=Europe/Zurich:20261002T223000
 SUMMARY:Liste B — lecture
@@ -1697,7 +1423,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132769@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261006T100000
 DTEND;TZID=Europe/Zurich:20261006T123000
 SUMMARY:Liste 09 — répétition
@@ -1745,7 +1471,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259204@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261006T133000
 DTEND;TZID=Europe/Zurich:20261006T141500
 SUMMARY:Liste 09 — rencontre chef-soliste(s)
@@ -1791,7 +1517,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr137820@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261006T143000
 DTEND;TZID=Europe/Zurich:20261006T170000
 SUMMARY:Liste 09 — répétition avec solistes
@@ -1842,7 +1568,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133281@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261006T193000
 DTEND;TZID=Europe/Zurich:20261006T223000
 SUMMARY:Liste B — scène et orchestre (+ check son / balance)
@@ -1880,7 +1606,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132770@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261007T100000
 DTEND;TZID=Europe/Zurich:20261007T123000
 SUMMARY:Liste 09 — répétition avec solistes
@@ -1930,7 +1656,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133282@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261007T100000
 DTEND;TZID=Europe/Zurich:20261007T130000
 SUMMARY:Liste B — scène et orchestre
@@ -1967,7 +1693,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132772@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261007T193000
 DTEND;TZID=Europe/Zurich:20261007T220000
 SUMMARY:Liste 09 — répétition
@@ -2015,7 +1741,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133283@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261007T193000
 DTEND;TZID=Europe/Zurich:20261007T223000
 SUMMARY:Liste B — scène et orchestre
@@ -2052,7 +1778,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132773@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261008T100000
 DTEND;TZID=Europe/Zurich:20261008T130000
 SUMMARY:Liste 09 — générale publique
@@ -2104,7 +1830,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132774@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261008T193000
 DTEND;TZID=Europe/Zurich:20261008T213000
 SUMMARY:Liste 09 — concert
@@ -2158,7 +1884,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133284@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261008T193000
 DTEND;TZID=Europe/Zurich:20261008T233000
 SUMMARY:Liste B — générale GT
@@ -2195,7 +1921,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr193686@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261009T120000
 DTEND;TZID=Europe/Zurich:20261009T140000
 SUMMARY:Conseil de Fondation Octobre — Séance CF
@@ -2217,7 +1943,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133285@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261009T193000
 DTEND;TZID=Europe/Zurich:20261009T223000
 SUMMARY:Liste B — première
@@ -2254,7 +1980,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132777@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261010T163000
 DTEND;TZID=Europe/Zurich:20261010T181500
 SUMMARY:Liste 09 — bus
@@ -2300,7 +2026,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132775@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261010T190000
 DTEND;TZID=Europe/Zurich:20261010T200000
 SUMMARY:Liste 09 — raccord
@@ -2353,7 +2079,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132776@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261010T203000
 DTEND;TZID=Europe/Zurich:20261010T223000
 SUMMARY:Liste 09 — concert
@@ -2405,7 +2131,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251627@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261010T223000
 DTEND;TZID=Europe/Zurich:20261010T235900
 SUMMARY:Liste 09 — bus
@@ -2450,7 +2176,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133286@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261011T143000
 DTEND;TZID=Europe/Zurich:20261011T173000
 SUMMARY:Liste B — deuxième
@@ -2487,7 +2213,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133287@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261011T200000
 DTEND;TZID=Europe/Zurich:20261011T230000
 SUMMARY:Liste B — troisième
@@ -2524,7 +2250,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132734@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261012T120000
 DTEND;TZID=Europe/Zurich:20261012T130000
 SUMMARY:Liste 07 — raccord
@@ -2572,7 +2298,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132736@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261012T141500
 DTEND;TZID=Europe/Zurich:20261012T151500
 SUMMARY:Liste 07 — un concert scolaire
@@ -2620,7 +2346,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132737@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261013T091500
 DTEND;TZID=Europe/Zurich:20261013T113000
 SUMMARY:Liste 07 — deux concerts scolaires (9h15 + 10h30)
@@ -2667,7 +2393,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132738@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261013T141500
 DTEND;TZID=Europe/Zurich:20261013T151500
 SUMMARY:Liste 07 — un concert scolaire
@@ -2715,7 +2441,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133288@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261013T193000
 DTEND;TZID=Europe/Zurich:20261013T223000
 SUMMARY:Liste B — quatrième
@@ -2752,7 +2478,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132739@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261014T091500
 DTEND;TZID=Europe/Zurich:20261014T113000
 SUMMARY:Liste 07 — deux concerts scolaires (9h15 + 10h30)
@@ -2800,7 +2526,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133289@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261014T193000
 DTEND;TZID=Europe/Zurich:20261014T223000
 SUMMARY:Liste B — cinquième
@@ -2837,7 +2563,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132740@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261015T091500
 DTEND;TZID=Europe/Zurich:20261015T113000
 SUMMARY:Liste 07 — deux concerts scolaires (9h15 + 10h30)
@@ -2884,7 +2610,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232647@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261015T143000
 DTEND;TZID=Europe/Zurich:20261015T173000
 SUMMARY:Audition de violonistes supplémentaires — audition
@@ -2907,7 +2633,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133290@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261015T193000
 DTEND;TZID=Europe/Zurich:20261015T223000
 SUMMARY:Liste B — sixième
@@ -2944,7 +2670,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132795@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261016T100000
 DTEND;TZID=Europe/Zurich:20261016T123000
 SUMMARY:Liste 10 — partielle par pupitre (violons 1)
@@ -2980,7 +2706,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233616@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261016T100000
 DTEND;TZID=Europe/Zurich:20261016T123000
 SUMMARY:Liste 10 — partielle par pupitre (hautbois)
@@ -3015,7 +2741,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233619@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261016T100000
 DTEND;TZID=Europe/Zurich:20261016T123000
 SUMMARY:Liste 10 — partielle par pupitre (flûtes)
@@ -3050,7 +2776,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133291@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261016T193000
 DTEND;TZID=Europe/Zurich:20261016T223000
 SUMMARY:Liste B — septième
@@ -3087,7 +2813,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132796@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T100000
 DTEND;TZID=Europe/Zurich:20261017T123000
 SUMMARY:Liste 10 — partielle par pupitre (violons 2)
@@ -3123,7 +2849,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233625@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T100000
 DTEND;TZID=Europe/Zurich:20261017T123000
 SUMMARY:Liste 10 — partielle par pupitre (bassons)
@@ -3158,7 +2884,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132798@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T140000
 DTEND;TZID=Europe/Zurich:20261017T163000
 SUMMARY:Liste 10 — partielle par pupitre (altos)
@@ -3194,7 +2920,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233628@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T140000
 DTEND;TZID=Europe/Zurich:20261017T163000
 SUMMARY:Liste 10 — partielle par pupitre (trompettes)
@@ -3229,7 +2955,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132797@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T183000
 DTEND;TZID=Europe/Zurich:20261017T210000
 SUMMARY:ANNULÉ · Liste 10 — partielle par pupitre (trimbales+percussion
@@ -3265,7 +2991,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233634@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261017T183000
 DTEND;TZID=Europe/Zurich:20261017T210000
 SUMMARY:Liste 10 — partielle par pupitre (contrebasses)
@@ -3301,7 +3027,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232433@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261019T100000
 DTEND;TZID=Europe/Zurich:20261019T130000
 SUMMARY:Audition de percussionistes supplémentaires — répétitions cand
@@ -3325,7 +3051,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232435@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261019T140000
 DTEND;TZID=Europe/Zurich:20261019T170000
 SUMMARY:Audition de percussionistes supplémentaires — audition
@@ -3348,7 +3074,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132799@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261020T100000
 DTEND;TZID=Europe/Zurich:20261020T123000
 SUMMARY:Liste 10 — partielle par pupitre (violoncelles)
@@ -3387,7 +3113,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132800@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261020T143000
 DTEND;TZID=Europe/Zurich:20261020T170000
 SUMMARY:Liste 10 — partielle par registre (cordes)
@@ -3423,7 +3149,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233631@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261020T143000
 DTEND;TZID=Europe/Zurich:20261020T170000
 SUMMARY:Liste 10 — partielle par pupitre (trombones)
@@ -3458,7 +3184,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr233622@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261020T150000
 DTEND;TZID=Europe/Zurich:20261020T180000
 SUMMARY:Liste 10 — partielle par pupitre (clarinettes)
@@ -3495,7 +3221,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132801@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261020T193000
 DTEND;TZID=Europe/Zurich:20261020T220000
 SUMMARY:Liste 10 — partielle par registre (bois\, cuivres\, timbales\, pe
@@ -3533,7 +3259,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132802@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261021T100000
 DTEND;TZID=Europe/Zurich:20261021T123000
 SUMMARY:Liste 10 — répétition
@@ -3572,7 +3298,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132803@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261021T193000
 DTEND;TZID=Europe/Zurich:20261021T220000
 SUMMARY:Liste 10 — répétition
@@ -3611,7 +3337,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245662@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261022T093000
 DTEND;TZID=Europe/Zurich:20261022T153000
 SUMMARY:audiogrammes période 3 — audiogrammes
@@ -3637,7 +3363,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132804@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261022T100000
 DTEND;TZID=Europe/Zurich:20261022T123000
 SUMMARY:Liste 10 — répétition
@@ -3675,7 +3401,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132805@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261022T143000
 DTEND;TZID=Europe/Zurich:20261022T170000
 SUMMARY:Liste 10 — répétition avec choeurs
@@ -3714,7 +3440,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132806@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261023T100000
 DTEND;TZID=Europe/Zurich:20261023T123000
 SUMMARY:Liste 10 — répétition avec soliste(s) et choeurs
@@ -3752,7 +3478,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132807@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261023T193000
 DTEND;TZID=Europe/Zurich:20261023T223000
 SUMMARY:Liste 10 — générale non publique
@@ -3790,7 +3516,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132808@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261024T193000
 DTEND;TZID=Europe/Zurich:20261024T213000
 SUMMARY:Liste 10 — concert
@@ -3830,7 +3556,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132809@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261025T170000
 DTEND;TZID=Europe/Zurich:20261025T193000
 SUMMARY:Liste 10 — concert
@@ -3870,7 +3596,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176070@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261026T131500
 DTEND;TZID=Europe/Zurich:20261026T151500
 SUMMARY:Atelier Découverte 2 — ateliers (avec mus.OSR)
@@ -3892,7 +3618,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176068@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261027T090000
 DTEND;TZID=Europe/Zurich:20261027T110000
 SUMMARY:Atelier Découverte 2 — ateliers (avec mus.OSR)
@@ -3914,7 +3640,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176069@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261027T133000
 DTEND;TZID=Europe/Zurich:20261027T153000
 SUMMARY:Atelier Découverte 2 — ateliers (avec mus.OSR)
@@ -3936,7 +3662,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176071@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261028T090000
 DTEND;TZID=Europe/Zurich:20261028T110000
 SUMMARY:Atelier Découverte 2 — ateliers (avec mus.OSR)
@@ -3958,7 +3684,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232649@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261029T093000
 DTEND;TZID=Europe/Zurich:20261029T123000
 SUMMARY:Audition d'altistes supplémentaires — audition
@@ -3981,7 +3707,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245664@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261029T093000
 DTEND;TZID=Europe/Zurich:20261029T153000
 SUMMARY:audiogrammes période 4 — audiogrammes
@@ -4007,7 +3733,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232650@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261029T140000
 DTEND;TZID=Europe/Zurich:20261029T170000
 SUMMARY:Audition de tubistes supplémentaires — audition
@@ -4030,7 +3756,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132828@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261030T093000
 DTEND;TZID=Europe/Zurich:20261030T123000
 SUMMARY:Liste 11 — répétition
@@ -4067,7 +3793,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132830@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261030T143000
 DTEND;TZID=Europe/Zurich:20261030T173000
 SUMMARY:Liste 11 — répétition
@@ -4105,7 +3831,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132834@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261031T100000
 DTEND;TZID=Europe/Zurich:20261031T130000
 SUMMARY:Liste 11 — générale non publique
@@ -4142,7 +3868,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132833@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261031T170000
 DTEND;TZID=Europe/Zurich:20261031T193000
 SUMMARY:Liste 11 — cinéconcert
@@ -4181,7 +3907,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr248530@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261101T093000
 DTEND;TZID=Europe/Zurich:20261101T143000
 SUMMARY:Concours Violoncelle Tuttiste - 2 postes — présélection (Violon
@@ -4205,7 +3931,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132831@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261101T171500
 DTEND;TZID=Europe/Zurich:20261101T181500
 SUMMARY:Liste 11 — bus
@@ -4239,7 +3965,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr160676@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261101T190000
 DTEND;TZID=Europe/Zurich:20261101T194500
 SUMMARY:Liste 11 — raccord (+ balance)
@@ -4276,7 +4002,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132832@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261101T201500
 DTEND;TZID=Europe/Zurich:20261101T223000
 SUMMARY:Liste 11 — cinéconcert
@@ -4313,7 +4039,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr246247@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261101T223000
 DTEND;TZID=Europe/Zurich:20261101T235000
 SUMMARY:Liste 11 — bus
@@ -4347,7 +4073,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245691@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261102T100000
 DTEND;TZID=Europe/Zurich:20261102T193000
 SUMMARY:Concours Violoncelle Tuttiste - 2 postes — concours (Violoncelle 
@@ -4371,7 +4097,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132845@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261103T150000
 DTEND;TZID=Europe/Zurich:20261103T190000
 SUMMARY:Liste 12 — répétition
@@ -4416,7 +4142,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132847@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261104T100000
 DTEND;TZID=Europe/Zurich:20261104T130000
 SUMMARY:Liste 12 — répétition
@@ -4459,7 +4185,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132848@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261104T193000
 DTEND;TZID=Europe/Zurich:20261104T220000
 SUMMARY:Liste 12 — répétition privée Amis
@@ -4502,7 +4228,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132849@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261105T100000
 DTEND;TZID=Europe/Zurich:20261105T130000
 SUMMARY:Liste 12 — générale non publique
@@ -4540,7 +4266,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132850@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261105T181500
 DTEND;TZID=Europe/Zurich:20261105T193000
 SUMMARY:Liste 12 — bus
@@ -4576,7 +4302,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132852@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261105T201500
 DTEND;TZID=Europe/Zurich:20261105T221500
 SUMMARY:Liste 12 — concert
@@ -4618,7 +4344,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr246249@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261105T221500
 DTEND;TZID=Europe/Zurich:20261105T233000
 SUMMARY:Liste 12 — bus
@@ -4654,7 +4380,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176073@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261106T090000
 DTEND;TZID=Europe/Zurich:20261106T110000
 SUMMARY:Atelier Découverte 3 — ateliers (avec mus.OSR)
@@ -4676,7 +4402,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132856@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261106T104500
 DTEND;TZID=Europe/Zurich:20261106T130000
 SUMMARY:Liste 12 — session masterclass direction
@@ -4721,7 +4447,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176074@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261106T134500
 DTEND;TZID=Europe/Zurich:20261106T154500
 SUMMARY:Atelier Découverte 3 — ateliers (avec mus.OSR)
@@ -4743,7 +4469,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132853@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261106T193000
 DTEND;TZID=Europe/Zurich:20261106T223000
 SUMMARY:Liste 12 — concert
@@ -4788,7 +4514,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132854@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261107T101000
 DTEND;TZID=Europe/Zurich:20261107T103000
 SUMMARY:Liste 12 — raccord
@@ -4827,7 +4553,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132855@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261107T110000
 DTEND;TZID=Europe/Zurich:20261107T123000
 SUMMARY:Liste 12 — concert
@@ -4867,7 +4593,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196354@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261109T100000
 DTEND;TZID=Europe/Zurich:20261109T120000
 SUMMARY:ANNULÉ · Atelier Découverte 4 — ateliers (avec mus.OSR)
@@ -4889,7 +4615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osr193688@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261109T120000
 DTEND;TZID=Europe/Zurich:20261109T140000
 SUMMARY:Conseil de Fondation Novembre — Séance CF
@@ -4911,7 +4637,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132871@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261109T143000
 DTEND;TZID=Europe/Zurich:20261109T173000
 SUMMARY:Liste 13 — répétition publique (1/2 finale)
@@ -4963,7 +4689,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132872@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261109T193000
 DTEND;TZID=Europe/Zurich:20261109T223000
 SUMMARY:Liste 13 — répétition publique (1/2 finale)
@@ -5014,7 +4740,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196355@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261110T090000
 DTEND;TZID=Europe/Zurich:20261110T110000
 SUMMARY:Atelier Découverte 4 — ateliers (avec mus.OSR)
@@ -5036,7 +4762,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132885@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261110T143000
 DTEND;TZID=Europe/Zurich:20261110T173000
 SUMMARY:Liste 14 — répétition
@@ -5105,7 +4831,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132886@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261110T193000
 DTEND;TZID=Europe/Zurich:20261110T223000
 SUMMARY:Liste 14 — répétition
@@ -5175,7 +4901,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132887@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261111T100000
 DTEND;TZID=Europe/Zurich:20261111T130000
 SUMMARY:Liste 14 — générale non publique
@@ -5244,7 +4970,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132888@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261111T190000
 DTEND;TZID=Europe/Zurich:20261111T210000
 SUMMARY:Liste 14 — concert (Finale 1)
@@ -5314,7 +5040,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr131104@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261112T093000
 DTEND;TZID=Europe/Zurich:20261112T123000
 SUMMARY:Liste 15 — répétition
@@ -5407,7 +5133,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr131105@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261112T143000
 DTEND;TZID=Europe/Zurich:20261112T173000
 SUMMARY:Liste 15 — répétition
@@ -5500,7 +5226,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr131106@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261113T100000
 DTEND;TZID=Europe/Zurich:20261113T130000
 SUMMARY:Liste 15 — générale non publique
@@ -5593,7 +5319,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr131107@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261113T190000
 DTEND;TZID=Europe/Zurich:20261113T213000
 SUMMARY:Liste 15 — concert (Finale 2)
@@ -5689,7 +5415,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132902@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261116T143000
 DTEND;TZID=Europe/Zurich:20261116T170000
 SUMMARY:Liste 16 — répétition
@@ -5723,7 +5449,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132903@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261116T193000
 DTEND;TZID=Europe/Zurich:20261116T220000
 SUMMARY:Liste 16 — répétition avec choeurs
@@ -5756,7 +5482,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128605@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261117T143000
 DTEND;TZID=Europe/Zurich:20261117T170000
 SUMMARY:Liste 16 — répétition avec solistes (sans choeur)
@@ -5789,7 +5515,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132904@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261117T193000
 DTEND;TZID=Europe/Zurich:20261117T223000
 SUMMARY:Liste 16 — répétition avec soliste(s) et choeurs
@@ -5823,7 +5549,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128607@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261118T100000
 DTEND;TZID=Europe/Zurich:20261118T123000
 SUMMARY:Liste 16 — répétition avec solistes (sans choeur)
@@ -5856,7 +5582,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132905@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261118T193000
 DTEND;TZID=Europe/Zurich:20261118T223000
 SUMMARY:Liste 16 — générale non publique
@@ -5890,7 +5616,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245663@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261119T093000
 DTEND;TZID=Europe/Zurich:20261119T153000
 SUMMARY:audiogrammes période 4 — audiogrammes
@@ -5916,7 +5642,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128610@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261119T193000
 DTEND;TZID=Europe/Zurich:20261119T223000
 SUMMARY:Liste 16 — concert
@@ -5951,7 +5677,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232652@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261120T100000
 DTEND;TZID=Europe/Zurich:20261120T130000
 SUMMARY:Audition de contrebassistes supplémentaires — audition
@@ -5974,7 +5700,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232654@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261120T140000
 DTEND;TZID=Europe/Zurich:20261120T170000
 SUMMARY:Audition de hautboïstes supplémentaires — audition
@@ -5997,7 +5723,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162177@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261120T153000
 DTEND;TZID=Europe/Zurich:20261120T170000
 SUMMARY:Concerts pour Petites Oreilles 1 — répétition hors contrat
@@ -6030,7 +5756,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128611@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261120T174500
 DTEND;TZID=Europe/Zurich:20261120T183000
 SUMMARY:Liste 16 — raccord (chœur + orch.)
@@ -6065,7 +5791,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132906@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261120T190000
 DTEND;TZID=Europe/Zurich:20261120T203000
 SUMMARY:Liste 16 — concert
@@ -6099,7 +5825,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162180@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261121T090000
 DTEND;TZID=Europe/Zurich:20261121T093000
 SUMMARY:Doudou Concert 1 — concert hors contrat
@@ -6120,7 +5846,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162181@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261121T100000
 DTEND;TZID=Europe/Zurich:20261121T103000
 SUMMARY:Doudou Concert 1 — concert hors contrat
@@ -6141,7 +5867,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162175@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261121T110000
 DTEND;TZID=Europe/Zurich:20261121T123000
 SUMMARY:Concerts pour Petites Oreilles 1 — concert hors contrat
@@ -6174,7 +5900,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162176@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261121T153000
 DTEND;TZID=Europe/Zurich:20261121T170000
 SUMMARY:Concerts pour Petites Oreilles 1 — concert hors contrat
@@ -6207,7 +5933,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162182@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261122T090000
 DTEND;TZID=Europe/Zurich:20261122T093000
 SUMMARY:Doudou Concert 1 — concert hors contrat
@@ -6228,7 +5954,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162183@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261122T100000
 DTEND;TZID=Europe/Zurich:20261122T103000
 SUMMARY:Doudou Concert 1 — concert hors contrat
@@ -6249,7 +5975,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162178@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261122T110000
 DTEND;TZID=Europe/Zurich:20261122T123000
 SUMMARY:Concerts pour Petites Oreilles 1 — concert hors contrat
@@ -6282,7 +6008,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162179@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261122T153000
 DTEND;TZID=Europe/Zurich:20261122T170000
 SUMMARY:Concerts pour Petites Oreilles 1 — concert hors contrat
@@ -6315,7 +6041,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132917@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261123T150000
 DTEND;TZID=Europe/Zurich:20261123T190000
 SUMMARY:Liste 17 — répétition
@@ -6354,7 +6080,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196349@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261124T090000
 DTEND;TZID=Europe/Zurich:20261124T110000
 SUMMARY:Atelier Découverte 5 — ateliers (avec mus.OSR)
@@ -6376,7 +6102,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132919@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261124T100000
 DTEND;TZID=Europe/Zurich:20261124T123000
 SUMMARY:Liste 17 — répétition
@@ -6413,7 +6139,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196350@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261124T130000
 DTEND;TZID=Europe/Zurich:20261124T150000
 SUMMARY:Atelier Découverte 5 — ateliers (avec mus.OSR)
@@ -6435,7 +6161,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132920@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261124T143000
 DTEND;TZID=Europe/Zurich:20261124T170000
 SUMMARY:Liste 17 — répétition
@@ -6471,7 +6197,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132921@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261125T100000
 DTEND;TZID=Europe/Zurich:20261125T130000
 SUMMARY:Liste 17 — générale publique
@@ -6509,7 +6235,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr206164@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261125T160000
 DTEND;TZID=Europe/Zurich:20261125T183000
 SUMMARY:Liste 18 — coaching Orch.Coll.
@@ -6548,7 +6274,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132922@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261125T193000
 DTEND;TZID=Europe/Zurich:20261125T220000
 SUMMARY:Liste 17 — concert
@@ -6585,7 +6311,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132926@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261126T103000
 DTEND;TZID=Europe/Zurich:20261126T130000
 SUMMARY:Liste 17 — session masterclass direction
@@ -6625,7 +6351,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132923@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261126T193000
 DTEND;TZID=Europe/Zurich:20261126T220000
 SUMMARY:Liste 17 — concert
@@ -6663,7 +6389,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132925@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261127T193000
 DTEND;TZID=Europe/Zurich:20261127T220000
 SUMMARY:Liste 17 — concert
@@ -6700,7 +6426,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132184@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261129T090000
 DTEND;TZID=Europe/Zurich:20261129T103000
 SUMMARY:Musique De Chambre 2 — raccord hors contrat
@@ -6734,7 +6460,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132185@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261129T110000
 DTEND;TZID=Europe/Zurich:20261129T120000
 SUMMARY:Musique De Chambre 2 — concert hors contrat
@@ -6771,7 +6497,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr248482@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261201T100000
 DTEND;TZID=Europe/Zurich:20261201T123000
 SUMMARY:Groupe de Prévention 2026 — Réunion (plénière des membres)
@@ -6792,7 +6518,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133293@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261202T100000
 DTEND;TZID=Europe/Zurich:20261202T123000
 SUMMARY:Liste C — lecture
@@ -6823,7 +6549,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr163275@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261202T160000
 DTEND;TZID=Europe/Zurich:20261202T183000
 SUMMARY:Liste 18 — coaching Orch.Coll.
@@ -6862,7 +6588,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245672@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261203T093000
 DTEND;TZID=Europe/Zurich:20261203T153000
 SUMMARY:audiogrammes période 5 — audiogrammes
@@ -6888,7 +6614,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133294@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261203T100000
 DTEND;TZID=Europe/Zurich:20261203T123000
 SUMMARY:Liste C — lecture
@@ -6919,7 +6645,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133295@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261203T143000
 DTEND;TZID=Europe/Zurich:20261203T170000
 SUMMARY:Liste C — lecture
@@ -6950,7 +6676,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132931@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261203T190000
 DTEND;TZID=Europe/Zurich:20261203T213000
 SUMMARY:Liste 18 — répétition
@@ -6989,7 +6715,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133296@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261204T100000
 DTEND;TZID=Europe/Zurich:20261204T123000
 SUMMARY:Liste C — lecture
@@ -7020,7 +6746,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133297@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261204T143000
 DTEND;TZID=Europe/Zurich:20261204T170000
 SUMMARY:Liste C — lecture (ANNULEE)
@@ -7051,7 +6777,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132933@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261204T190000
 DTEND;TZID=Europe/Zurich:20261204T213000
 SUMMARY:Liste 18 — générale publique ((hors Amis) + balance récitant)
@@ -7092,7 +6818,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132934@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261205T110000
 DTEND;TZID=Europe/Zurich:20261205T130000
 SUMMARY:Liste 18 — concert
@@ -7134,7 +6860,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133298@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261205T140000
 DTEND;TZID=Europe/Zurich:20261205T170000
 SUMMARY:Liste C — italienne
@@ -7165,7 +6891,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133299@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261205T193000
 DTEND;TZID=Europe/Zurich:20261205T223000
 SUMMARY:Liste C — italienne
@@ -7196,7 +6922,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240516@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261206T093000
 DTEND;TZID=Europe/Zurich:20261206T160000
 SUMMARY:Concours Premier.ère soliste des clarinettes (coordonné) — pré
@@ -7222,7 +6948,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240317@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261207T093000
 DTEND;TZID=Europe/Zurich:20261207T190000
 SUMMARY:Concours Premier.ère soliste des clarinettes (coordonné) — conc
@@ -7247,7 +6973,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr275224@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261207T133000
 DTEND;TZID=Europe/Zurich:20261207T153000
 SUMMARY:Liste 20 — partielle rythmique
@@ -7291,7 +7017,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133300@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261207T143000
 DTEND;TZID=Europe/Zurich:20261207T190000
 SUMMARY:Liste C — générale piano
@@ -7322,7 +7048,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr281842@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261208T120000
 DTEND;TZID=Europe/Zurich:20261208T140000
 SUMMARY:Conseil de Fondation Décembre 1 — Séance CF
@@ -7344,7 +7070,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133301@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261208T140000
 DTEND;TZID=Europe/Zurich:20261208T170000
 SUMMARY:Liste C — scène et orchestre
@@ -7375,7 +7101,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133302@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261208T193000
 DTEND;TZID=Europe/Zurich:20261208T223000
 SUMMARY:Liste C — scène et orchestre
@@ -7406,7 +7132,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133303@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261209T100000
 DTEND;TZID=Europe/Zurich:20261209T130000
 SUMMARY:Liste C — scène et orchestre
@@ -7437,7 +7163,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133304@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261209T193000
 DTEND;TZID=Europe/Zurich:20261209T223000
 SUMMARY:Liste C — scène et orchestre
@@ -7468,7 +7194,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245671@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261210T093000
 DTEND;TZID=Europe/Zurich:20261210T153000
 SUMMARY:audiogrammes période 5 — audiogrammes
@@ -7494,7 +7220,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133309@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261210T190000
 DTEND;TZID=Europe/Zurich:20261210T230000
 SUMMARY:Liste C — prégénérale GT
@@ -7525,7 +7251,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr275086@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261211T143000
 DTEND;TZID=Europe/Zurich:20261211T170000
 SUMMARY:Assemblée Musicien·nes — Assemblée Générale ((extraordinaire
@@ -7547,7 +7273,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133310@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261211T190000
 DTEND;TZID=Europe/Zurich:20261211T230000
 SUMMARY:Liste C — générale GT
@@ -7578,7 +7304,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133311@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261213T170000
 DTEND;TZID=Europe/Zurich:20261213T210000
 SUMMARY:Liste C — première
@@ -7609,7 +7335,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132942@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261214T100000
 DTEND;TZID=Europe/Zurich:20261214T123000
 SUMMARY:Liste 19 — répétition
@@ -7649,7 +7375,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132943@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261214T143000
 DTEND;TZID=Europe/Zurich:20261214T170000
 SUMMARY:Liste 19 — répétition
@@ -7689,7 +7415,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132944@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261215T100000
 DTEND;TZID=Europe/Zurich:20261215T123000
 SUMMARY:Liste 19 — répétition
@@ -7729,7 +7455,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132945@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261215T143000
 DTEND;TZID=Europe/Zurich:20261215T170000
 SUMMARY:Liste 19 — répétition avec soliste
@@ -7771,7 +7497,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133312@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261215T190000
 DTEND;TZID=Europe/Zurich:20261215T230000
 SUMMARY:Liste C — deuxième
@@ -7802,7 +7528,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132946@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261216T100000
 DTEND;TZID=Europe/Zurich:20261216T130000
 SUMMARY:Liste 19 — générale publique
@@ -7850,7 +7576,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr275173@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261216T130000
 DTEND;TZID=Europe/Zurich:20261216T143000
 SUMMARY:Pot de départ Bénédicte Moreau et Michel Westphal — pot de dé
@@ -7874,7 +7600,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132947@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261216T193000
 DTEND;TZID=Europe/Zurich:20261216T220000
 SUMMARY:Liste 19 — concert
@@ -7920,7 +7646,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245670@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T093000
 DTEND;TZID=Europe/Zurich:20261217T153000
 SUMMARY:audiogrammes période 5 — audiogrammes
@@ -7946,7 +7672,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr281843@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T120000
 DTEND;TZID=Europe/Zurich:20261217T140000
 SUMMARY:Conseil de Fondation Décembre 2 — Séance CF
@@ -7968,7 +7694,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240146@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T160000
 DTEND;TZID=Europe/Zurich:20261217T164500
 SUMMARY:évaluation DAS #1 — réunion évaluation DAS (violons)
@@ -7987,7 +7713,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240149@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T164500
 DTEND;TZID=Europe/Zurich:20261217T173000
 SUMMARY:évaluation DAS #1 — réunion évaluation DAS (alti)
@@ -8006,7 +7732,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240151@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T173000
 DTEND;TZID=Europe/Zurich:20261217T181500
 SUMMARY:évaluation DAS #1 — réunion évaluation DAS (cors)
@@ -8025,7 +7751,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133313@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T190000
 DTEND;TZID=Europe/Zurich:20261217T230000
 SUMMARY:Liste C — troisième
@@ -8056,7 +7782,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132948@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261217T193000
 DTEND;TZID=Europe/Zurich:20261217T220000
 SUMMARY:Liste 19 — concert
@@ -8102,7 +7828,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162112@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261218T100000
 DTEND;TZID=Europe/Zurich:20261218T123000
 SUMMARY:Liste 20 — répétition
@@ -8149,7 +7875,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162113@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261218T143000
 DTEND;TZID=Europe/Zurich:20261218T170000
 SUMMARY:Liste 20 — répétition
@@ -8196,7 +7922,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133314@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261218T190000
 DTEND;TZID=Europe/Zurich:20261218T230000
 SUMMARY:Liste C — quatrième
@@ -8229,7 +7955,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128620@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261219T100000
 DTEND;TZID=Europe/Zurich:20261219T123000
 SUMMARY:Liste 20 — répétition
@@ -8276,7 +8002,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133305@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261220T150000
 DTEND;TZID=Europe/Zurich:20261220T190000
 SUMMARY:Liste C — cinquième
@@ -8309,7 +8035,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162114@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261221T143000
 DTEND;TZID=Europe/Zurich:20261221T173000
 SUMMARY:Liste 20 — répétition avec solistes ((sol.+sextet vocal))
@@ -8356,7 +8082,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162115@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261221T193000
 DTEND;TZID=Europe/Zurich:20261221T221500
 SUMMARY:Liste 20 — générale non publique
@@ -8403,7 +8129,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128623@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261222T091500
 DTEND;TZID=Europe/Zurich:20261222T113000
 SUMMARY:Liste 20 — deux concerts scolaires (9h15 + 10h30)
@@ -8451,7 +8177,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133315@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261222T190000
 DTEND;TZID=Europe/Zurich:20261222T230000
 SUMMARY:Liste C — sixième
@@ -8484,7 +8210,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128624@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261222T193000
 DTEND;TZID=Europe/Zurich:20261222T220000
 SUMMARY:Liste 20 — concert
@@ -8532,7 +8258,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128622@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261223T091500
 DTEND;TZID=Europe/Zurich:20261223T113000
 SUMMARY:Liste 20 — deux concerts scolaires (9h15 + 10h30)
@@ -8578,7 +8304,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133306@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261226T190000
 DTEND;TZID=Europe/Zurich:20261226T230000
 SUMMARY:Liste C — septième
@@ -8611,7 +8337,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133316@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261228T190000
 DTEND;TZID=Europe/Zurich:20261228T230000
 SUMMARY:Liste C — huitième
@@ -8644,7 +8370,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133307@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261229T190000
 DTEND;TZID=Europe/Zurich:20261229T230000
 SUMMARY:Liste C — neuvième
@@ -8677,7 +8403,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133308@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20261231T190000
 DTEND;TZID=Europe/Zurich:20261231T230000
 SUMMARY:Liste C — dixième
@@ -8710,7 +8436,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132967@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270111T100000
 DTEND;TZID=Europe/Zurich:20270111T123000
 SUMMARY:Liste 21 — répétition
@@ -8824,7 +8550,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132968@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270111T143000
 DTEND;TZID=Europe/Zurich:20270111T170000
 SUMMARY:Liste 21 — répétition
@@ -8934,7 +8660,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132969@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270112T143000
 DTEND;TZID=Europe/Zurich:20270112T170000
 SUMMARY:Liste 21 — répétition avec soliste
@@ -9041,7 +8767,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132970@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270112T193000
 DTEND;TZID=Europe/Zurich:20270112T220000
 SUMMARY:Liste 21 — répétition avec soliste ((générale soliste))
@@ -9148,7 +8874,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132971@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270113T100000
 DTEND;TZID=Europe/Zurich:20270113T130000
 SUMMARY:Liste 21 — générale non publique (sans soliste)
@@ -9262,7 +8988,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132972@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270113T193000
 DTEND;TZID=Europe/Zurich:20270113T223000
 SUMMARY:Liste 21 — concert
@@ -9376,7 +9102,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245674@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270114T093000
 DTEND;TZID=Europe/Zurich:20270114T153000
 SUMMARY:audiogrammes période 6 — audiogrammes
@@ -9401,7 +9127,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132973@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270114T171500
 DTEND;TZID=Europe/Zurich:20270114T183000
 SUMMARY:Liste 21 — bus
@@ -9492,7 +9218,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132974@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270114T191500
 DTEND;TZID=Europe/Zurich:20270114T194500
 SUMMARY:Liste 21 — raccord
@@ -9584,7 +9310,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132975@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270114T201500
 DTEND;TZID=Europe/Zurich:20270114T221500
 SUMMARY:Liste 21 — concert
@@ -9696,7 +9422,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251619@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270114T221500
 DTEND;TZID=Europe/Zurich:20270114T233000
 SUMMARY:Liste 21 — bus
@@ -9787,7 +9513,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162228@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270115T160000
 DTEND;TZID=Europe/Zurich:20270115T190000
 SUMMARY:Concerts pour Petites Oreilles 2 — répétition hors contrat
@@ -9820,7 +9546,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162233@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270116T090000
 DTEND;TZID=Europe/Zurich:20270116T093000
 SUMMARY:Doudou Concert 2 — concert hors contrat
@@ -9845,7 +9571,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162234@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270116T100000
 DTEND;TZID=Europe/Zurich:20270116T103000
 SUMMARY:Doudou Concert 2 — concert hors contrat
@@ -9870,7 +9596,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162229@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270116T110000
 DTEND;TZID=Europe/Zurich:20270116T123000
 SUMMARY:Concerts pour Petites Oreilles 2 — concert hors contrat
@@ -9903,7 +9629,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162230@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270116T153000
 DTEND;TZID=Europe/Zurich:20270116T170000
 SUMMARY:Concerts pour Petites Oreilles 2 — concert hors contrat
@@ -9936,7 +9662,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162235@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T090000
 DTEND;TZID=Europe/Zurich:20270117T093000
 SUMMARY:Doudou Concert 2 — concert hors contrat
@@ -9961,7 +9687,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132186@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T093000
 DTEND;TZID=Europe/Zurich:20270117T103000
 SUMMARY:Musique De Chambre 3 — raccord hors contrat
@@ -9996,7 +9722,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162236@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T100000
 DTEND;TZID=Europe/Zurich:20270117T103000
 SUMMARY:Doudou Concert 2 — concert hors contrat
@@ -10021,7 +9747,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132187@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T110000
 DTEND;TZID=Europe/Zurich:20270117T120000
 SUMMARY:Musique De Chambre 3 — concert hors contrat
@@ -10056,7 +9782,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162231@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T110000
 DTEND;TZID=Europe/Zurich:20270117T123000
 SUMMARY:Concerts pour Petites Oreilles 2 — concert hors contrat
@@ -10089,7 +9815,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162232@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270117T153000
 DTEND;TZID=Europe/Zurich:20270117T170000
 SUMMARY:Concerts pour Petites Oreilles 2 — concert hors contrat
@@ -10122,7 +9848,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132987@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270118T103000
 DTEND;TZID=Europe/Zurich:20270118T130000
 SUMMARY:Liste 23 — répétition
@@ -10168,7 +9894,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132988@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270118T150000
 DTEND;TZID=Europe/Zurich:20270118T173000
 SUMMARY:Liste 23 — répétition
@@ -10213,7 +9939,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132989@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270119T100000
 DTEND;TZID=Europe/Zurich:20270119T123000
 SUMMARY:Liste 23 — répétition
@@ -10260,7 +9986,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132990@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270119T143000
 DTEND;TZID=Europe/Zurich:20270119T170000
 SUMMARY:Liste 23 — répétition avec soliste
@@ -10306,7 +10032,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132993@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270120T100000
 DTEND;TZID=Europe/Zurich:20270120T130000
 SUMMARY:Liste 23 — générale publique
@@ -10353,7 +10079,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132991@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270120T193000
 DTEND;TZID=Europe/Zurich:20270120T220000
 SUMMARY:Liste 23 — concert
@@ -10402,7 +10128,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245676@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270121T093000
 DTEND;TZID=Europe/Zurich:20270121T153000
 SUMMARY:audiogrammes période 7 — audiogrammes
@@ -10425,7 +10151,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132992@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270121T193000
 DTEND;TZID=Europe/Zurich:20270121T220000
 SUMMARY:Liste 23 — concert
@@ -10473,7 +10199,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133001@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270122T143000
 DTEND;TZID=Europe/Zurich:20270122T170000
 SUMMARY:Liste 24 — répétition
@@ -10511,7 +10237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133003@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270125T100000
 DTEND;TZID=Europe/Zurich:20270125T130000
 SUMMARY:Liste 24 — générale non publique
@@ -10548,7 +10274,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133004@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270125T141500
 DTEND;TZID=Europe/Zurich:20270125T151500
 SUMMARY:Liste 24 — un concert scolaire
@@ -10589,7 +10315,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133005@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270126T091500
 DTEND;TZID=Europe/Zurich:20270126T113000
 SUMMARY:Liste 24 — deux concerts scolaires (9h15 + 10h30)
@@ -10630,7 +10356,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282458@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270126T120000
 DTEND;TZID=Europe/Zurich:20270126T140000
 SUMMARY:Conseil de Fondation Janvier — Séance CF
@@ -10652,7 +10378,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133006@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270127T091500
 DTEND;TZID=Europe/Zurich:20270127T101500
 SUMMARY:Liste 24 — un concert scolaire
@@ -10694,7 +10420,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133317@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270127T100000
 DTEND;TZID=Europe/Zurich:20270127T123000
 SUMMARY:Liste D — lecture
@@ -10727,7 +10453,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133007@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270128T091500
 DTEND;TZID=Europe/Zurich:20270128T113000
 SUMMARY:Liste 24 — deux concerts scolaires (9h15 + 10h30)
@@ -10768,7 +10494,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133318@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270128T100000
 DTEND;TZID=Europe/Zurich:20270128T123000
 SUMMARY:Liste D — lecture
@@ -10801,7 +10527,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133319@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270128T143000
 DTEND;TZID=Europe/Zurich:20270128T170000
 SUMMARY:Liste D — lecture
@@ -10834,7 +10560,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282672@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270128T170000
 DTEND;TZID=Europe/Zurich:20270128T190000
 SUMMARY:Assemblée Générale du Personnel 26/27 — Assemblée Générale
@@ -10857,7 +10583,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133320@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270129T100000
 DTEND;TZID=Europe/Zurich:20270129T123000
 SUMMARY:Liste D — lecture
@@ -10890,7 +10616,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133321@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270129T143000
 DTEND;TZID=Europe/Zurich:20270129T170000
 SUMMARY:Liste D — lecture
@@ -10923,7 +10649,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133322@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270130T140000
 DTEND;TZID=Europe/Zurich:20270130T170000
 SUMMARY:Liste D — italienne
@@ -10956,7 +10682,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133323@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270130T193000
 DTEND;TZID=Europe/Zurich:20270130T223000
 SUMMARY:Liste D — italienne
@@ -10990,7 +10716,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133324@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T143000
 DTEND;TZID=Europe/Zurich:20270201T183000
 SUMMARY:Liste D — générale piano
@@ -11023,7 +10749,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176088@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T183000
 DTEND;TZID=Europe/Zurich:20270201T203000
 SUMMARY:Liste 24b — partielle (flûtes)
@@ -11059,7 +10785,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176089@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T183000
 DTEND;TZID=Europe/Zurich:20270201T203000
 SUMMARY:Liste 24b — partielle (hautbois)
@@ -11094,7 +10820,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176090@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T183000
 DTEND;TZID=Europe/Zurich:20270201T203000
 SUMMARY:Liste 24b — partielle (clarinettes)
@@ -11129,7 +10855,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176091@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T183000
 DTEND;TZID=Europe/Zurich:20270201T203000
 SUMMARY:Liste 24b — partielle (bassons)
@@ -11164,7 +10890,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176092@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T204500
 DTEND;TZID=Europe/Zurich:20270201T223000
 SUMMARY:Liste 24b — partielle (trombones & tuba)
@@ -11200,7 +10926,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176093@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T204500
 DTEND;TZID=Europe/Zurich:20270201T223000
 SUMMARY:Liste 24b — partielle (trompettes)
@@ -11235,7 +10961,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176094@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T204500
 DTEND;TZID=Europe/Zurich:20270201T223000
 SUMMARY:Liste 24b — partielle (cors)
@@ -11270,7 +10996,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr217813@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270201T204500
 DTEND;TZID=Europe/Zurich:20270201T223000
 SUMMARY:ANNULÉ · Liste 24b — partielle (sax.)
@@ -11305,7 +11031,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133325@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270202T140000
 DTEND;TZID=Europe/Zurich:20270202T170000
 SUMMARY:Liste D — scène et orchestre
@@ -11338,7 +11064,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176095@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270202T190000
 DTEND;TZID=Europe/Zurich:20270202T213000
 SUMMARY:Liste 24b — partielle (1ers violons)
@@ -11374,7 +11100,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176096@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270202T190000
 DTEND;TZID=Europe/Zurich:20270202T213000
 SUMMARY:Liste 24b — partielle (violoncelles)
@@ -11409,7 +11135,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133326@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270202T193000
 DTEND;TZID=Europe/Zurich:20270202T223000
 SUMMARY:Liste D — scène et orchestre
@@ -11442,7 +11168,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176097@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270203T190000
 DTEND;TZID=Europe/Zurich:20270203T213000
 SUMMARY:Liste 24b — partielle (2nds violons)
@@ -11478,7 +11204,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176098@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270203T190000
 DTEND;TZID=Europe/Zurich:20270203T213000
 SUMMARY:Liste 24b — partielle (altos)
@@ -11513,7 +11239,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176099@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270203T190000
 DTEND;TZID=Europe/Zurich:20270203T213000
 SUMMARY:Liste 24b — partielle (contrebasses)
@@ -11548,7 +11274,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133327@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270203T193000
 DTEND;TZID=Europe/Zurich:20270203T233000
 SUMMARY:Liste D — prégénérale GT
@@ -11581,7 +11307,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr245675@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270204T093000
 DTEND;TZID=Europe/Zurich:20270204T153000
 SUMMARY:audiogrammes période 7 — audiogrammes
@@ -11605,7 +11331,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr252409@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270204T093000
 DTEND;TZID=Europe/Zurich:20270204T100000
 SUMMARY:Doudou Concert 2.5 — concert hors contrat
@@ -11626,7 +11352,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr252411@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270204T103000
 DTEND;TZID=Europe/Zurich:20270204T110000
 SUMMARY:Doudou Concert 2.5 — concert hors contrat
@@ -11647,7 +11373,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176100@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270204T183000
 DTEND;TZID=Europe/Zurich:20270204T213000
 SUMMARY:Liste 24b — répétition tutti
@@ -11685,7 +11411,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133328@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270204T193000
 DTEND;TZID=Europe/Zurich:20270204T233000
 SUMMARY:Liste D — générale GT
@@ -11718,7 +11444,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr236289@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270205T100000
 DTEND;TZID=Europe/Zurich:20270205T193000
 SUMMARY:Concours Premier.ère Soliste des seconds violons — concours (Pre
@@ -11743,7 +11469,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133329@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270206T193000
 DTEND;TZID=Europe/Zurich:20270206T223000
 SUMMARY:Liste D — première
@@ -11777,7 +11503,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133330@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270208T193000
 DTEND;TZID=Europe/Zurich:20270208T223000
 SUMMARY:Liste D — deuxième
@@ -11810,7 +11536,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133331@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270210T193000
 DTEND;TZID=Europe/Zurich:20270210T223000
 SUMMARY:Liste D — troisième
@@ -11843,7 +11569,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133332@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270212T193000
 DTEND;TZID=Europe/Zurich:20270212T223000
 SUMMARY:Liste D — quatrième
@@ -11876,7 +11602,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133333@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270214T150000
 DTEND;TZID=Europe/Zurich:20270214T190000
 SUMMARY:Liste D — cinquième
@@ -11909,7 +11635,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr239389@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270215T093000
 DTEND;TZID=Europe/Zurich:20270215T190000
 SUMMARY:Concours Violon tuttiste - registre des seconds violons — concour
@@ -11931,7 +11657,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr249282@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270216T093000
 DTEND;TZID=Europe/Zurich:20270216T190000
 SUMMARY:Concours Alto tuttiste — concours (Alto tuttiste)
@@ -11950,7 +11676,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133339@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270217T100000
 DTEND;TZID=Europe/Zurich:20270217T123000
 SUMMARY:Liste E — lecture
@@ -11984,7 +11710,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133340@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270218T100000
 DTEND;TZID=Europe/Zurich:20270218T123000
 SUMMARY:Liste E — lecture
@@ -12018,7 +11744,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133341@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270218T143000
 DTEND;TZID=Europe/Zurich:20270218T170000
 SUMMARY:Liste E — lecture
@@ -12052,7 +11778,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133342@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270219T100000
 DTEND;TZID=Europe/Zurich:20270219T123000
 SUMMARY:Liste E — lecture
@@ -12086,7 +11812,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133343@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270219T143000
 DTEND;TZID=Europe/Zurich:20270219T170000
 SUMMARY:Liste E — lecture
@@ -12120,7 +11846,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133017@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270222T100000
 DTEND;TZID=Europe/Zurich:20270222T123000
 SUMMARY:Liste 25 — répétition
@@ -12159,7 +11885,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133018@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270222T143000
 DTEND;TZID=Europe/Zurich:20270222T170000
 SUMMARY:Liste 25 — répétition
@@ -12198,7 +11924,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162105@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270222T183000
 DTEND;TZID=Europe/Zurich:20270222T210000
 SUMMARY:Liste 26 — partielle (registre cordes)
@@ -12227,7 +11953,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133019@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270223T100000
 DTEND;TZID=Europe/Zurich:20270223T123000
 SUMMARY:Liste 25 — répétition
@@ -12266,7 +11992,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr219512@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270223T134500
 DTEND;TZID=Europe/Zurich:20270223T141500
 SUMMARY:Liste 25 — rencontre chef-soliste(s)
@@ -12305,7 +12031,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133020@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270223T143000
 DTEND;TZID=Europe/Zurich:20270223T170000
 SUMMARY:Liste 25 — répétition avec soliste
@@ -12344,7 +12070,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162104@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270223T183000
 DTEND;TZID=Europe/Zurich:20270223T210000
 SUMMARY:Liste 26 — partielle (registre vents-percu)
@@ -12373,7 +12099,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133021@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270224T100000
 DTEND;TZID=Europe/Zurich:20270224T130000
 SUMMARY:Liste 25 — générale publique
@@ -12412,7 +12138,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162103@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270224T183000
 DTEND;TZID=Europe/Zurich:20270224T213000
 SUMMARY:Liste 26 — répétition tutti
@@ -12441,7 +12167,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133022@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270224T193000
 DTEND;TZID=Europe/Zurich:20270224T223000
 SUMMARY:Liste 25 — concert
@@ -12486,7 +12212,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282460@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270225T120000
 DTEND;TZID=Europe/Zurich:20270225T140000
 SUMMARY:Conseil de Fondation Février — Séance CF
@@ -12508,7 +12234,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133023@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270225T171500
 DTEND;TZID=Europe/Zurich:20270225T183000
 SUMMARY:Liste 25 — bus
@@ -12546,7 +12272,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133024@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270225T191500
 DTEND;TZID=Europe/Zurich:20270225T194500
 SUMMARY:Liste 25 — raccord
@@ -12585,7 +12311,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133025@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270225T201500
 DTEND;TZID=Europe/Zurich:20270225T221500
 SUMMARY:Liste 25 — concert
@@ -12629,7 +12355,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251621@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270225T221500
 DTEND;TZID=Europe/Zurich:20270225T233000
 SUMMARY:Liste 25 — bus
@@ -12667,7 +12393,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133344@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270226T140000
 DTEND;TZID=Europe/Zurich:20270226T170000
 SUMMARY:Liste E — italienne
@@ -12701,7 +12427,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133345@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270226T193000
 DTEND;TZID=Europe/Zurich:20270226T224500
 SUMMARY:Liste E — italienne
@@ -12735,7 +12461,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133346@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270301T193000
 DTEND;TZID=Europe/Zurich:20270301T233000
 SUMMARY:Liste E — générale piano
@@ -12769,7 +12495,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133347@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270302T140000
 DTEND;TZID=Europe/Zurich:20270302T170000
 SUMMARY:Liste E — scène et orchestre
@@ -12803,7 +12529,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133348@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270302T193000
 DTEND;TZID=Europe/Zurich:20270302T223000
 SUMMARY:Liste E — scène et orchestre
@@ -12837,7 +12563,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133349@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270303T100000
 DTEND;TZID=Europe/Zurich:20270303T130000
 SUMMARY:Liste E — scène et orchestre
@@ -12871,7 +12597,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133350@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270303T193000
 DTEND;TZID=Europe/Zurich:20270303T223000
 SUMMARY:Liste E — scène et orchestre
@@ -12905,7 +12631,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196360@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270304T090000
 DTEND;TZID=Europe/Zurich:20270304T120000
 SUMMARY:Atelier Découverte GT — ateliers (avec mus.OSR)
@@ -12928,7 +12654,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133351@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270304T193000
 DTEND;TZID=Europe/Zurich:20270304T233000
 SUMMARY:Liste E — prégénérale GT
@@ -12962,7 +12688,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196361@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270305T090000
 DTEND;TZID=Europe/Zurich:20270305T120000
 SUMMARY:Atelier Découverte GT — ateliers (avec mus.OSR) (OPTION)
@@ -12985,7 +12711,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133352@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270305T193000
 DTEND;TZID=Europe/Zurich:20270305T223000
 SUMMARY:Liste E — générale GT
@@ -13019,7 +12745,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132188@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270307T090000
 DTEND;TZID=Europe/Zurich:20270307T103000
 SUMMARY:Musique De Chambre 4 — raccord hors contrat
@@ -13054,7 +12780,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132189@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270307T110000
 DTEND;TZID=Europe/Zurich:20270307T120000
 SUMMARY:Musique De Chambre 4 — concert hors contrat
@@ -13093,7 +12819,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133353@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270307T170000
 DTEND;TZID=Europe/Zurich:20270307T200000
 SUMMARY:Liste E — première
@@ -13127,7 +12853,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162117@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270308T150000
 DTEND;TZID=Europe/Zurich:20270308T173000
 SUMMARY:Liste 27 — répétition
@@ -13162,7 +12888,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132562@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270308T193000
 DTEND;TZID=Europe/Zurich:20270308T220000
 SUMMARY:Liste 27 — répétition privée Amis
@@ -13197,7 +12923,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132563@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270309T100000
 DTEND;TZID=Europe/Zurich:20270309T123000
 SUMMARY:Liste 27 — répétition avec soliste
@@ -13232,7 +12958,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133354@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270309T193000
 DTEND;TZID=Europe/Zurich:20270309T223000
 SUMMARY:Liste E — deuxième
@@ -13266,7 +12992,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132564@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270310T100000
 DTEND;TZID=Europe/Zurich:20270310T130000
 SUMMARY:Liste 27 — générale non publique
@@ -13301,7 +13027,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132565@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270310T193000
 DTEND;TZID=Europe/Zurich:20270310T220000
 SUMMARY:Liste 27 — concert
@@ -13336,7 +13062,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr178808@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270311T103000
 DTEND;TZID=Europe/Zurich:20270311T130000
 SUMMARY:Liste 27b — session masterclass direction
@@ -13381,7 +13107,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240153@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270311T160000
 DTEND;TZID=Europe/Zurich:20270311T164500
 SUMMARY:évaluation DAS #2 — réunion évaluation DAS (alti)
@@ -13400,7 +13126,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240154@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270311T164500
 DTEND;TZID=Europe/Zurich:20270311T173000
 SUMMARY:évaluation DAS #2 — réunion évaluation DAS (cors)
@@ -13419,7 +13145,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240157@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270311T173000
 DTEND;TZID=Europe/Zurich:20270311T181500
 SUMMARY:évaluation DAS #2 — réunion évaluation DAS (violons)
@@ -13438,7 +13164,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133355@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270311T193000
 DTEND;TZID=Europe/Zurich:20270311T223000
 SUMMARY:Liste E — troisième
@@ -13472,7 +13198,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132566@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270312T153000
 DTEND;TZID=Europe/Zurich:20270312T173000
 SUMMARY:Liste 27 — bus
@@ -13506,7 +13232,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132567@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270312T183000
 DTEND;TZID=Europe/Zurich:20270312T190000
 SUMMARY:Liste 27 — raccord
@@ -13543,7 +13269,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132568@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270312T193000
 DTEND;TZID=Europe/Zurich:20270312T211500
 SUMMARY:Liste 27 — concert
@@ -13583,7 +13309,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259568@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270312T211500
 DTEND;TZID=Europe/Zurich:20270312T233000
 SUMMARY:Liste 27 — bus
@@ -13617,7 +13343,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133356@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270314T150000
 DTEND;TZID=Europe/Zurich:20270314T180000
 SUMMARY:Liste E — quatrième
@@ -13651,7 +13377,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132569@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270315T104000
 DTEND;TZID=Europe/Zurich:20270315T134000
 SUMMARY:Liste 27 — train
@@ -13687,7 +13413,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132570@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270315T183000
 DTEND;TZID=Europe/Zurich:20270315T190000
 SUMMARY:Liste 27 — raccord
@@ -13723,7 +13449,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132571@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270315T193000
 DTEND;TZID=Europe/Zurich:20270315T220000
 SUMMARY:Liste 27 — concert
@@ -13762,7 +13488,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132572@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270316T090000
 DTEND;TZID=Europe/Zurich:20270316T123000
 SUMMARY:Liste 27 — train
@@ -13797,7 +13523,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282462@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270317T120000
 DTEND;TZID=Europe/Zurich:20270317T140000
 SUMMARY:Conseil de Fondation Mars — Séance CF
@@ -13818,7 +13544,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133357@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270317T193000
 DTEND;TZID=Europe/Zurich:20270317T223000
 SUMMARY:Liste E — cinquième
@@ -13852,7 +13578,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162238@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270319T100000
 DTEND;TZID=Europe/Zurich:20270319T180000
 SUMMARY:Concerts pour Petites Oreilles 3 — répétition hors contrat
@@ -13884,7 +13610,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162243@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270320T090000
 DTEND;TZID=Europe/Zurich:20270320T093000
 SUMMARY:Doudou Concert 3 — concert hors contrat
@@ -13905,7 +13631,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162245@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270320T100000
 DTEND;TZID=Europe/Zurich:20270320T103000
 SUMMARY:Doudou Concert 3 — concert hors contrat
@@ -13926,7 +13652,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162239@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270320T110000
 DTEND;TZID=Europe/Zurich:20270320T123000
 SUMMARY:Concerts pour Petites Oreilles 3 — concert hors contrat
@@ -13957,7 +13683,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162241@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270320T153000
 DTEND;TZID=Europe/Zurich:20270320T170000
 SUMMARY:Concerts pour Petites Oreilles 3 — concert hors contrat
@@ -13988,7 +13714,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133358@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270320T193000
 DTEND;TZID=Europe/Zurich:20270320T223000
 SUMMARY:Liste E — sixième
@@ -14022,7 +13748,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162244@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270321T090000
 DTEND;TZID=Europe/Zurich:20270321T093000
 SUMMARY:Doudou Concert 3 — concert hors contrat
@@ -14043,7 +13769,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162246@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270321T100000
 DTEND;TZID=Europe/Zurich:20270321T103000
 SUMMARY:Doudou Concert 3 — concert hors contrat
@@ -14064,7 +13790,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162240@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270321T110000
 DTEND;TZID=Europe/Zurich:20270321T123000
 SUMMARY:Concerts pour Petites Oreilles 3 — concert hors contrat
@@ -14095,7 +13821,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162242@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270321T153000
 DTEND;TZID=Europe/Zurich:20270321T170000
 SUMMARY:Concerts pour Petites Oreilles 3 — concert hors contrat
@@ -14126,7 +13852,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133047@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T103000
 DTEND;TZID=Europe/Zurich:20270322T130000
 SUMMARY:Liste 28 — répétition
@@ -14175,7 +13901,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133048@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T150000
 DTEND;TZID=Europe/Zurich:20270322T173000
 SUMMARY:Liste 28 — répétition (sans solistes)
@@ -14223,7 +13949,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220676@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T180000
 DTEND;TZID=Europe/Zurich:20270322T200000
 SUMMARY:Liste 28b — partielle (violons 1)
@@ -14251,7 +13977,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr174776@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T183000
 DTEND;TZID=Europe/Zurich:20270322T203000
 SUMMARY:Liste 28b — partielle bois
@@ -14279,7 +14005,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220674@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T183000
 DTEND;TZID=Europe/Zurich:20270322T203000
 SUMMARY:Liste 28b — partielle (violoncelles)
@@ -14306,7 +14032,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220684@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T183000
 DTEND;TZID=Europe/Zurich:20270322T203000
 SUMMARY:Liste 28b — partielle (contrebasses)
@@ -14333,7 +14059,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220682@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T201500
 DTEND;TZID=Europe/Zurich:20270322T220000
 SUMMARY:Liste 28b — partielle (violons 2)
@@ -14361,7 +14087,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220678@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T204500
 DTEND;TZID=Europe/Zurich:20270322T223000
 SUMMARY:Liste 28b — partielle (cuivres)
@@ -14389,7 +14115,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr220680@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270322T204500
 DTEND;TZID=Europe/Zurich:20270322T223000
 SUMMARY:Liste 28b — partielle (altos)
@@ -14416,7 +14142,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133049@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270323T100000
 DTEND;TZID=Europe/Zurich:20270323T123000
 SUMMARY:Liste 28 — répétition
@@ -14465,7 +14191,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr213044@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270323T133000
 DTEND;TZID=Europe/Zurich:20270323T141500
 SUMMARY:Liste 28 — rencontre chef-soliste(s)
@@ -14511,7 +14237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133050@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270323T143000
 DTEND;TZID=Europe/Zurich:20270323T170000
 SUMMARY:Liste 28 — répétition avec solistes
@@ -14559,7 +14285,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr174778@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270323T183000
 DTEND;TZID=Europe/Zurich:20270323T213000
 SUMMARY:Liste 28b — répétition tutti
@@ -14587,7 +14313,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133051@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270324T100000
 DTEND;TZID=Europe/Zurich:20270324T130000
 SUMMARY:Liste 28 — générale non publique
@@ -14633,7 +14359,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133052@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270324T193000
 DTEND;TZID=Europe/Zurich:20270324T220000
 SUMMARY:Liste 28 — concert
@@ -14685,7 +14411,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133053@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270325T193000
 DTEND;TZID=Europe/Zurich:20270325T220000
 SUMMARY:Liste 28 — concert
@@ -14737,7 +14463,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133360@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270405T100000
 DTEND;TZID=Europe/Zurich:20270405T123000
 SUMMARY:Liste F — lecture
@@ -14777,7 +14503,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133361@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270405T143000
 DTEND;TZID=Europe/Zurich:20270405T170000
 SUMMARY:Liste F — lecture
@@ -14817,7 +14543,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133362@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270406T100000
 DTEND;TZID=Europe/Zurich:20270406T123000
 SUMMARY:Liste F — lecture
@@ -14857,7 +14583,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133363@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270406T143000
 DTEND;TZID=Europe/Zurich:20270406T170000
 SUMMARY:Liste F — lecture
@@ -14897,7 +14623,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133364@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270407T193000
 DTEND;TZID=Europe/Zurich:20270407T223000
 SUMMARY:Liste F — italienne (+ balance amplification)
@@ -14937,7 +14663,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133366@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270408T103000
 DTEND;TZID=Europe/Zurich:20270408T130000
 SUMMARY:Liste F — scène et orchestre
@@ -14977,7 +14703,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133365@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270408T150000
 DTEND;TZID=Europe/Zurich:20270408T173000
 SUMMARY:Liste F — scène et orchestre
@@ -15017,7 +14743,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133061@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270409T100000
 DTEND;TZID=Europe/Zurich:20270409T123000
 SUMMARY:Liste 29 — répétition
@@ -15055,7 +14781,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133367@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270409T140000
 DTEND;TZID=Europe/Zurich:20270409T170000
 SUMMARY:Liste F — scène et orchestre
@@ -15096,7 +14822,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133062@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270409T143000
 DTEND;TZID=Europe/Zurich:20270409T170000
 SUMMARY:Liste 29 — répétition
@@ -15134,7 +14860,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133368@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270409T193000
 DTEND;TZID=Europe/Zurich:20270409T223000
 SUMMARY:Liste F — scène et orchestre
@@ -15176,7 +14902,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133369@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270410T200000
 DTEND;TZID=Europe/Zurich:20270410T230000
 SUMMARY:Liste F — générale GT
@@ -15217,7 +14943,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133064@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270412T133000
 DTEND;TZID=Europe/Zurich:20270412T153000
 SUMMARY:Liste 29 — deux concerts scolaires (13h30 + 14h45)
@@ -15254,7 +14980,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133063@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270413T130000
 DTEND;TZID=Europe/Zurich:20270413T153000
 SUMMARY:Liste 29 — deux concerts scolaires (13h + 14h15)
@@ -15294,7 +15020,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133370@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270413T200000
 DTEND;TZID=Europe/Zurich:20270413T230000
 SUMMARY:Liste F — première
@@ -15336,7 +15062,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282464@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270414T120000
 DTEND;TZID=Europe/Zurich:20270414T140000
 SUMMARY:Conseil de Fondation Avril — Séance CF
@@ -15357,7 +15083,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133371@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270414T200000
 DTEND;TZID=Europe/Zurich:20270414T230000
 SUMMARY:Liste F — deuxième
@@ -15398,7 +15124,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133065@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270415T133000
 DTEND;TZID=Europe/Zurich:20270415T153000
 SUMMARY:Liste 29 — deux concerts scolaires (13h30 + 14h45)
@@ -15436,7 +15162,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr234457@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270415T163000
 DTEND;TZID=Europe/Zurich:20270415T184000
 SUMMARY:Liste 29 — train (Cornavin)
@@ -15474,7 +15200,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133372@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270415T200000
 DTEND;TZID=Europe/Zurich:20270415T230000
 SUMMARY:Liste F — troisième
@@ -15516,7 +15242,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133066@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270416T133000
 DTEND;TZID=Europe/Zurich:20270416T160000
 SUMMARY:Liste 29 — deux concerts scolaires (13h30 + 14h45)
@@ -15553,7 +15279,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133373@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270417T200000
 DTEND;TZID=Europe/Zurich:20270417T230000
 SUMMARY:Liste F — quatrième
@@ -15594,7 +15320,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128827@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270418T090000
 DTEND;TZID=Europe/Zurich:20270418T103000
 SUMMARY:Musique De Chambre 5 — raccord hors contrat
@@ -15638,7 +15364,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132190@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270418T110000
 DTEND;TZID=Europe/Zurich:20270418T120000
 SUMMARY:Musique De Chambre 5 — concert hors contrat (avec Kopachinskaja ?
@@ -15684,7 +15410,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133374@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270418T150000
 DTEND;TZID=Europe/Zurich:20270418T180000
 SUMMARY:Liste F — cinquième
@@ -15726,7 +15452,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133067@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270419T143000
 DTEND;TZID=Europe/Zurich:20270419T151500
 SUMMARY:Liste 29 — un concert scolaire
@@ -15763,7 +15489,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133077@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270420T100000
 DTEND;TZID=Europe/Zurich:20270420T123000
 SUMMARY:Liste 30 — répétition
@@ -15805,7 +15531,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133078@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270420T143000
 DTEND;TZID=Europe/Zurich:20270420T170000
 SUMMARY:Liste 30 — répétition
@@ -15847,7 +15573,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133079@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270421T100000
 DTEND;TZID=Europe/Zurich:20270421T123000
 SUMMARY:Liste 30 — répétition
@@ -15888,7 +15614,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133080@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270421T193000
 DTEND;TZID=Europe/Zurich:20270421T220000
 SUMMARY:Liste 30 — répétition privée Amis avec soliste·s
@@ -15933,7 +15659,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133081@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270422T093000
 DTEND;TZID=Europe/Zurich:20270422T123000
 SUMMARY:Liste 30 — générale publique
@@ -15975,7 +15701,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133082@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270422T181500
 DTEND;TZID=Europe/Zurich:20270422T193000
 SUMMARY:Liste 30 — bus
@@ -16015,7 +15741,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133084@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270422T201500
 DTEND;TZID=Europe/Zurich:20270422T223000
 SUMMARY:Liste 30 — concert
@@ -16061,7 +15787,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251623@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270422T223000
 DTEND;TZID=Europe/Zurich:20270422T234500
 SUMMARY:Liste 30 — bus
@@ -16101,7 +15827,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259744@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270423T093000
 DTEND;TZID=Europe/Zurich:20270423T123000
 SUMMARY:Auditions DAS — audition DAS (percussion)
@@ -16122,7 +15848,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259742@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270423T180000
 DTEND;TZID=Europe/Zurich:20270423T183000
 SUMMARY:Liste 30 — raccord
@@ -16164,7 +15890,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133085@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270423T193000
 DTEND;TZID=Europe/Zurich:20270423T213000
 SUMMARY:Liste 30 — concert
@@ -16212,7 +15938,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr239392@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270424T093000
 DTEND;TZID=Europe/Zurich:20270424T190000
 SUMMARY:Concours Deuxième violon solo (coordonné) — concours
@@ -16238,7 +15964,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133096@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270426T103000
 DTEND;TZID=Europe/Zurich:20270426T130000
 SUMMARY:Liste 31 — répétition
@@ -16273,7 +15999,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133097@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270426T150000
 DTEND;TZID=Europe/Zurich:20270426T173000
 SUMMARY:Liste 31 — répétition
@@ -16308,7 +16034,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133098@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270427T100000
 DTEND;TZID=Europe/Zurich:20270427T123000
 SUMMARY:Liste 31 — répétition
@@ -16343,7 +16069,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133099@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270427T143000
 DTEND;TZID=Europe/Zurich:20270427T170000
 SUMMARY:Liste 31 — répétition avec soliste
@@ -16378,7 +16104,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133100@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270428T100000
 DTEND;TZID=Europe/Zurich:20270428T130000
 SUMMARY:Liste 31 — générale non publique
@@ -16417,7 +16143,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133101@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270428T193000
 DTEND;TZID=Europe/Zurich:20270428T220000
 SUMMARY:Liste 31 — concert
@@ -16456,7 +16182,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259745@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270429T093000
 DTEND;TZID=Europe/Zurich:20270429T123000
 SUMMARY:Auditions DAS — audition DAS (violon)
@@ -16477,7 +16203,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259746@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270429T143000
 DTEND;TZID=Europe/Zurich:20270429T173000
 SUMMARY:Auditions DAS — audition DAS (cor)
@@ -16498,7 +16224,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133102@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270429T193000
 DTEND;TZID=Europe/Zurich:20270429T220000
 SUMMARY:Liste 31 — concert
@@ -16537,7 +16263,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133103@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270430T141500
 DTEND;TZID=Europe/Zurich:20270430T165000
 SUMMARY:Liste 31 — train
@@ -16573,7 +16299,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133104@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270430T181500
 DTEND;TZID=Europe/Zurich:20270430T184500
 SUMMARY:Liste 31 — raccord
@@ -16611,7 +16337,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133105@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270430T193000
 DTEND;TZID=Europe/Zurich:20270430T214500
 SUMMARY:Liste 31 — concert
@@ -16649,7 +16375,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259570@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270430T220000
 DTEND;TZID=Europe/Zurich:20270501T010000
 SUMMARY:Liste 31 — train
@@ -16684,7 +16410,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196352@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270503T090000
 DTEND;TZID=Europe/Zurich:20270503T110000
 SUMMARY:Atelier Découverte 6 — ateliers (avec mus.OSR)
@@ -16706,7 +16432,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196353@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270503T133000
 DTEND;TZID=Europe/Zurich:20270503T153000
 SUMMARY:Atelier Découverte 6 — ateliers (avec mus.OSR)
@@ -16728,7 +16454,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196351@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270504T090000
 DTEND;TZID=Europe/Zurich:20270504T110000
 SUMMARY:Atelier Découverte 6 — ateliers (avec mus.OSR)
@@ -16750,7 +16476,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr225362@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270504T133000
 DTEND;TZID=Europe/Zurich:20270504T153000
 SUMMARY:ANNULÉ · Atelier Découverte 6 — ateliers (avec mus.OSR)
@@ -16772,7 +16498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132301@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270510T100000
 DTEND;TZID=Europe/Zurich:20270510T123000
 SUMMARY:Liste 32 — répétition
@@ -16822,7 +16548,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132302@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270510T143000
 DTEND;TZID=Europe/Zurich:20270510T170000
 SUMMARY:Liste 32 — répétition
@@ -16871,7 +16597,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132303@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270511T100000
 DTEND;TZID=Europe/Zurich:20270511T123000
 SUMMARY:Liste 32 — répétition
@@ -16921,7 +16647,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132304@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270511T143000
 DTEND;TZID=Europe/Zurich:20270511T170000
 SUMMARY:Liste 32 — répétition avec soliste
@@ -16971,7 +16697,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132305@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270512T100000
 DTEND;TZID=Europe/Zurich:20270512T130000
 SUMMARY:Liste 32 — générale non publique
@@ -17023,7 +16749,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132306@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270512T193000
 DTEND;TZID=Europe/Zurich:20270512T220000
 SUMMARY:Liste 32 — concert
@@ -17076,7 +16802,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196356@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270513T090000
 DTEND;TZID=Europe/Zurich:20270513T110000
 SUMMARY:Atelier Découverte 7 — ateliers (avec mus.OSR)
@@ -17098,7 +16824,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr173588@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270513T103000
 DTEND;TZID=Europe/Zurich:20270513T130000
 SUMMARY:Liste 32 — session masterclass direction
@@ -17147,7 +16873,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196357@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270513T133000
 DTEND;TZID=Europe/Zurich:20270513T153000
 SUMMARY:Atelier Découverte 7 — ateliers (avec mus.OSR)
@@ -17169,7 +16895,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132307@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270513T193000
 DTEND;TZID=Europe/Zurich:20270513T220000
 SUMMARY:Liste 32 — concert
@@ -17222,7 +16948,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196358@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270514T090000
 DTEND;TZID=Europe/Zurich:20270514T110000
 SUMMARY:Atelier Découverte 7 — ateliers (avec mus.OSR)
@@ -17244,7 +16970,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr239395@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270514T093000
 DTEND;TZID=Europe/Zurich:20270514T190000
 SUMMARY:Concours Violon tuttiste - registre des premiers violons - 3 postes
@@ -17268,7 +16994,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282466@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270514T120000
 DTEND;TZID=Europe/Zurich:20270514T140000
 SUMMARY:Conseil de Fondation Mai — Séance CF
@@ -17289,7 +17015,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr196359@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270514T133000
 DTEND;TZID=Europe/Zurich:20270514T153000
 SUMMARY:Atelier Découverte 7 — ateliers (avec mus.OSR)
@@ -17311,7 +17037,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr264086@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270518T090000
 DTEND;TZID=Europe/Zurich:20270518T130000
 SUMMARY:Assemblée Musicien·nes — AG section GE ((ordinaire))
@@ -17332,7 +17058,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133120@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270518T140000
 DTEND;TZID=Europe/Zurich:20270518T163000
 SUMMARY:Liste 34 — répétition
@@ -17367,7 +17093,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133123@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270519T100000
 DTEND;TZID=Europe/Zurich:20270519T123000
 SUMMARY:Liste 34 — répétition
@@ -17401,7 +17127,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133124@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270519T193000
 DTEND;TZID=Europe/Zurich:20270519T220000
 SUMMARY:Liste 34 — musicale choeur (sans orch.)
@@ -17436,7 +17162,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr252412@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270520T093000
 DTEND;TZID=Europe/Zurich:20270520T100000
 SUMMARY:Doudou Concert 5 — concert hors contrat
@@ -17456,7 +17182,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr252414@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270520T103000
 DTEND;TZID=Europe/Zurich:20270520T110000
 SUMMARY:Doudou Concert 5 — concert hors contrat
@@ -17476,7 +17202,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133126@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270520T193000
 DTEND;TZID=Europe/Zurich:20270520T223000
 SUMMARY:Liste 34 — répétition + balance (+ projection)
@@ -17510,7 +17236,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133127@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270521T100000
 DTEND;TZID=Europe/Zurich:20270521T130000
 SUMMARY:Liste 34 — générale non publique
@@ -17543,7 +17269,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133128@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270521T193000
 DTEND;TZID=Europe/Zurich:20270521T223000
 SUMMARY:Liste 34 — concert
@@ -17578,7 +17304,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133129@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270522T140000
 DTEND;TZID=Europe/Zurich:20270522T170000
 SUMMARY:Liste 34 — concert
@@ -17613,7 +17339,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133147@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270524T150000
 DTEND;TZID=Europe/Zurich:20270524T173000
 SUMMARY:Liste 35 — répétition
@@ -17646,7 +17372,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133148@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270524T193000
 DTEND;TZID=Europe/Zurich:20270524T220000
 SUMMARY:Liste 35 — répétition
@@ -17678,7 +17404,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133149@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270525T093000
 DTEND;TZID=Europe/Zurich:20270525T123000
 SUMMARY:Liste 35 — répétition
@@ -17710,7 +17436,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133150@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270525T143000
 DTEND;TZID=Europe/Zurich:20270525T170000
 SUMMARY:Liste 35 — répétition avec soliste
@@ -17742,7 +17468,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133151@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270526T100000
 DTEND;TZID=Europe/Zurich:20270526T130000
 SUMMARY:Liste 35 — générale publique
@@ -17774,7 +17500,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133152@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270526T193000
 DTEND;TZID=Europe/Zurich:20270526T220000
 SUMMARY:Liste 35 — concert
@@ -17808,7 +17534,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133153@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270527T171500
 DTEND;TZID=Europe/Zurich:20270527T183000
 SUMMARY:Liste 35 — bus
@@ -17839,7 +17565,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133154@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270527T191500
 DTEND;TZID=Europe/Zurich:20270527T194500
 SUMMARY:Liste 35 — raccord
@@ -17871,7 +17597,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133155@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270527T201500
 DTEND;TZID=Europe/Zurich:20270527T220000
 SUMMARY:Liste 35 — concert
@@ -17906,7 +17632,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr251625@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270527T214500
 DTEND;TZID=Europe/Zurich:20270527T230000
 SUMMARY:Liste 35 — bus
@@ -17937,7 +17663,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133166@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270528T100000
 DTEND;TZID=Europe/Zurich:20270528T123000
 SUMMARY:Liste 37 — répétition
@@ -17973,7 +17699,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133156@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270528T151500
 DTEND;TZID=Europe/Zurich:20270528T173000
 SUMMARY:Liste 35 — bus
@@ -18004,7 +17730,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133157@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270528T183000
 DTEND;TZID=Europe/Zurich:20270528T190000
 SUMMARY:Liste 35 — raccord
@@ -18038,7 +17764,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133158@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270528T193000
 DTEND;TZID=Europe/Zurich:20270528T211500
 SUMMARY:Liste 35 — concert
@@ -18069,7 +17795,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259572@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270528T211500
 DTEND;TZID=Europe/Zurich:20270528T234500
 SUMMARY:Liste 35 — bus
@@ -18100,7 +17826,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133167@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270529T110000
 DTEND;TZID=Europe/Zurich:20270529T123000
 SUMMARY:Liste 37 — concert
@@ -18140,7 +17866,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128829@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270530T090000
 DTEND;TZID=Europe/Zurich:20270530T103000
 SUMMARY:Musique De Chambre 6 — raccord hors contrat
@@ -18174,7 +17900,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282676@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270530T090000
 DTEND;TZID=Europe/Zurich:20270530T180000
 SUMMARY:Concours Violoncelle Tuttiste — présélection
@@ -18196,7 +17922,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr132191@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270530T110000
 DTEND;TZID=Europe/Zurich:20270530T120000
 SUMMARY:Musique De Chambre 6 — concert hors contrat
@@ -18233,7 +17959,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282680@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270531T080000
 DTEND;TZID=Europe/Zurich:20270531T190000
 SUMMARY:Concours Violoncelle Tuttiste — concours
@@ -18255,7 +17981,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr178701@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270601T093000
 DTEND;TZID=Europe/Zurich:20270601T190000
 SUMMARY:ANNULÉ · Concours à définir — concours (poste à définir)
@@ -18275,7 +18001,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282473@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270601T093000
 DTEND;TZID=Europe/Zurich:20270601T173000
 SUMMARY:Symposium en construction — symposium
@@ -18296,7 +18022,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240158@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270602T093000
 DTEND;TZID=Europe/Zurich:20270602T101500
 SUMMARY:évaluation DAS #3 — réunion évaluation DAS (cors)
@@ -18315,7 +18041,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240160@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270602T101500
 DTEND;TZID=Europe/Zurich:20270602T110000
 SUMMARY:évaluation DAS #3 — réunion évaluation DAS (violons)
@@ -18334,7 +18060,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr240162@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270602T110000
 DTEND;TZID=Europe/Zurich:20270602T114500
 SUMMARY:évaluation DAS #3 — réunion évaluation DAS (alti)
@@ -18353,7 +18079,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162247@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270603T100000
 DTEND;TZID=Europe/Zurich:20270603T123000
 SUMMARY:Concerts pour Petites Oreilles 4 — répétition hors contrat
@@ -18379,7 +18105,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162249@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270603T140000
 DTEND;TZID=Europe/Zurich:20270603T163000
 SUMMARY:Concerts pour Petites Oreilles 4 — répétition hors contrat
@@ -18405,7 +18131,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162248@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270604T100000
 DTEND;TZID=Europe/Zurich:20270604T123000
 SUMMARY:Concerts pour Petites Oreilles 4 — répétition hors contrat
@@ -18431,7 +18157,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162250@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270604T140000
 DTEND;TZID=Europe/Zurich:20270604T163000
 SUMMARY:Concerts pour Petites Oreilles 4 — répétition hors contrat
@@ -18457,7 +18183,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133198@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270604T190000
 DTEND;TZID=Europe/Zurich:20270604T213000
 SUMMARY:Liste 39 — répétition tutti
@@ -18484,7 +18210,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133200@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270605T100000
 DTEND;TZID=Europe/Zurich:20270605T123000
 SUMMARY:Liste 39 — répétition tutti
@@ -18511,7 +18237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162251@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270605T110000
 DTEND;TZID=Europe/Zurich:20270605T123000
 SUMMARY:Concerts pour Petites Oreilles 4 — concert hors contrat
@@ -18539,7 +18265,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162253@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270605T153000
 DTEND;TZID=Europe/Zurich:20270605T170000
 SUMMARY:Concerts pour Petites Oreilles 4 — concert hors contrat
@@ -18567,7 +18293,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162252@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270606T110000
 DTEND;TZID=Europe/Zurich:20270606T123000
 SUMMARY:Concerts pour Petites Oreilles 4 — concert hors contrat
@@ -18595,7 +18321,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162254@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270606T153000
 DTEND;TZID=Europe/Zurich:20270606T170000
 SUMMARY:Concerts pour Petites Oreilles 4 — concert hors contrat
@@ -18623,7 +18349,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176066@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270608T080000
 DTEND;TZID=Europe/Zurich:20270608T160000
 SUMMARY:Liste 40 — répétition (sans OSR)
@@ -18659,7 +18385,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282469@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270608T120000
 DTEND;TZID=Europe/Zurich:20270608T140000
 SUMMARY:Conseil de Fondation Juin — Séance CF
@@ -18680,7 +18406,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133186@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270609T100000
 DTEND;TZID=Europe/Zurich:20270609T123000
 SUMMARY:Liste 38 — répétition
@@ -18709,7 +18435,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133187@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270609T193000
 DTEND;TZID=Europe/Zurich:20270609T220000
 SUMMARY:Liste 38 — répétition
@@ -18738,7 +18464,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133188@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270610T100000
 DTEND;TZID=Europe/Zurich:20270610T123000
 SUMMARY:Liste 38 — répétition
@@ -18767,7 +18493,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133189@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270610T143000
 DTEND;TZID=Europe/Zurich:20270610T170000
 SUMMARY:Liste 38 — répétition
@@ -18796,7 +18522,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133190@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270611T100000
 DTEND;TZID=Europe/Zurich:20270611T130000
 SUMMARY:Liste 38 — générale non publique
@@ -18825,7 +18551,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133191@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270611T193000
 DTEND;TZID=Europe/Zurich:20270611T220000
 SUMMARY:Liste 38 — concert
@@ -18854,7 +18580,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282685@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270614T080000
 DTEND;TZID=Europe/Zurich:20270614T190000
 SUMMARY:Concours Contrebasse Tuttiste — concours
@@ -18874,7 +18600,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr176067@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270615T093000
 DTEND;TZID=Europe/Zurich:20270615T123000
 SUMMARY:Liste 40 — répétition
@@ -18909,7 +18635,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128838@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270616T100000
 DTEND;TZID=Europe/Zurich:20270616T130000
 SUMMARY:Liste G — lecture
@@ -18945,7 +18671,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133202@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270616T190000
 DTEND;TZID=Europe/Zurich:20270616T213000
 SUMMARY:Liste 39 — répétition
@@ -18972,7 +18698,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128839@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270617T100000
 DTEND;TZID=Europe/Zurich:20270617T130000
 SUMMARY:Liste G — lecture
@@ -19008,7 +18734,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr259164@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270617T140000
 DTEND;TZID=Europe/Zurich:20270617T160000
 SUMMARY:Groupe de Prévention 2027 — Réunion (plénière des membres)
@@ -19029,7 +18755,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133203@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270617T190000
 DTEND;TZID=Europe/Zurich:20270617T213000
 SUMMARY:Liste 39 — générale non publique
@@ -19057,7 +18783,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128840@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270618T100000
 DTEND;TZID=Europe/Zurich:20270618T130000
 SUMMARY:Liste G — lecture
@@ -19093,7 +18819,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133212@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270618T153000
 DTEND;TZID=Europe/Zurich:20270618T173000
 SUMMARY:Liste 40 — générale non publique
@@ -19129,7 +18855,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133204@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270618T190000
 DTEND;TZID=Europe/Zurich:20270618T220000
 SUMMARY:Liste 39 — concert
@@ -19156,7 +18882,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133213@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270619T140000
 DTEND;TZID=Europe/Zurich:20270619T150000
 SUMMARY:Liste 40 — concert
@@ -19192,7 +18918,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128841@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270621T140000
 DTEND;TZID=Europe/Zurich:20270621T170000
 SUMMARY:Liste G — lecture
@@ -19228,7 +18954,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128842@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270621T193000
 DTEND;TZID=Europe/Zurich:20270621T223000
 SUMMARY:Liste G — italienne
@@ -19264,7 +18990,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128843@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270622T140000
 DTEND;TZID=Europe/Zurich:20270622T170000
 SUMMARY:Liste G — italienne
@@ -19300,7 +19026,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128844@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270622T193000
 DTEND;TZID=Europe/Zurich:20270622T223000
 SUMMARY:Liste G — italienne
@@ -19336,7 +19062,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr263892@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270623T090000
 DTEND;TZID=Europe/Zurich:20270623T170000
 SUMMARY:Auditions Master HEM — audition
@@ -19356,7 +19082,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr263894@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270623T090000
 DTEND;TZID=Europe/Zurich:20270623T170000
 SUMMARY:Auditions Master HEM — audition
@@ -19376,7 +19102,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128845@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270623T193000
 DTEND;TZID=Europe/Zurich:20270623T223000
 SUMMARY:Liste G — générale GT
@@ -19412,7 +19138,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128846@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270624T193000
 DTEND;TZID=Europe/Zurich:20270624T233000
 SUMMARY:Liste G — première
@@ -19448,7 +19174,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr128847@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270625T193000
 DTEND;TZID=Europe/Zurich:20270625T233000
 SUMMARY:Liste G — deuxième
@@ -19484,7 +19210,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133221@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270628T100000
 DTEND;TZID=Europe/Zurich:20270628T123000
 SUMMARY:Liste 41 — répétition
@@ -19511,7 +19237,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133222@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270628T143000
 DTEND;TZID=Europe/Zurich:20270628T170000
 SUMMARY:Liste 41 — répétition
@@ -19538,7 +19264,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133220@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270629T100000
 DTEND;TZID=Europe/Zurich:20270629T123000
 SUMMARY:Liste 41 — répétition
@@ -19565,7 +19291,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr137947@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270629T200000
 DTEND;TZID=Europe/Zurich:20270629T230000
 SUMMARY:Liste 41 — générale non publique
@@ -19592,7 +19318,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr224657@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270630T183000
 DTEND;TZID=Europe/Zurich:20270630T200000
 SUMMARY:Liste 41 — balance
@@ -19619,7 +19345,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133223@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270630T210000
 DTEND;TZID=Europe/Zurich:20270630T232900
 SUMMARY:Liste 41 — concert
@@ -19646,7 +19372,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr282471@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270701T120000
 DTEND;TZID=Europe/Zurich:20270701T140000
 SUMMARY:Conseil de Fondation Juillet — Séance CF
@@ -19668,7 +19394,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr178751@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270701T140000
 DTEND;TZID=Europe/Zurich:20270701T220000
 SUMMARY:Concours à définir — concours (cor soliste remplaçant ?)
@@ -19687,7 +19413,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr232669@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270702T093000
 DTEND;TZID=Europe/Zurich:20270702T190000
 SUMMARY:Concours à définir — concours (cor soliste remplaçant ?)
@@ -19706,7 +19432,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133230@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270703T100000
 DTEND;TZID=Europe/Zurich:20270703T123000
 SUMMARY:Liste 42 — répétition avec soliste
@@ -19758,7 +19484,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr133229@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270703T143000
 DTEND;TZID=Europe/Zurich:20270703T170000
 SUMMARY:Liste 42 — répétition avec soliste
@@ -19810,7 +19536,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr227893@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270705T100000
 DTEND;TZID=Europe/Zurich:20270705T123000
 SUMMARY:Liste 42 — répétition (matin à Genève ou soir à Montpellier)
@@ -19860,7 +19586,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162255@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270705T160000
 DTEND;TZID=Europe/Zurich:20270705T211500
 SUMMARY:Liste 42 — voyage
@@ -19904,7 +19630,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162256@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270706T103000
 DTEND;TZID=Europe/Zurich:20270706T130000
 SUMMARY:Liste 42 — générale non publique
@@ -19948,7 +19674,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162257@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270706T200000
 DTEND;TZID=Europe/Zurich:20270706T220000
 SUMMARY:Liste 42 — concert
@@ -19997,7 +19723,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr162258@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270707T090000
 DTEND;TZID=Europe/Zurich:20270707T141500
 SUMMARY:Liste 42 — voyage
@@ -20041,7 +19767,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr230032@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270708T140000
 DTEND;TZID=Europe/Zurich:20270708T161500
 SUMMARY:Liste 42 — voyage
@@ -20085,7 +19811,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr230034@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270708T173000
 DTEND;TZID=Europe/Zurich:20270708T183000
 SUMMARY:Liste 42 — raccord
@@ -20131,7 +19857,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr230030@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270708T190000
 DTEND;TZID=Europe/Zurich:20270708T210000
 SUMMARY:Liste 42 — concert
@@ -20182,7 +19908,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr230036@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270708T210000
 DTEND;TZID=Europe/Zurich:20270708T220000
 SUMMARY:Liste 42 — voyage
@@ -20226,7 +19952,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:osr190816@bemol-osr
-DTSTAMP:20261213T235349Z
+DTSTAMP:20261215T000045Z
 DTSTART;TZID=Europe/Zurich:20270710T193000
 DTEND;TZID=Europe/Zurich:20270710T213000
 SUMMARY:Projet 01 — concert hors contrat
