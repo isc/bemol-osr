@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:00:49.398Z",
+ "updatedAt": "2026-12-15T18:00:48.276Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -2658,17 +2658,10 @@
    "liste": "Concours à définir"
   },
   {
-   "start": "2027-07-01T16:00",
+   "start": "2027-07-01T14:00",
    "end": "2027-07-01T22:00",
    "salle": "Grande salle",
    "activity": "répétitions candidats",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-07-02T09:30",
-   "end": "2027-07-02T19:00",
-   "salle": "Grande salle",
-   "activity": "concours poste à définir",
    "liste": "Concours à définir"
   },
   {
