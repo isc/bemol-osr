@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:00:54.949Z",
+ "updatedAt": "2026-12-16T22:01:01.262Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1685,6 +1685,18 @@
    "start": "2027-01-03T10:00",
    "end": "2027-01-03T13:00",
    "salle": "Grande salle",
+   "activity": "Réservation"
+  },
+  {
+   "start": "2027-01-07T11:30",
+   "end": "2027-01-07T16:30",
+   "salle": "Studio P",
+   "activity": "Réservation"
+  },
+  {
+   "start": "2027-01-08T11:30",
+   "end": "2027-01-08T16:30",
+   "salle": "Studio P",
    "activity": "Réservation"
   },
   {
