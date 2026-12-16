@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "at": "2026-12-16T00:46:32.999Z",
+   "type": "memo",
+   "programs": [
+    {
+     "liste": "Liste 20",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "[DIVERS COMPOSITEURS] — Christmas Songs Matt Dusk",
+       "fields": [
+        "detail"
+       ]
+      }
+     ]
+    },
+    {
+     "liste": "Liste 28",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "info",
+       "before": "",
+       "after": "avec sous-titre pour Faust et Hélène : en construction"
+      }
+     ],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": []
+    }
+   ]
+  },
+  {
    "at": "2026-12-16T00:00:44.851Z",
    "added": [],
    "removed": [

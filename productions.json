@@ -23,9 +23,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133270": [
-    1
-   ],
    "osr133271": [
     1
    ],
@@ -70,19 +67,7 @@
     "detail": "Musique originale (2023) pour petit orchestre pour accompagner 3 films de Laurel et Hardy :\n-Oeil pour oeil (1929) de Leo McCarey\n-Vive la liberté (1929) de Leo McCarey\n-La bataille du siècle (1927) de Clyde Bruckman",
     "duree": "≈ 1 h 05"
    }
-  ],
-  "serviceWorks": {
-   "osr132719": [
-    1
-   ]
-  },
-  "serviceNotes": {
-   "osr132714": "sans projection",
-   "osr132715": "-avec projection time-codée sur moniteur chef + percussion (timp sur l'écran de ML) -service suivi par la séance de titularisation Nuno OSÓRIO au foyer des musiciens",
-   "osr132716": "-avec projection time-codée sur moniteur chef + percussion (timp sur l'écran principal)",
-   "osr132718": "avec projection sur écran public + moniteurs (time code) pour chef et percussionniste",
-   "osr132719": "-Blocage salle : configuration type Chaplin - SANS régie son en loge 18 (film muet) et régie vidéo au balcon d'orgue. -réception KPMG sur invit. 18h / foyer -réception KPMG après concert sur invit. / foyer"
-  }
+  ]
  },
  "Liste 07": {
   "info": "-les concerts scolaires sont 2 semaines après le concert famille avec un raccord de reprise\n-avec captation vidéo pour projection live de l'orchestre : 2 cameramen circulent dans l'orchestre\n-écran et beamer du VH\n-loge 18 pour régie son",
@@ -1184,7 +1169,7 @@
     "percussions": "cowbells (percu1), GC (perc.2), cymb fr (perc.3), gong (perc.3 (ut3)), glock (perc.3), bsq\n(perc.1), woodblk (perc.2), whistle (perc.1), mach.à vent (perc.1), xyl (perc.2), bongos (perc.2), congas (perc.3),\nmarac (perc.1), szl cym (perc.2), TT (perc.1), tri (perc.1), vibra (perc.1), fouet (perc.2), cymb sus (perc.2), bsq\n(perc.3), cl.tub. (perc.1), drumset (perc.4), grelots, 2 timb.cub., ocean drum",
     "claviers": "piano+synthétiseur",
     "extra": "saxophone alto, saxophone baryton, saxophone ténor",
-    "detail": "Set list :\npour les concerts scolaires :\n-It's the most wonderful time of the year\n-Jingle bells\n-Let it snow\n-Mamacita donde esta santa claus\n-Sleigh ride\n-White Christmas\n-Winter wonderland\n-Bis : Santa claus is coming to town\n-Bis : Douce nuit",
+    "detail": "ordre confirmé pour le concert du soir (* = programme des scolaires) :\n1. It's the most wonderful time of the year *\n2. Happy Holidays\n3. Mamacita donde esta Santa Claus? *\n4. The Christmas Song\n5. Marshmallow World\n6. Baby it's cold outside\n7. Do you hear what I hear?\n8. A Christmas symphony\n9. White Christmas *\n10. Let it snow *\n11. Sleigh Ride *\n12. Have yourself a merry little Christmas\n13. Jingle Bells *\n14. Winter Wonderland *",
     "duree": "≈ 1 h 15"
    }
   ],
@@ -2190,6 +2175,7 @@
   }
  },
  "Liste 28": {
+  "info": "avec sous-titre pour Faust et Hélène : en construction",
   "contraires": "contraire liste 28b",
   "tenue": "24.03-19h30 + 25.03-19h30 : Tenue de concert (Hommes : costume OSR & chaussures vernies / Femmes : tenue de soirée noire & chaussures vernies)",
   "chef": "Daniel HARDING",
