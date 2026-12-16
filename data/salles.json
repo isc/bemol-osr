@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T20:00:52.571Z",
+ "updatedAt": "2026-12-16T12:00:51.172Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1578,6 +1578,12 @@
    "end": "2026-12-17T22:00",
    "salle": "ML - ascenseur",
    "activity": "Blocage HEM"
+  },
+  {
+   "start": "2026-12-17T14:30",
+   "end": "2026-12-17T16:00",
+   "salle": "Studio B",
+   "activity": "Réservation"
   },
   {
    "start": "2026-12-17T16:30",
