@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T12:00:51.172Z",
+ "updatedAt": "2026-12-16T18:00:54.949Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1582,7 +1582,7 @@
   {
    "start": "2026-12-17T14:30",
    "end": "2026-12-17T16:00",
-   "salle": "Studio B",
+   "salle": "Grande salle",
    "activity": "Réservation"
   },
   {
