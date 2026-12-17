@@ -1,18 +1,7 @@
 {
- "updatedAt": "2026-12-16T00:00:44.851Z",
- "count": 544,
+ "updatedAt": "2026-12-17T00:00:48.312Z",
+ "count": 543,
  "events": [
-  {
-   "uid": "osr245658",
-   "start": "2026-09-17T09:30",
-   "end": "2026-09-17T15:30",
-   "liste": "audiogrammes période 2",
-   "activity": "audiogrammes",
-   "category": "autre",
-   "location": "HUG",
-   "project": "",
-   "cancelled": false
-  },
   {
    "uid": "osr176101",
    "start": "2026-09-18T09:00",
