@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "at": "2026-12-17T20:00:58.023Z",
+   "added": [
+    {
+     "uid": "osr284499",
+     "start": "2027-05-10T17:00",
+     "end": "2027-05-10T19:00",
+     "liste": "Assemblée Musicien·nes",
+     "activity": "Assemblée artistique",
+     "category": "autre",
+     "location": "Victoria Hall de Genève",
+     "project": "",
+     "cancelled": false
+    }
+   ],
+   "removed": [],
+   "modified": []
+  },
+  {
    "at": "2026-12-17T04:46:21.649Z",
    "type": "memo",
    "programs": [

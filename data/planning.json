@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T00:00:48.312Z",
- "count": 543,
+ "updatedAt": "2026-12-17T20:00:58.023Z",
+ "count": 544,
  "events": [
   {
    "uid": "osr176101",
@@ -4807,6 +4807,17 @@
    "category": "repetition",
    "location": "Victoria Hall de Genève",
    "project": "aboR4",
+   "cancelled": false
+  },
+  {
+   "uid": "osr284499",
+   "start": "2027-05-10T17:00",
+   "end": "2027-05-10T19:00",
+   "liste": "Assemblée Musicien·nes",
+   "activity": "Assemblée artistique",
+   "category": "autre",
+   "location": "Victoria Hall de Genève",
+   "project": "",
    "cancelled": false
   },
   {
