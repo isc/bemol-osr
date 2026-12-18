@@ -1,6 +1,46 @@
 {
  "entries": [
   {
+   "at": "2026-12-18T00:01:15.210Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr176101",
+     "start": "2026-09-18T09:00",
+     "end": "2026-09-18T11:00",
+     "liste": "Atelier Découverte 1",
+     "activity": "ateliers (avec mus.OSR)",
+     "category": "repetition",
+     "location": "ML - grande salle (+ st. A, B & P)",
+     "project": "AD1.1",
+     "cancelled": false
+    },
+    {
+     "uid": "osr176102",
+     "start": "2026-09-18T13:45",
+     "end": "2026-09-18T15:45",
+     "liste": "Atelier Découverte 1",
+     "activity": "ateliers (avec mus.OSR)",
+     "category": "repetition",
+     "location": "ML - grande salle (st. A, B & P)",
+     "project": "AD1.2",
+     "cancelled": false
+    },
+    {
+     "uid": "osr133271",
+     "start": "2026-09-18T19:30",
+     "end": "2026-09-18T23:00",
+     "liste": "Liste A",
+     "activity": "deuxième",
+     "category": "representation",
+     "location": "Bâtiment des Forces Motrices",
+     "project": "La Tempête",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-17T20:00:58.023Z",
    "added": [
     {
