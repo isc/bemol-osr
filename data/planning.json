@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T23:10:23.053Z",
- "count": 540,
+ "updatedAt": "2026-12-21T10:00:55.811Z",
+ "count": 541,
  "events": [
   {
    "uid": "osr132714",
@@ -2684,6 +2684,17 @@
    "category": "repetition",
    "location": "Victoria Hall de Genève",
    "project": "aboO4",
+   "cancelled": false
+  },
+  {
+   "uid": "osr285026",
+   "start": "2027-01-19T13:00",
+   "end": "2027-01-19T14:00",
+   "liste": "Communication 2627 (interview, shootings photo etc....)",
+   "activity": "avant-première (Behind the curtain )",
+   "category": "representation",
+   "location": "Victoria Hall de Genève",
+   "project": "",
    "cancelled": false
   },
   {
