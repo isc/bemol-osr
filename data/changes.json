@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "at": "2026-12-21T12:22:08.611Z",
+   "type": "memo",
+   "programs": [
+    {
+     "liste": "Liste 21",
+     "status": "modified",
+     "fields": [],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": [
+      {
+       "oeuvre": "Giuseppe VERDI — Otello, Ballabili (ballet acte III)",
+       "fields": [
+        "percussions"
+       ]
+      }
+     ]
+    },
+    {
+     "liste": "Liste 24",
+     "status": "modified",
+     "fields": [
+      {
+       "field": "info",
+       "before": "ATTENTION : au BFM dans la production GT de Theodora avec la fosse baissée (ok pour passer et stocker 2 pianos)",
+       "after": "ATTENTION : au BFM dans la production GT de Theodora avec la fosse baissée (ok pour passer et stocker 2 pianos). Les 2 pianos ne sont pas en position centrale\npour garder le confort visuel sur le plateau des scolaires."
+      }
+     ],
+     "worksAdded": [],
+     "worksRemoved": [],
+     "worksModified": []
+    }
+   ]
+  },
+  {
    "at": "2026-12-21T10:00:55.811Z",
    "added": [
     {
