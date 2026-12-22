@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:00:51.668Z",
+ "updatedAt": "2026-12-22T21:33:12.587Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1474,13 +1474,6 @@
    "liste": "Liste 20"
   },
   {
-   "start": "2026-12-07T08:00",
-   "end": "2026-12-07T09:00",
-   "salle": "Grande salle",
-   "activity": "Accords PS Accord piano d'orchestre",
-   "liste": "Liste 24b"
-  },
-  {
    "start": "2026-12-07T10:00",
    "end": "2026-12-07T12:00",
    "salle": "Grande salle",
@@ -1913,6 +1906,13 @@
    "end": "2027-02-03T21:30",
    "salle": "Studio P",
    "activity": "partielle altos",
+   "liste": "Liste 24b"
+  },
+  {
+   "start": "2027-02-04T11:00",
+   "end": "2027-02-04T13:00",
+   "salle": "Grande salle",
+   "activity": "Accords PS Accord piano d'orchestre",
    "liste": "Liste 24b"
   },
   {
