@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:00:57.872Z",
+ "updatedAt": "2026-12-22T18:00:53.268Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -2038,17 +2038,17 @@
    "activity": "Réservation"
   },
   {
-   "start": "2027-03-04T09:00",
-   "end": "2027-03-04T12:00",
+   "start": "2027-03-04T12:00",
+   "end": "2027-03-04T15:30",
    "salle": "Grande salle",
    "activity": "ateliers (avec mus.OSR)",
    "liste": "Atelier Découverte GT"
   },
   {
-   "start": "2027-03-05T09:00",
+   "start": "2027-03-05T10:30",
    "end": "2027-03-05T12:00",
    "salle": "Grande salle",
-   "activity": "ateliers (avec mus.OSR) OPTION",
+   "activity": "ateliers (avec mus.OSR)",
    "liste": "Atelier Découverte GT"
   },
   {
@@ -2378,6 +2378,13 @@
    "activity": "Réservation"
   },
   {
+   "start": "2027-05-13T07:30",
+   "end": "2027-05-13T08:30",
+   "salle": "Grande salle",
+   "activity": "Technique OSR",
+   "liste": "Atelier Découverte 7"
+  },
+  {
    "start": "2027-05-13T09:00",
    "end": "2027-05-13T11:00",
    "salle": "Grande salle",
@@ -2390,6 +2397,13 @@
    "salle": "Grande salle",
    "activity": "ateliers (avec mus.OSR)",
    "liste": "Atelier Découverte 7"
+  },
+  {
+   "start": "2027-05-13T15:30",
+   "end": "2027-05-13T16:00",
+   "salle": "Grande salle",
+   "activity": "Technique OSR",
+   "liste": "Concours Violon tuttiste - registre des premiers violons - 3 postes"
   },
   {
    "start": "2027-05-13T16:00",
