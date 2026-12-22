@@ -23,9 +23,6 @@
    }
   ],
   "serviceWorks": {
-   "osr133273": [
-    1
-   ],
    "osr133274": [
     1
    ],
@@ -34,7 +31,6 @@
    ]
   },
   "serviceNotes": {
-   "osr133273": "essai micros Espace 2 1ère prise captation TV (RTS)",
    "osr133274": "captation Espace 2 2ème prise captation TV (RTS)"
   }
  },
