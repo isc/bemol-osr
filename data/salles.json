@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:00:53.179Z",
+ "updatedAt": "2026-12-23T10:00:56.726Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1916,9 +1916,9 @@
    "liste": "Liste 24b"
   },
   {
-   "start": "2027-02-04T16:00",
-   "end": "2027-02-04T22:00",
-   "salle": "Studio P",
+   "start": "2027-02-04T14:00",
+   "end": "2027-02-04T17:45",
+   "salle": "Grande salle",
    "activity": "répétitions candidats Premier soliste des seconds violons (coordonné)",
    "liste": "Concours Premier.ère Soliste des seconds violons"
   },
