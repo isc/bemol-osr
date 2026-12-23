@@ -1,29 +1,7 @@
 {
- "updatedAt": "2026-12-22T18:00:51.343Z",
- "count": 537,
+ "updatedAt": "2026-12-23T00:00:53.775Z",
+ "count": 535,
  "events": [
-  {
-   "uid": "osr132716",
-   "start": "2026-09-23T10:00",
-   "end": "2026-09-23T12:30",
-   "liste": "Liste 06",
-   "activity": "répétition",
-   "category": "repetition",
-   "location": "Victoria Hall de Genève",
-   "project": "H.Abo1",
-   "cancelled": false
-  },
-  {
-   "uid": "osr232645",
-   "start": "2026-09-23T18:00",
-   "end": "2026-09-23T21:00",
-   "liste": "Audition de cornistes supplémentaires",
-   "activity": "audition",
-   "category": "concours",
-   "location": "ML - grande salle",
-   "project": "",
-   "cancelled": false
-  },
   {
    "uid": "osr132718",
    "start": "2026-09-24T10:00",
