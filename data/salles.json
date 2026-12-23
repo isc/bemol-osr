@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:33:12.587Z",
+ "updatedAt": "2026-12-23T08:00:53.179Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -2626,13 +2626,6 @@
    "liste": "Auditions de musicien·nes supplémentaires à définir"
   },
   {
-   "start": "2027-06-25T10:00",
-   "end": "2027-06-25T18:00",
-   "salle": "Grande salle",
-   "activity": "auditions mus. supplémentaires",
-   "liste": "Auditions de musicien·nes supplémentaires à définir"
-  },
-  {
    "start": "2027-06-28T05:00",
    "end": "2027-06-28T07:00",
    "salle": "Grande salle",
@@ -2675,24 +2668,10 @@
    "liste": "Liste 41"
   },
   {
-   "start": "2027-06-29T14:00",
-   "end": "2027-06-29T22:00",
-   "salle": "Grande salle",
-   "activity": "répétitions candidats",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-06-30T09:30",
-   "end": "2027-06-30T19:00",
-   "salle": "Grande salle",
-   "activity": "présélection",
-   "liste": "Concours à définir"
-  },
-  {
-   "start": "2027-06-30T19:00",
+   "start": "2027-06-30T14:00",
    "end": "2027-06-30T22:00",
    "salle": "Grande salle",
-   "activity": "répétitions candidats poste à définir",
+   "activity": "répétitions candidats",
    "liste": "Concours à définir"
   },
   {
