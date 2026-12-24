@@ -1,6 +1,57 @@
 {
  "entries": [
   {
+   "at": "2026-12-24T00:00:59.624Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr132718",
+     "start": "2026-09-24T10:00",
+     "end": "2026-09-24T13:00",
+     "liste": "Liste 06",
+     "activity": "générale non publique",
+     "category": "generale",
+     "location": "Victoria Hall de Genève",
+     "project": "H.Abo1",
+     "cancelled": false
+    },
+    {
+     "uid": "osr226835",
+     "start": "2026-09-24T17:00",
+     "end": "2026-09-24T18:00",
+     "liste": "Titularisation MARQUEZ TERUEL",
+     "activity": "séance titularisation (Luis MARQUEZ TERUEL)",
+     "category": "concours",
+     "location": "Victoria Hall  - foyer Bovy",
+     "project": "",
+     "cancelled": false
+    },
+    {
+     "uid": "osr132719",
+     "start": "2026-09-24T19:30",
+     "end": "2026-09-24T21:30",
+     "liste": "Liste 06",
+     "activity": "cinéconcert",
+     "category": "concert",
+     "location": "Victoria Hall de Genève",
+     "project": "H.Abo1",
+     "cancelled": false
+    },
+    {
+     "uid": "osr133274",
+     "start": "2026-09-24T19:30",
+     "end": "2026-09-24T23:00",
+     "liste": "Liste A",
+     "activity": "cinquième",
+     "category": "representation",
+     "location": "Bâtiment des Forces Motrices",
+     "project": "La Tempête",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-23T00:00:53.775Z",
    "added": [],
    "removed": [
