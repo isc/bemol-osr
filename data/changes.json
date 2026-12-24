@@ -1,6 +1,35 @@
 {
  "entries": [
   {
+   "at": "2026-12-24T23:03:58.349Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "osr132731",
+     "start": "2026-09-25T14:30",
+     "end": "2026-09-25T17:30",
+     "liste": "Liste 07",
+     "activity": "répétition",
+     "category": "repetition",
+     "location": "Victoria Hall de Genève",
+     "project": "aboF1",
+     "cancelled": false
+    },
+    {
+     "uid": "osr132732",
+     "start": "2026-09-25T19:30",
+     "end": "2026-09-25T22:30",
+     "liste": "Liste 07",
+     "activity": "générale non publique",
+     "category": "generale",
+     "location": "Victoria Hall de Genève",
+     "project": "aboF1",
+     "cancelled": false
+    }
+   ],
+   "modified": []
+  },
+  {
    "at": "2026-12-24T04:46:51.726Z",
    "type": "memo",
    "programs": [
