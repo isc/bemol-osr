@@ -23,34 +23,10 @@
    }
   ],
   "serviceWorks": {
-   "osr133274": [
-    1
-   ],
    "osr133275": [
     1
    ]
-  },
-  "serviceNotes": {
-   "osr133274": "captation Espace 2 2ème prise captation TV (RTS)"
   }
- },
- "Liste 06": {
-  "info": "concert hors abonnement avec 200 places pour événement KPMG\n-avec moniteur video + time code pour chef et percussioniste dès le 2ème service\n-écran et beamer du VH\n-régie vidéo Skynight au balcon d'orgue",
-  "contraires": "contraire Liste A",
-  "tenue": "24.09-19h30 : chemise noire",
-  "chef": "Jean Deroyer",
-  "effectif": "1.1.1.1 / 1.1.1.0 / 1.1.1.0 / 6.5.4.3.2 (30 musiciens)",
-  "duree": "≈ 1 h 05",
-  "works": [
-   {
-    "oeuvre": "Cyrille AUFORT — Laurel et Hardy",
-    "instrumentation": "1*.1*.1.1 / 1.1.1*.0 / 1.1*.1.0 / 6.5.4.3.2",
-    "remarques": "fl+fl.al+picc, ob1+ca, trb ténor basse, le percussioniste dispose d'un moniteur vidéo pour\nsynchroniser certains effets",
-    "percussions": "GC, claves, glock, marim., whistle, xyl, bongos, c.cl., tri, vibra, cloche, cymb sus, bsq,\ngrelots",
-    "detail": "Musique originale (2023) pour petit orchestre pour accompagner 3 films de Laurel et Hardy :\n-Oeil pour oeil (1929) de Leo McCarey\n-Vive la liberté (1929) de Leo McCarey\n-La bataille du siècle (1927) de Clyde Bruckman",
-    "duree": "≈ 1 h 05"
-   }
-  ]
  },
  "Liste 07": {
   "info": "-les concerts scolaires sont 2 semaines après le concert famille avec un raccord de reprise\n-avec captation vidéo pour projection live de l'orchestre : 2 cameramen circulent dans l'orchestre\n-écran et beamer du VH\n-loge 18 pour régie son",
