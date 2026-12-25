@@ -465,4 +465,30 @@ const planningEntry = (over = {}) => ({
     fail("simple renommage de liste : ne devrait pas notifier")
 }
 
+// Salle renommée ou recapitalisée par Dièse : même lieu, rien à notifier.
+{
+  const move = (from, to) =>
+    changesForProfile(
+      [
+        planningEntry({
+          modified: [
+            {
+              uid: "u1",
+              fields: ["location"],
+              before: event({ location: from }),
+              after: event({ location: to }),
+            },
+          ],
+        }),
+      ],
+      DEFAULT_PREFS,
+    ).length
+  if (move("UM - Salle Marie LAGGÉ", "ML - Grande salle"))
+    fail("salle renommée : ne devrait pas notifier")
+  if (move("ML - Grande salle", "ML - grande salle"))
+    fail("casse du lieu : ne devrait pas notifier")
+  if (!move("ML - grande salle", "Victoria Hall de Genève"))
+    fail("vrai changement de lieu : devrait notifier")
+}
+
 console.log("✓ notify.js OK — filtrage anti-bruit, mise en forme et compteurs")
