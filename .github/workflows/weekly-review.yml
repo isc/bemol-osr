@@ -26,6 +26,7 @@ permissions:
 concurrency:
   group: weekly-review
   cancel-in-progress: false
+  queue: max
 
 env:
   # Sous-agents au premier plan : en arrière-plan, Claude finit son tour en les
