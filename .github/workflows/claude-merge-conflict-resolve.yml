@@ -33,6 +33,7 @@ permissions:
 concurrency:
   group: claude-merge-conflict-${{ inputs.head_ref }}
   cancel-in-progress: false
+  queue: max
 
 env:
   # Sous-agents au premier plan : en arrière-plan, Claude finit son tour en les
