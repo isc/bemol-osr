@@ -62,16 +62,6 @@
    }
   ],
   "serviceWorks": {
-   "osr132731": [
-    1,
-    2,
-    3
-   ],
-   "osr132732": [
-    1,
-    2,
-    3
-   ],
    "osr132733": [
     1,
     2,
@@ -109,8 +99,6 @@
    ]
   },
   "serviceNotes": {
-   "osr132731": "avec vidéo",
-   "osr132732": "avec vidéo et présentateur",
    "osr132733": "-plateau libéré avant 13h pour journées portes ouvertes Victoria Hall",
    "osr132734": "avec vidéo et présentateur",
    "osr132736": "cycle d'orientation et ESII démontage express",
