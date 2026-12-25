@@ -2675,6 +2675,8 @@ function renderSalles(main) {
     const [h, m] = fmtTime(s).split(":").map(Number)
     return Math.min(Math.max(h + m / 60, SALLES_FROM), SALLES_TO)
   }
+  // Fin à minuit, notée « 00:00 » du même jour : la frise va jusqu'au bout.
+  const endHour = (b) => (b.end <= b.start ? SALLES_TO : hour(b.end))
   const pos = (h) => ((h - SALLES_FROM) / (SALLES_TO - SALLES_FROM)) * 100
 
   main.append(
@@ -2692,7 +2694,7 @@ function renderSalles(main) {
           ...list.map((b) =>
             el("span", {
               class: "salle-occ",
-              style: `left:${pos(hour(b.start))}%;right:${100 - pos(hour(b.end))}%`,
+              style: `left:${pos(hour(b.start))}%;right:${100 - pos(endHour(b))}%`,
             }),
           ),
         ),
