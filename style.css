@@ -22,7 +22,6 @@
   --text-faint: #889;
   --today-bg: #fdf6dd;
   --today-bg-strong: #f5e6a8;
-  --hover-soft: #eef;
   --hover-brightness: 0.93;
   --shadow: rgba(0, 0, 0, 0.3);
   --backdrop: rgba(0, 0, 0, 0.35);
@@ -284,11 +283,6 @@ table.week th.today {
   background: var(--today-bg-strong);
 }
 
-td .slot-label,
-th.slot-col {
-  width: 52px;
-}
-
 table.week td.slot-name {
   background: var(--surface-alt);
   font-size: 0.7em;
@@ -439,7 +433,6 @@ table.week td.slot-name {
   --text-faint: #8b95a1;
   --today-bg: #3a341c;
   --today-bg-strong: #4a4020;
-  --hover-soft: #2a3038;
   --hover-brightness: 1.12;
   --shadow: rgba(0, 0, 0, 0.6);
   --backdrop: rgba(0, 0, 0, 0.6);
