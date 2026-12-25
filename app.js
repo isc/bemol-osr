@@ -3695,6 +3695,10 @@ let syncProfileTimer = null
 // lien/l'état affiché dépend de ce profil).
 function syncProfile(body = { prefs: prefsPayload() }, immediate = false) {
   if (!workerOrigin()) return
+  // Le dernier profil complet envoyé (syncProfileAtLaunch) ne vaut plus : si
+  // cet envoi-ci se perd, le prochain lancement doit le refaire, même quand les
+  // Réglages sont revenus à leur état d'alors.
+  localStorage.removeItem("bemol-profile-sync")
   const send = () => putProfile(JSON.stringify(body))
   clearTimeout(syncProfileTimer)
   if (immediate) send()
