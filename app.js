@@ -206,6 +206,9 @@ function loadPrefs() {
     // ; on efface d'éventuelles valeurs qu'aucune UI ne permettrait plus de
     // corriger, pour ne pas laisser un service masqué sans recours.
     delete stored.hiddenCatListes
+    // Même chose pour les types masqués en entier : plus aucune case ne permet
+    // de les réafficher.
+    delete stored.hiddenCategories
     // Migration (#117) : « hideNoOrchestra » (négatif) devient « showNoOrchestra »
     // (positif, cohérent avec showCancelled/showHolidays)
     if ("hideNoOrchestra" in stored && !("showNoOrchestra" in stored))
