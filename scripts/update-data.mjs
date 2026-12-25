@@ -267,6 +267,27 @@ function stabilizeUids(events, previous) {
   return next
 }
 
+// --- Services passés sortis de l'export ----------------------------------
+//
+// L'export Dièse est une fenêtre glissante : les services de plus de trois
+// mois environ en disparaissent chaque nuit. Pris pour des suppressions, ils
+// quittaient la Bible (« saison complète »), la recherche et l'agenda abonné,
+// et leur Liste perdait sa fiche du mémo (cf. knownListes d'update-memo.mjs).
+// On garde donc un service déjà passé quand il précède tout ce que contient
+// l'export ; un service absent mais situé dans la fenêtre est bien supprimé.
+function pastOutOfWindow(events, previous) {
+  const uids = new Set(events.map((e) => e.uid))
+  const windowStart = events.map((e) => e.start).sort()[0]
+  const today = new Date().toISOString().slice(0, 10)
+  return (previous?.events ?? []).filter(
+    (e) =>
+      !uids.has(e.uid) &&
+      e.start < windowStart &&
+      (e.end || e.start) < today &&
+      seasonYear(e.start) === ONLY_SEASON,
+  )
+}
+
 // --- Main ------------------------------------------------------------------
 
 const raw = await loadIcs()
@@ -285,6 +306,7 @@ const previous = existsSync(planningPath)
   : null
 
 const uidAliases = stabilizeUids(events, previous)
+events.push(...pastOutOfWindow(events, previous))
 events.sort((a, b) =>
   a.start < b.start ? -1 : a.start > b.start ? 1 : a.uid < b.uid ? -1 : 1,
 )

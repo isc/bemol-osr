@@ -182,10 +182,6 @@ function loadPrefs() {
     // de `state`, avant que `REGIONS` ne soit défini plus loin dans ce fichier.
     holidayRegions: ["GE", "VD", "FR"],
     listes: [], // listes sélectionnées ; vide = toutes les listes
-    // Filtre fin « type d'activité → liste » : pour un type NON masqué
-    // globalement (absent de hiddenCategories), listes masquées à l'intérieur
-    // de ce seul type. { [catégorie]: ["Liste 04", …] }
-    hiddenCatListes: {},
     // Filtre fin « service → liste » (#144) : au sein d'une Liste dont
     // certains services de répétition sont spécifiques à un pupitre (ex.
     // Liste 28b : « partielle (violons 1) », « partielle bois »…), services
@@ -206,6 +202,9 @@ function loadPrefs() {
     // ; on efface d'éventuelles valeurs qu'aucune UI ne permettrait plus de
     // corriger, pour ne pas laisser un service masqué sans recours.
     delete stored.hiddenCatListes
+    // Même chose pour les types masqués en entier : plus aucune case ne permet
+    // de les réafficher.
+    delete stored.hiddenCategories
     // Migration (#117) : « hideNoOrchestra » (négatif) devient « showNoOrchestra »
     // (positif, cohérent avec showCancelled/showHolidays)
     if ("hideNoOrchestra" in stored && !("showNoOrchestra" in stored))
@@ -935,7 +934,6 @@ function visibleEvents() {
   return state.events.filter(
     (e) =>
       !p.hiddenCategories.includes(e.category) &&
-      !(p.hiddenCatListes[e.category] || []).includes(e.liste) &&
       !isActivityHidden(p.hiddenActivities[e.liste], e.activity) &&
       (p.showNoOrchestra || !isNoOrchestra(e)) &&
       (p.showCancelled || !e.cancelled) &&
@@ -2672,6 +2670,8 @@ function renderSalles(main) {
     const [h, m] = fmtTime(s).split(":").map(Number)
     return Math.min(Math.max(h + m / 60, SALLES_FROM), SALLES_TO)
   }
+  // Fin à minuit, notée « 00:00 » du même jour : la frise va jusqu'au bout.
+  const endHour = (b) => (b.end <= b.start ? SALLES_TO : hour(b.end))
   const pos = (h) => ((h - SALLES_FROM) / (SALLES_TO - SALLES_FROM)) * 100
 
   main.append(
@@ -2689,7 +2689,7 @@ function renderSalles(main) {
           ...list.map((b) =>
             el("span", {
               class: "salle-occ",
-              style: `left:${pos(hour(b.start))}%;right:${100 - pos(hour(b.end))}%`,
+              style: `left:${pos(hour(b.start))}%;right:${100 - pos(endHour(b))}%`,
             }),
           ),
         ),
@@ -3402,9 +3402,14 @@ function renderPrefs(box) {
   // Masque/affiche un service précis d'une Liste (#144), indépendamment de
   // la case de la Liste elle-même — cf. partialActivitiesFor().
   const toggleActivity = (liste, activity, on) => {
-    const hidden = new Set(state.prefs.hiddenActivities[liste] || [])
-    if (on) hidden.delete(activity)
-    else hidden.add(activity)
+    // On retire toutes les graphies du libellé (cf. isActivityHidden) : Dièse
+    // peut en avoir changé la casse depuis qu'il a été masqué.
+    const hidden = new Set(
+      (state.prefs.hiddenActivities[liste] || []).filter(
+        (h) => !isActivityHidden([h], activity),
+      ),
+    )
+    if (!on) hidden.add(activity)
     const next = { ...state.prefs.hiddenActivities }
     if (hidden.size) next[liste] = [...hidden]
     else delete next[liste]
@@ -3659,17 +3664,11 @@ function profileToken() {
 // Sous-ensemble des Réglages pertinent pour le worker (filtre du calendrier /
 // des notifications) — le thème et l'affichage des vacances n'en font pas partie.
 function prefsPayload() {
-  const {
-    hiddenCategories,
-    hiddenCatListes,
-    hiddenActivities,
-    showCancelled,
-    showNoOrchestra,
-  } = state.prefs
+  const { hiddenCategories, hiddenActivities, showCancelled, showNoOrchestra } =
+    state.prefs
   return {
     listes: selectedListes(),
     hiddenCategories,
-    hiddenCatListes,
     hiddenActivities,
     showCancelled,
     showNoOrchestra,
@@ -3685,6 +3684,10 @@ let syncProfileTimer = null
 // lien/l'état affiché dépend de ce profil).
 function syncProfile(body = { prefs: prefsPayload() }, immediate = false) {
   if (!workerOrigin()) return
+  // Le dernier profil complet envoyé (syncProfileAtLaunch) ne vaut plus : si
+  // cet envoi-ci se perd, le prochain lancement doit le refaire, même quand les
+  // Réglages sont revenus à leur état d'alors.
+  localStorage.removeItem("bemol-profile-sync")
   const send = () => putProfile(JSON.stringify(body))
   clearTimeout(syncProfileTimer)
   if (immediate) send()
@@ -3734,19 +3737,9 @@ async function syncProfileAtLaunch() {
 
 // URL d'abonnement personnalisée qui suit les Réglages actuels dans la durée
 // (jeton résolu côté worker à chaque récupération du calendrier par l'agenda,
-// cf. worker/src/index.js), ou null si aucun filtre n'est actif ou si le
-// worker n'est pas déployé.
+// cf. worker/src/index.js), ou null si le worker n'est pas déployé.
 function personalSubscribeUrls() {
   if (!PERSONAL_CALENDAR_URL) return null
-  const p = state.prefs
-  const hasFilter =
-    selectedListes().length ||
-    p.hiddenCategories.length ||
-    Object.keys(p.hiddenCatListes).length ||
-    Object.keys(p.hiddenActivities).length ||
-    !p.showCancelled ||
-    !p.showNoOrchestra
-  if (!hasFilter) return null
   const ics = `${PERSONAL_CALENDAR_URL}?profile=${profileToken()}`
   return { ics, webcal: ics.replace(/^https?:/, "webcal:") }
 }
@@ -3907,15 +3900,14 @@ function renderSubscribe() {
   const personal = personalSubscribeUrls()
 
   // Abonnement personnalisé : reflète les Réglages actuels, si le worker de
-  // filtrage est déployé. Sinon (ou sans filtre actif), section absente.
+  // filtrage est déployé. Sinon, section absente.
   const personalSection = personal
     ? [
         el("h3", { class: "subscribe-h" }, "Mon planning (selon mes Réglages)"),
         el(
           "p",
           { class: "subscribe-intro" },
-          "Reprend les filtres actifs dans les Réglages (listes cochées, " +
-            "catégories masquées" +
+          "Reprend les filtres actifs dans les Réglages (listes cochées" +
             (state.prefs.showCancelled ? "" : ", sans les annulés") +
             (state.prefs.showNoOrchestra
               ? ""
@@ -3936,17 +3928,7 @@ function renderSubscribe() {
         copyLinkRow(personal.ics),
         el("h3", { class: "subscribe-h" }, "Calendrier complet"),
       ]
-    : PERSONAL_CALENDAR_URL
-      ? [
-          el(
-            "p",
-            { class: "subscribe-intro" },
-            "Astuce : coche tes listes ou masque des catégories dans " +
-              "l'onglet Réglages, et ce dialogue te proposera aussi un abonnement " +
-              "personnalisé ne contenant que ça.",
-          ),
-        ]
-      : []
+    : []
 
   box.replaceChildren(
     ...personalSection,
@@ -4010,8 +3992,8 @@ function renderSubscribe() {
         ? "« Mon planning » reste lié à cet appareil : si tu vides les données du " +
           "site ou changes de navigateur, réabonne-toi (onglet Réglages, puis ce " +
           "dialogue te redonnera un lien). "
-        : "Le calendrier complet contient tous les services de la saison (les filtres et " +
-          "catégories masquées de l'app ne s'y appliquent pas). ") +
+        : "Le calendrier complet contient tous les services de la saison (les filtres " +
+          "de l'app ne s'y appliquent pas). ") +
         "Une fois abonné·e, c'est ton app d'agenda (pas Bémol) qui décide quand " +
         "elle revérifie les mises à jour — ça peut prendre plusieurs heures, " +
         "parfois plus selon l'appareil, et Bémol ne peut pas l'accélérer. Pour " +
@@ -4621,7 +4603,11 @@ async function init() {
   syncProfileAtLaunch()
 }
 
-const appStarted = init()
+// `refreshing` pendant ce premier chargement : un retour au premier plan avant
+// son terme relançait sinon init() en parallèle, et la seconde remettait à zéro
+// le badge « Modifs » (sa « dernière visite » datait de l'instant d'avant).
+refreshing = true
+const appStarted = init().finally(() => (refreshing = false))
 
 // Voir la définition de refreshData() : on force un rechargement des données
 // dès que l'app repasse au premier plan (écran rallumé, retour depuis une
