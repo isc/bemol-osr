@@ -3405,9 +3405,14 @@ function renderPrefs(box) {
   // Masque/affiche un service précis d'une Liste (#144), indépendamment de
   // la case de la Liste elle-même — cf. partialActivitiesFor().
   const toggleActivity = (liste, activity, on) => {
-    const hidden = new Set(state.prefs.hiddenActivities[liste] || [])
-    if (on) hidden.delete(activity)
-    else hidden.add(activity)
+    // On retire toutes les graphies du libellé (cf. isActivityHidden) : Dièse
+    // peut en avoir changé la casse depuis qu'il a été masqué.
+    const hidden = new Set(
+      (state.prefs.hiddenActivities[liste] || []).filter(
+        (h) => !isActivityHidden([h], activity),
+      ),
+    )
+    if (!on) hidden.add(activity)
     const next = { ...state.prefs.hiddenActivities }
     if (hidden.size) next[liste] = [...hidden]
     else delete next[liste]
