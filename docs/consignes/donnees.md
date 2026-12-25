@@ -27,6 +27,11 @@ sont aussi en tête de `CLAUDE.md`.
     servis tels quels de la branche (ex. `venues.json` de #97). Le rendu du
     calendrier abonné, lui, ne se vérifie qu'une fois mergé (cf. la contrainte
     « calendriers ABONNÉS » plus bas).
+- **L'export Dièse est une fenêtre glissante d'environ trois mois en arrière** :
+  les services plus anciens en disparaissent chaque nuit. `update-data.mjs`
+  garde donc, d'un passage à l'autre, les services passés antérieurs au premier
+  de l'export (cf. `pastOutOfWindow`), sans quoi la saison perdait ses Listes
+  déjà jouées dans la Bible, la recherche et l'agenda abonné.
 - `scripts/update-memo.mjs` (Node ≥ 20 + `pdftotext`) régénère de la même façon
   `productions.json` (chef, solistes, œuvres, instrumentation par programme) à
   partir du « Mémo de Production » du mini-site Dièse — génération PDF côté
