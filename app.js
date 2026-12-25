@@ -4635,7 +4635,11 @@ async function init() {
   syncProfileAtLaunch()
 }
 
-const appStarted = init()
+// `refreshing` pendant ce premier chargement : un retour au premier plan avant
+// son terme relançait sinon init() en parallèle, et la seconde remettait à zéro
+// le badge « Modifs » (sa « dernière visite » datait de l'instant d'avant).
+refreshing = true
+const appStarted = init().finally(() => (refreshing = false))
 
 // Voir la définition de refreshData() : on force un rechargement des données
 // dès que l'app repasse au premier plan (écran rallumé, retour depuis une
