@@ -95,6 +95,32 @@ function isConcoursDefini(mod) {
   )
 }
 
+// Reprise de normText() et canonicalLocation() (app.js) : Dièse renomme ou
+// recapitalise ses salles (« UM - Salle Marie LAGGÉ » → « ML - Grande salle »
+// → « ML - grande salle ») sans que le lieu change. « Modifs » l'ignore déjà ;
+// sans cela, chaque renommage notifiait un faux changement de lieu.
+// worker/test.mjs vérifie que les deux versions donnent la même chose.
+export function canonicalLocation(s) {
+  return String(s || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/^[.\-–—→]+\s*/, "")
+    .replace(/\s*[.\-–—→]+$/, "")
+    .replace(/^um\b/, "ml")
+    .replace(/salle marie lagge/, "grande salle")
+}
+
+function isNotableField(field, { before, after }) {
+  if (field === "location")
+    return (
+      canonicalLocation(before?.location) !== canonicalLocation(after?.location)
+    )
+  return NOTABLE_FIELDS.has(field)
+}
+
 // Changements de planning notables d'une entrée de changes.json, pour un profil.
 function planningChangesFor(entry, prefs, nowLocal) {
   const items = []
@@ -112,7 +138,7 @@ function planningChangesFor(entry, prefs, nowLocal) {
       })
   for (const mod of entry.modified || []) {
     const defini = isConcoursDefini(mod)
-    if (!defini && !mod.fields.some((f) => NOTABLE_FIELDS.has(f))) continue
+    if (!defini && !mod.fields.some((f) => isNotableField(f, mod))) continue
     // Concours défini : l'abonné a coché « Concours à définir », donc on le
     // juge sur l'ancien état (la liste d'après n'est pas dans ses filtres).
     if (!eventMatchesPrefs(defini ? mod.before : mod.after, prefs)) continue

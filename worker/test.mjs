@@ -24,7 +24,7 @@ import {
   PROFILE_TTL_SECONDS,
 } from "./src/index.js"
 import worker from "./src/index.js"
-import { isNoOrchestra } from "./src/notify.js"
+import { canonicalLocation, isNoOrchestra } from "./src/notify.js"
 import { escapeText, fold } from "../scripts/build-ics.mjs"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
@@ -152,6 +152,24 @@ const appIsNoOrchestra = new Function(
 for (const e of planning.events)
   if (appIsNoOrchestra(e) !== isNoOrchestra(e.activity))
     fail(`isNoOrchestra : app.js et le worker divergent sur « ${e.activity} »`)
+
+// Même principe pour la comparaison des lieux, sur chaque lieu du planning.
+const appCanonicalLocation = new Function(
+  `${["normText", "canonicalLocation"]
+    .map(
+      (f) =>
+        appSource.match(
+          new RegExp(`^function ${f}\\(s\\) \\{[\\s\\S]*?^\\}`, "m"),
+        )[0],
+    )
+    .join("\n")}
+  return canonicalLocation`,
+)()
+for (const { location } of planning.events)
+  if (appCanonicalLocation(location) !== canonicalLocation(location))
+    fail(
+      `canonicalLocation : app.js et le worker divergent sur « ${location} »`,
+    )
 
 const expectedNoOrchestra = planning.events.filter(
   (e) => !isNoOrchestra(e.activity),
