@@ -28,6 +28,7 @@ permissions:
 concurrency:
   group: claude-ci-fix-${{ github.event.workflow_run.head_branch }}
   cancel-in-progress: false
+  queue: max
 
 env:
   # Sous-agents au premier plan : en arrière-plan, Claude finit son tour en les
