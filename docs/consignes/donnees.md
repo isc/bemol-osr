@@ -121,6 +121,13 @@ sont aussi en tête de `CLAUDE.md`.
   `changes.json`), et dire dans la PR combien de fausses alertes on en attend.
   Dès la deuxième fausse alerte d'une même vérification, proposer de revoir la
   vérification elle-même, en plus de l'exception qui débloque le cron.
+- **Un échec isolé du cron du planning n'alerte pas.** Dièse répond parfois mal
+  pendant une minute (délai de connexion, #163 ; 404, #291), et le passage
+  suivant, au plus tard 2 h après, rattrape tout. L'issue et l'email ne partent
+  donc que si le dernier passage réussi date de plus de 3 h (`ALERT_AFTER_HOURS`
+  dans `scripts/cron.mjs`). Un run rouge seul dans l'onglet Actions n'appelle
+  aucune action. Un changement de lien ICS et un échec du mémo alertent, eux, dès
+  la première fois.
 - **Les crons GitHub ne sont pas tenus à l'heure.** Depuis fin août 2026, le
   cron « toutes les 2 h » de `update-data.yml` ne passe que **4 à 5 fois par
   jour** (écart moyen ~6 h, jusqu'à 8 h 30 ; cf. revue du 05/10/2026), et le

@@ -33,9 +33,20 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 // plus. L'échec reste de toute façon visible dans l'onglet Actions.
 const MIN_HOURS_BETWEEN_COMMENTS = 6
 
+// Le planning passe toutes les 2 h : un échec isolé se rattrape au passage
+// suivant (404 de Dièse pendant une minute, #291 ; délai de connexion, #163), et
+// prévenir Ivan et Loïc pour rien use l'alerte. On attend donc que le dernier
+// succès date de plus de ALERT_AFTER_HOURS, soit deux ou trois échecs de suite,
+// bien avant le bandeau de l'app (STALE_HOURS, 26 h).
+const ALERT_AFTER_HOURS = 3
+
 const JOBS = {
   planning: {
     script: "scripts/update-data.mjs",
+    // Dont on date le dernier succès avant d'alerter (ALERT_AFTER_HOURS). Le
+    // mémo n'en a pas : il ne passe qu'une ou deux fois par jour, son premier
+    // échec compte déjà.
+    workflow: "update-data.yml",
     // Vérifications, lancées avant le principal (même s'il échoue, elles
     // disent pourquoi) : leur échec fait échouer le run sans rien empêcher.
     // check-lien-ics.mjs : Dièse affiche-t-il toujours le lien de Bémol (#270) ?
@@ -61,7 +72,7 @@ const JOBS = {
     title: "⚠️ La mise à jour automatique du planning ICS échoue",
     body: (
       runUrl,
-    ) => `Le robot qui actualise le planning (depuis l'export ICS de Dièse) vient d'échouer : ${runUrl}
+    ) => `Le robot qui actualise le planning (depuis l'export ICS de Dièse) échoue depuis plus de ${ALERT_AFTER_HOURS} h. Dernier échec : ${runUrl}
 
 Tant que ce problème dure, le site continue de fonctionner mais affiche des données de plus en plus anciennes (un bandeau d'avertissement apparaît dans l'app au-delà de 26 h).
 
@@ -188,6 +199,17 @@ function run() {
   }
 }
 
+// Heures écoulées depuis la date que renvoie `read`. NaN en cas de doute (API
+// muette, date illisible) : aucun seuil n'est alors franchi vers le bas, et on
+// alerte. Rater une alerte est pire qu'un message de trop.
+function hoursSince(read) {
+  try {
+    return (Date.now() - Date.parse(read())) / 3_600_000
+  } catch {
+    return NaN
+  }
+}
+
 async function alert() {
   // Posée par check-lien-ics.mjs (cron du planning) dans GITHUB_ENV.
   const { title, body } = process.env.LIEN_ICS_CHANGE ? LIEN_ICS_ALERT : job
@@ -195,6 +217,32 @@ async function alert() {
   const runUrl = `${process.env.GITHUB_SERVER_URL}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}`
   const gh = (...args) =>
     execFileSync("gh", [...args, "-R", repo], { encoding: "utf8" }).trim()
+
+  // Un changement de lien Dièse, lui, n'est pas passager : on alerte aussitôt.
+  if (job.workflow && !process.env.LIEN_ICS_CHANGE) {
+    // Filtre en jq et non `--status success`, qui a déjà renvoyé une liste
+    // vide ; startedAt et non updatedAt, qui bouge encore des mois après.
+    const hours = hoursSince(() =>
+      gh(
+        "run",
+        "list",
+        "--workflow",
+        job.workflow,
+        "--limit",
+        "50",
+        "--json",
+        "conclusion,startedAt",
+        "--jq",
+        'map(select(.conclusion == "success"))[0].startedAt',
+      ),
+    )
+    if (hours < ALERT_AFTER_HOURS) {
+      console.log(
+        `Dernier succès il y a ${hours.toFixed(1)} h (< ${ALERT_AFTER_HOURS} h) : échec isolé, pas d'alerte.`,
+      )
+      return
+    }
+  }
 
   const num = gh(
     "issue",
@@ -228,23 +276,17 @@ async function alert() {
     await import("./besoin-ivan.mjs")
     return
   }
-  // En cas de doute (API muette, date illisible), on commente : rater une
-  // alerte est pire qu'un commentaire de trop.
-  let last = NaN
-  try {
-    last = Date.parse(
-      gh(
-        "issue",
-        "view",
-        num,
-        "--json",
-        "comments,createdAt",
-        "--jq",
-        ".comments[-1].createdAt // .createdAt",
-      ),
-    )
-  } catch {}
-  const elapsedHours = (Date.now() - last) / 3_600_000
+  const elapsedHours = hoursSince(() =>
+    gh(
+      "issue",
+      "view",
+      num,
+      "--json",
+      "comments,createdAt",
+      "--jq",
+      ".comments[-1].createdAt // .createdAt",
+    ),
+  )
   if (elapsedHours < MIN_HOURS_BETWEEN_COMMENTS) {
     console.log(
       `Dernier message de l'issue #${num} il y a ${Math.floor(elapsedHours)} h (< ${MIN_HOURS_BETWEEN_COMMENTS} h) : pas de nouveau commentaire.`,

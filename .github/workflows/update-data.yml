@@ -18,6 +18,8 @@ permissions:
   contents: write
   # Pour signaler un échec du cron dans une issue (voir dernière étape)
   issues: write
+  # Pour dater le dernier succès : un échec isolé n'alerte pas
+  actions: read
 
 concurrency:
   # Même groupe que deploy.yml / preview.yml / update-memo.yml : sérialise
@@ -73,7 +75,8 @@ jobs:
 
       # Panne silencieuse : personne ne surveille l'onglet Actions. Si le run
       # échoue (jeton ICS invalide, changement côté Dièse, incident GitHub…),
-      # on ouvre une issue et on prévient Ivan par email (cf. scripts/cron.mjs).
+      # on ouvre une issue et on prévient Ivan par email, sauf échec isolé, que
+      # le passage suivant rattrape (ALERT_AFTER_HOURS dans scripts/cron.mjs).
       #
       # failure() seul rate un run interrompu APRÈS son démarrage (dépassement
       # du timeout-minutes ci-dessus, annulation manuelle) : sa conclusion est
