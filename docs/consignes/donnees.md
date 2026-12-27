@@ -71,7 +71,7 @@ sont aussi en tête de `CLAUDE.md`.
   secret Actions `SALLES_URL` — **jamais en clair dans le code**, elle contient
   un jeton). Il tourne dans le cron du planning, après `update-data.mjs`. Son
   échec ne bloque pas le planning, qui se publie quand même : le run finit en
-  échec, ce qui ouvre l'issue d'alerte, et l'écran reste sur la dernière version
+  échec, ce qui ouvre l'issue d'alerte si la panne dure, et l'écran reste sur la dernière version
   publiée. Seuls la salle, les horaires, le type d'activité et la Liste sont
   publiés : les remarques libres de Dièse (prénoms des musiciens qui réservent un
   studio…) n'en sortent pas.

@@ -15,7 +15,8 @@
 //     (sortie `changed=true|false`) et prépare dans out/ les fichiers à
 //     publier sur gh-pages.
 //   node scripts/cron.mjs alert planning|memo
-//     Ouvre (ou commente) l'issue qui signale l'échec du cron. Utilise `gh`
+//     Ouvre (ou commente) l'issue qui signale l'échec du cron, sauf échec
+//     isolé du planning (ALERT_AFTER_HOURS). Utilise `gh`
 //     (variable GH_TOKEN) et les variables GITHUB_* fournies par Actions. À
 //     l'ouverture, prévient aussi Ivan par email (RESEND_API_KEY, IVAN_EMAIL).
 
@@ -33,19 +34,17 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 // plus. L'échec reste de toute façon visible dans l'onglet Actions.
 const MIN_HOURS_BETWEEN_COMMENTS = 6
 
-// Le planning passe toutes les 2 h : un échec isolé se rattrape au passage
-// suivant (404 de Dièse pendant une minute, #291 ; délai de connexion, #163), et
-// prévenir Ivan et Loïc pour rien use l'alerte. On attend donc que le dernier
-// succès date de plus de ALERT_AFTER_HOURS, soit deux ou trois échecs de suite,
-// bien avant le bandeau de l'app (STALE_HOURS, 26 h).
+// Un échec isolé du planning se rattrape au passage suivant, au plus tard 2 h
+// après (#291, cf. docs/consignes/donnees.md) : on n'alerte que si le dernier
+// succès date de plus de ALERT_AFTER_HOURS, bien avant le bandeau de l'app
+// (STALE_HOURS, 26 h).
 const ALERT_AFTER_HOURS = 3
 
 const JOBS = {
   planning: {
     script: "scripts/update-data.mjs",
-    // Dont on date le dernier succès avant d'alerter (ALERT_AFTER_HOURS). Le
-    // mémo n'en a pas : il ne passe qu'une ou deux fois par jour, son premier
-    // échec compte déjà.
+    // Workflow dont on date le dernier succès avant d'alerter. Absent du mémo,
+    // qui passe trop rarement pour attendre.
     workflow: "update-data.yml",
     // Vérifications, lancées avant le principal (même s'il échoue, elles
     // disent pourquoi) : leur échec fait échouer le run sans rien empêcher.
@@ -54,9 +53,8 @@ const JOBS = {
     // cron.
     checks: ["scripts/check-lien-ics.mjs"],
     // Scripts d'appoint, lancés après le principal : leur échec fait échouer
-    // le run, donc ouvre l'issue d'alerte, mais n'empêche pas de publier le
-    // planning (la version servie de leur fichier, restaurée ci-dessous avec
-    // data/, reste en place).
+    // le run, mais n'empêche pas de publier le planning (la version servie de
+    // leur fichier, restaurée ci-dessous avec data/, reste en place).
     // update-salles.mjs : occupation des salles d'Uni Mail (#264).
     extras: ["scripts/update-salles.mjs"],
     // Fichiers servis à restaurer depuis gh-pages avant de régénérer : data/
@@ -199,42 +197,41 @@ function run() {
   }
 }
 
-// Heures écoulées depuis la date que renvoie `read`. NaN en cas de doute (API
-// muette, date illisible) : aucun seuil n'est alors franchi vers le bas, et on
-// alerte. Rater une alerte est pire qu'un message de trop.
-function hoursSince(read) {
-  try {
-    return (Date.now() - Date.parse(read())) / 3_600_000
-  } catch {
-    return NaN
-  }
-}
-
 async function alert() {
   // Posée par check-lien-ics.mjs (cron du planning) dans GITHUB_ENV.
-  const { title, body } = process.env.LIEN_ICS_CHANGE ? LIEN_ICS_ALERT : job
+  const { title, body, workflow } = process.env.LIEN_ICS_CHANGE
+    ? LIEN_ICS_ALERT
+    : job
   const repo = process.env.GITHUB_REPOSITORY
   const runUrl = `${process.env.GITHUB_SERVER_URL}/${repo}/actions/runs/${process.env.GITHUB_RUN_ID}`
   const gh = (...args) =>
     execFileSync("gh", [...args, "-R", repo], { encoding: "utf8" }).trim()
 
-  // Un changement de lien Dièse, lui, n'est pas passager : on alerte aussitôt.
-  if (job.workflow && !process.env.LIEN_ICS_CHANGE) {
-    // Filtre en jq et non `--status success`, qui a déjà renvoyé une liste
-    // vide ; startedAt et non updatedAt, qui bouge encore des mois après.
-    const hours = hoursSince(() =>
-      gh(
-        "run",
-        "list",
-        "--workflow",
-        job.workflow,
-        "--limit",
-        "50",
-        "--json",
-        "conclusion,startedAt",
-        "--jq",
-        'map(select(.conclusion == "success"))[0].startedAt',
-      ),
+  // Heures écoulées depuis la date que renvoie cet appel à gh. NaN en cas de
+  // doute (API muette, date illisible) : `NaN < seuil` est faux, donc on alerte.
+  // Rater une alerte est pire qu'un message de trop.
+  const hoursSince = (...args) => {
+    try {
+      return (Date.now() - Date.parse(gh(...args))) / 3_600_000
+    } catch {
+      return NaN
+    }
+  }
+
+  // Sans `workflow` (mémo, changement de lien Dièse), on alerte aussitôt.
+  if (workflow) {
+    // Filtre en jq et non `--status success`, qui a déjà renvoyé une liste vide.
+    const hours = hoursSince(
+      "run",
+      "list",
+      "--workflow",
+      workflow,
+      "--limit",
+      "20",
+      "--json",
+      "conclusion,startedAt",
+      "--jq",
+      'map(select(.conclusion == "success"))[0].startedAt',
     )
     if (hours < ALERT_AFTER_HOURS) {
       console.log(
@@ -276,16 +273,14 @@ async function alert() {
     await import("./besoin-ivan.mjs")
     return
   }
-  const elapsedHours = hoursSince(() =>
-    gh(
-      "issue",
-      "view",
-      num,
-      "--json",
-      "comments,createdAt",
-      "--jq",
-      ".comments[-1].createdAt // .createdAt",
-    ),
+  const elapsedHours = hoursSince(
+    "issue",
+    "view",
+    num,
+    "--json",
+    "comments,createdAt",
+    "--jq",
+    ".comments[-1].createdAt // .createdAt",
   )
   if (elapsedHours < MIN_HOURS_BETWEEN_COMMENTS) {
     console.log(
