@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T10:00:52.613Z",
+ "updatedAt": "2026-12-28T12:00:51.365Z",
  "from": "2026-08-10",
  "to": "2027-08-01",
  "salles": [
@@ -1680,6 +1680,12 @@
    "end": "2026-12-30T22:00",
    "salle": "ML - ascenseur",
    "activity": "Blocage HEM"
+  },
+  {
+   "start": "2026-12-30T10:00",
+   "end": "2026-12-30T13:00",
+   "salle": "Grande salle",
+   "activity": "Réservation"
   },
   {
    "start": "2027-01-02T11:00",
